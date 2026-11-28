@@ -1,6 +1,9 @@
 :type: person
 :layout: book
-:lifespan: Πρόκλος ὁ Διάδοχος
+:lifespan: 412–485 AD
+:death_year: 485
+:death_label: 485 AD
+:native_title: Πρόκλος ὁ Διάδοχος
 :site_url: https://geometor.github.io/proclus/
 :github_url: https://github.com/geometor/proclus
 :excerpt: Proclus Lycius Diadochus (Πρόκλος ὁ Διάδοχος) — 412–485 AD
