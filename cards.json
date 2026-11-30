@@ -981,9 +981,12 @@
       "title": "Commentary on the First Book of Euclid’s Elements",
       "url": "https://geometor.github.io/proclus/in_euclidem/",
       "subtitle": "In Primum Euclidis Elementorum Librum Commentarii — Proclus Diadochus (ed. Friedlein 1873 / Taylor 1792)",
-      "description": "Proclus’s 5th-century Neoplatonic commentary preserving the Eudemian history of geometry, axiomatic philosophy, and the first principles of Euclid’s Elements.",
+      "kicker": "Friedlein 1873 & Taylor 1792 · Prologues · Principles · Propositions I.1–I.48",
+      "hero_kicker": "Friedlein 1873 & Taylor 1792 · Prologues · Principles · Propositions I.1–I.48",
+      "description": "Surveys the nature of mathematical imagination and geometric proof in two sweeping Prologues, analyzes Euclid’s definitions, postulates.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image": "https://geometor.github.io/proclus/in_euclidem/propositions/01/0255.g1.svg",
       "image_alt": "Commentary on the First Book of Euclid’s Elements",
       "facets": {
         "author": "Proclus Diadochus",

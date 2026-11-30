@@ -13,6 +13,9 @@
 :tracks: English: index | Greek: title-el
 :folio: Friedlein 1–436
 :excerpt: Proclus's 5th-century Neoplatonic commentary preserving the Eudemian history of geometry, axiomatic philosophy, and the first principles of Euclid's Elements.
+:kicker: Friedlein 1873 & Taylor 1792 · Prologues · Principles · Propositions I.1–I.48
+:description: Surveys the nature of mathematical imagination and geometric proof in two sweeping Prologues, analyzes Euclid's definitions, postulates.
+:card_image: in_euclidem/propositions/01/0255.g1.svg
 
 .. _in-euclidem-codex:
 .. _in-euclidem-index:

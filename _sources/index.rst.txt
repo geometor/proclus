@@ -17,25 +17,9 @@ Proclus Diadochus
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: in_euclidem/propositions/01/0255.g1.svg
-         :alt: Equilateral triangle construction (Euclid Book I, Proposition 1)
-         :target: in_euclidem/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Friedlein 1873 & Taylor 1792 · Prologues · Principles · Propositions I.1–I.48
-
-      **Commentary on the First Book of Euclid's Elements (*In Primum Euclidis*)** — Surveys the nature of mathematical imagination and geometric proof in two sweeping Prologues, analyzes Euclid's definitions, postulates, and common notions, and comments across all 48 propositions of Book I with **133 calibrated vector figures**.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Commentary → <in_euclidem/index>`
-         * :doc:`Prologue I (Philosophy) → <in_euclidem/prologue-1/index>`
-         * :doc:`Proposition I.1 → <in_euclidem/propositions/01/index>`
+.. card:: in_euclidem/index
+   :layout: hero
+   :highlights: Prologue I (Philosophy) <in_euclidem/prologue-1/index>, Proposition I.1 <in_euclidem/propositions/01/index>
 
 Key Features
 ------------
