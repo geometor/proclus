@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <in_euclidem/people/index>` — Prosopographical register of 54 geometers and philosophers, including the Eudemian Summary
-      * :doc:`Friedlein Concordance <in_euclidem/concordance>` & :doc:`Bibliography <in_euclidem/bibliography>` — Canonical Friedlein pagination and critical editions
+      * :doc:`Friedlein Concordance <in_euclidem/concordance>` & :doc:`Bibliography </bibliography/index>` — Canonical Friedlein pagination and critical editions
       * :doc:`Glossary <in_euclidem/glossary>` — Lexicon of 44 Neoplatonic and Euclidean terms
 
    .. container:: home-col
@@ -75,3 +75,5 @@ Reference & Project
    log/index
    changelog
    modules/index
+   concordance
+   bibliography/index
