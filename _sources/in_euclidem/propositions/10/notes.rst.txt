@@ -24,3 +24,9 @@ Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 277–280)
   - ``euclid`` (``proclus:in-euclid:279.16-280.4``): Heath Vol. I, p. 268 (Bk. I, propositions) [folio ``0282``]
 * :ref:`Friedlein 280, 9 <conc-friedlein-280-9>` (:ref:`text <sec-prop-10>`) — Commentary on Prop. I.11: relation between bisecting a segment and erecting a perpendicular at a given point.
   - ``euclid`` (``proclus:in-euclid:280.9``): Heath Vol. I, p. 32 (chapter_iv) [folio ``0046``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 277–280; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

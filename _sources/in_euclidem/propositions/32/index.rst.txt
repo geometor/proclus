@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.32
 :breadcrumb_title: I.32
-:folio: Friedlein 376–384
+:folio: Friedlein 376
+:folios: Friedlein 376, Friedlein 377, Friedlein 378, Friedlein 379, Friedlein 380, Friedlein 381, Friedlein 382, Friedlein 383, Friedlein 384
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 376
-   :page: 376
 
 .. _sec-prop-32:
 
@@ -18,12 +16,6 @@ Prop. I.32: Angle-Sum of a Triangle & Pythagorean Proof
 
 .. picture:: 0331.g1.svg
    :alt: Euclid Book I Proposition 32 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 376–384). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-**Editorial Key (Friedlein 379, 2–15)**: On :just:`Prop. I.32 <I.32>`, :person:`Eudemus <eudemus>` records the ancient Pythagorean demonstration that the interior angles of every triangle equal two right angles by drawing a single parallel through the vertex.
 
 PROPOSITION XXXII. THEOREM XXII.
 

@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.47
 :breadcrumb_title: I.47
-:folio: Friedlein 426–429
+:folio: Friedlein 426
+:folios: Friedlein 426, Friedlein 427, Friedlein 428, Friedlein 429
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 426
-   :page: 426
 
 .. _sec-prop-47:
 
@@ -18,12 +16,6 @@ Prop. I.47: The Theorem of Pythagoras & Euclid's Rigorous Proof
 
 .. picture:: 0363.g1.svg
    :alt: Euclid Book I Proposition 47 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 426–429). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-**Editorial Key (Friedlein 426–429)**: On :just:`Prop. I.47 <I.47>`, :person:`Proclus <proclus>` weighs the tradition of :person:`Pythagoras's <pythagoras>` discovery, celebrates :person:`Euclid's <euclid>` rigorous Book I proof and Book VI (:just:`VI.31`) generalization, and records the Pythagorean and Platonic integer right-triangle rules.
 
 PROPOSITION XLVII. THEOREM XXXIII.
 

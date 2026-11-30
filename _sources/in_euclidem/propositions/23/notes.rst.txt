@@ -22,3 +22,9 @@ Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 333–335)
   - ``euclid`` (``proclus:in-euclid:333.5``): Heath Vol. I, p. 295 (Bk. I, propositions) [folio ``0309``]
 * :ref:`Friedlein 335, 19 <conc-friedlein-335-19>` (:ref:`text <sec-prop-23>`) — Apollonius's streamlined compass-arc construction for copying a rectilinear angle (Prop. I.23).
   - ``euclid`` (``proclus:in-euclid:335.19``): Heath Vol. I, p. 296 (Bk. I, propositions) [folio ``0310``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 333–335; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

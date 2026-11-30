@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.48
 :breadcrumb_title: I.48
-:folio: Friedlein 430–436
+:folio: Friedlein 430
+:folios: Friedlein 430, Friedlein 431, Friedlein 432, Friedlein 433, Friedlein 434, Friedlein 435, Friedlein 436
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 430
-   :page: 430
 
 .. _sec-prop-48:
 
@@ -18,10 +16,6 @@ Prop. I.48: Converse of Pythagoras & Closing Peroration of Book I
 
 .. picture:: 0382.g2.svg
    :alt: Euclid Book I Proposition 48 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 430–436). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XLVIII. THEOREM XXXIV.
 

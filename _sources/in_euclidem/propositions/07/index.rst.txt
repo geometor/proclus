@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.7
 :breadcrumb_title: I.7
-:folio: Friedlein 258–266
+:folio: Friedlein 258
+:folios: Friedlein 258, Friedlein 259, Friedlein 260, Friedlein 261, Friedlein 262, Friedlein 263, Friedlein 264, Friedlein 265
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 258
-   :page: 258
 
 .. _sec-prop-07-08:
 .. _sec-prop-07:
@@ -19,10 +17,6 @@ Prop. I.7: Rigidity Lemma for Triangles on the Same Base
 
 .. picture:: 0272.g2.svg
    :alt: Euclid Book I Proposition 7 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 258–266). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION VII. THEOREM IV.
 

@@ -19,6 +19,10 @@ GEOMETOR Philosophical & Mathematical Commentary
 3. **Cross-Reference to the Six Parts of a Proposition**:
    While Chaps. V–IX of Prologue II (*Friedlein* 70–84) establish the architecture of :term:`stoicheiosis <stoicheiosis>`, :term:`problems <problema>`, and :term:`theorems <theorema>`, Proclus places his detailed analysis of the **Six Canonical Parts of a Geometric Proposition** (*Protasis, Ekthesis, Diorismos, Kataskeue, Apodeixis, Symperasma*) immediately after the Common Notions at `Friedlein 203–207` (see :ref:`sec-six-parts` in :doc:`../postulates-axioms/six_parts/index`).
 
+**Editorial Key (Friedlein 49–56)**: The classical Neoplatonic doctrine of :term:`mathematical imagination <phantasia>` and :term:`intelligible matter <hyle-noete>`: :term:`dianoia <dianoia>` unfolds its partless internal *logoi* by :term:`projection <probole>` onto the mirror-like screen of *phantasia*, reconciling universal apodictic necessity with plural congruent figures (cf. :cite:`Hoenen 1954 <hoenen:1954>`, Caput I §1 & Caput III, p. 67).
+
+**Editorial Key (Friedlein 64–70 — The Eudemian Summary)**: Excerpted from :person:`Eudemus of Rhodes's <eudemus>` lost :cite:`History of Geometry <eudemus:history-of-geometry>`, this priceless chronicle traces Greek geometry from Egyptian land-measurement through :person:`Thales <thales>`, :person:`Pythagoras <pythagoras>`, :person:`Oenopides <oenopides>`, :person:`Hippocrates of Chios <hippocrates-of-chios>`, :person:`Plato's <plato>` Academy, :person:`Leodamas <leodamas>`, :person:`Archytas <archytas>`, :person:`Theaetetus <theaetetus>`, :person:`Leon <leon>`, :person:`Eudoxus <eudoxus>`, :person:`Menaechmus <menaechmus>`, :person:`Theudius <theudius>`, and :person:`Philippus of Medma <philippus>` to :person:`Euclid <euclid>`.
+
 Friedlein Loci Cited in GEOMETOR (27 Loci in pp. 48–84)
 -------------------------------------------------------
 
@@ -79,3 +83,9 @@ Friedlein Loci Cited in GEOMETOR (27 Loci in pp. 48–84)
 * :ref:`Friedlein 84, 13 <conc-friedlein-84-13>` (:ref:`text <sec-prol2-method-principles>`) — Proclus's methodological remark at the close of Prologue II introducing his selective philosophical and mathematical commentary on the Definitions.
   - ``euclid`` (``proclus:in-euclid:84.13``): Heath Vol. I, p. 30 [folio ``0044``]
   - ``euclid`` (``proclus:in-euclid:84.13``): Heath Vol. I, p. 45 [folio ``0059``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 48–84; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

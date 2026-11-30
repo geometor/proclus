@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.10
 :breadcrumb_title: I.10
-:folio: Friedlein 277–280
+:folio: Friedlein 277
+:folios: Friedlein 277, Friedlein 278, Friedlein 279, Friedlein 280
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 277
-   :page: 277
 
 .. _sec-prop-10:
 
@@ -18,10 +16,6 @@ Prop. I.10: Bisection of a Finite Segment & Indivisible Lines
 
 .. picture:: 0281.g1.svg
    :alt: Euclid Book I Proposition 10 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 277–280). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION X. PROBLEM V.
 

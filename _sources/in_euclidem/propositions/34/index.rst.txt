@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.34
 :breadcrumb_title: I.34
-:folio: Friedlein 389–393
+:folio: Friedlein 388
+:folios: Friedlein 388, Friedlein 389, Friedlein 390, Friedlein 391, Friedlein 392, Friedlein 393
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 389
-   :page: 389
 
 .. _sec-prop-34:
 
@@ -18,10 +16,6 @@ Prop. I.34: Opposite Sides and Angles of Parallelograms & Bisection
 
 .. picture:: 0338.g1.svg
    :alt: Euclid Book I Proposition 34 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 389–393). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXXIV. THEOREM XXIV.
 

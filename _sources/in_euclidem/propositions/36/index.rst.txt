@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.36
 :breadcrumb_title: I.36
-:folio: Friedlein 400–403
+:folio: Friedlein 400
+:folios: Friedlein 400, Friedlein 401, Friedlein 402, Friedlein 403
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 400
-   :page: 400
 
 .. _sec-prop-36-41:
 .. _sec-prop-36:
@@ -19,10 +17,6 @@ Prop. I.36: Parallelograms on Equal Bases in the Same Parallels
 
 .. picture:: 0345.g1.svg
    :alt: Euclid Book I Proposition 36 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 400–403). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXXVI. THEOREM XXVI.
 

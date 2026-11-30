@@ -24,3 +24,9 @@ Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 330–333)
   - ``euclid`` (``proclus:in-euclid:331.8``): Heath Vol. I, p. 293 (Bk. I, propositions) [folio ``0307``]
 * :ref:`Friedlein 333, 5 <conc-friedlein-333-5>` (:ref:`text <sec-prop-22>`) — Commentary on Prop. I.23: Eudemus records that constructing an angle equal to a given rectilinear angle was 'rather the discovery of Oenopides'.
   - ``euclid`` (``proclus:in-euclid:333.5``): Heath Vol. I, p. 295 (Bk. I, propositions) [folio ``0309``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 330–333; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

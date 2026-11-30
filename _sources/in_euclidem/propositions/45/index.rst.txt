@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.45
 :breadcrumb_title: I.45
-:folio: Friedlein 421–423
+:folio: Friedlein 421
+:folios: Friedlein 421, Friedlein 423
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 421
-   :page: 421
 
 .. _sec-prop-45:
 
@@ -18,10 +16,6 @@ Prop. I.45: Application of a Parallelogram to a Given Rectilinear Figure
 
 .. picture:: 0359.g1.svg
    :alt: Euclid Book I Proposition 45 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 421–423). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XLV. PROBLEM XIII.
 

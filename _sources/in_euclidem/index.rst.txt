@@ -10,7 +10,7 @@
 :year: 470
 :year_label: ca. 470 CE
 :edition_year: 1873
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
 :folio: Friedlein 1–436
 :excerpt: Proclus's 5th-century Neoplatonic commentary preserving the Eudemian history of geometry, axiomatic philosophy, and the first principles of Euclid's Elements.
 :kicker: Friedlein 1873 & Taylor 1792 · Prologues · Principles · Propositions I.1–I.48
@@ -57,23 +57,6 @@ Scholarly Apparatus
 .. toctree::
    :maxdepth: 1
    :hidden:
-   :caption: Commentary Units
-
-   prologue-1/index
-   prologue-1/el
-   prologue-1/summary
-   prologue-1/notes
-   prologue-2/index
-   prologue-2/el
-   prologue-2/summary
-   prologue-2/notes
-   definitions/index
-   postulates-axioms/index
-   propositions/index
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
    :caption: Scholarly Apparatus
 
    concordance
@@ -87,3 +70,4 @@ Scholarly Apparatus
    :caption: Title Pages
 
    title-el
+   summary

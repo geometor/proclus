@@ -2,13 +2,11 @@
 :layout: book
 :canonical_id: I.Def.3
 :breadcrumb_title: I.Def.3
-:folio: Friedlein 103–109
+:folio: Friedlein 101
+:folios: Friedlein 101, Friedlein 102, Friedlein 103
 :book: Definitions
 :type: greek
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 101
-   :page: 101
 
 .. _sec-def-03-el:
 
@@ -16,10 +14,6 @@ Def. 3: Extremities of a Line & Homoeomeric Lines
 =================================================
 
 *Euclid*: :just:`I.def.3`
-
-.. note::
-
-   *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 103–109; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``). Switch tracks above for **English**, **Summary**, or **Notes**.
 
 Def. III. Γραμμῆς δὲ πέρατα σημεῖα.
 
@@ -47,12 +41,7 @@ Def. III. Γραμμῆς δὲ πέρατα σημεῖα.
 ἄπειρος, κατὰ δὲ τὴν τῆς αἰτίας τῆς περατοειδοῦς
 μέθεξιν πεπερασμένος. ἑαυτῷ γὰρ προελθὼν τῇ 
 ἐκείνης περιοχῇ κεκράτηται καὶ ὁρίζεται κατὰ τὴν 
-ἐκείνης ἕνωσιν. ὅθεν δὴ καὶ ἐν ταῖς εἰκόσι τὰ σημεῖα τὸ
-
-.. folio:: Friedlein 102
-   :page: 102
-
-πέρας καὶ τὴν ἀρχὴν καταλαμβάνοντα τῆς γραμμῆς
+ἐκείνης ἕνωσιν. ὅθεν δὴ καὶ ἐν ταῖς εἰκόσι τὰ σημεῖα τὸ πέρας καὶ τὴν ἀρχὴν καταλαμβάνοντα τῆς γραμμῆς
 ὁρίζειν αὐτὴν λέγεται. ἐκεῖ μὲν οὖν ἐστι τὸ πέρας
 ἐξῃρημένον τοῦ περατουμένου, ἐνταῦθα δὲ διττόν· ἐν
 αὐτῷ γὰρ ὑφέστηκε τῷ περατουμένῳ. καὶ τοῦτο 
@@ -76,12 +65,7 @@ Def. III. Γραμμῆς δὲ πέρατα σημεῖα.
 λαμβάνεται παρ' αὐτῷ.
 
 Πρὸς δὴ τούτοις κᾀκεῖνο ἐπιστάσεως ἄξιον ὂν μὴ
-παραδράμωμεν. πῶς γὰρ εἴρηται γραμμῆς πέρατα
-
-.. folio:: Friedlein 103
-   :page: 103
-
-σημεῖα, καὶ ποίας γραμμῆς; οὔτε γὰρ τῆς ἀπείρου
+παραδράμωμεν. πῶς γὰρ εἴρηται γραμμῆς πέρατα σημεῖα, καὶ ποίας γραμμῆς; οὔτε γὰρ τῆς ἀπείρου
 οὔτε πάσης τῆς πεπερασμένης· ἔστι γάρ τις γραμμὴ
 καὶ πεπερασμένη καὶ οὐκ ἔχουσα πέρατα σημεῖα. 
 τοιαύτη γὰρ ἡ κυκλικὴ αὐτὴ εἰς ἑαυτὴν συννεύουσα καὶ

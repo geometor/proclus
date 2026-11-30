@@ -22,3 +22,9 @@ Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 146–159)
   - ``euclid`` (``proclus:in-euclid:153.3``): Heath Vol. I, p. 185 [folio ``0199``]
 * :ref:`Friedlein 157, 10 <conc-friedlein-157-10>` (:ref:`text <sec-def-15-18>`) — Commentary on Def. 17 (Diameter): Thales's first demonstration (recorded by Eudemus) that the diameter bisects the circle.
   - ``euclid`` (``proclus:in-euclid:157.10``): Heath Vol. I, p. 185 [folio ``0199``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 146–159; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

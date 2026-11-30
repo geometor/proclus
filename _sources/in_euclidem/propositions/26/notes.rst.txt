@@ -15,6 +15,8 @@ GEOMETOR Philosophical & Mathematical Commentary
 
 Proclus's commentary on :just:`Prop. I.26 <I.26>` (*Friedlein* pp. 347–353) forms an essential link in Book I's systematic construction of plane geometry.
 
+**Editorial Key (Friedlein 352, 14–18)**: On :just:`Prop. I.26 <I.26>`, :person:`Eudemus <eudemus>` attributes ASA triangle congruence to :person:`Thales <thales>`, noting that measuring the distance of ships at sea necessarily relies upon this theorem.
+
 Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 347–353)
 -------------------------------------------------------------------------
 
@@ -24,3 +26,9 @@ Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 347–353)
   - ``euclid`` (``proclus:in-euclid:351``): Heath Vol. I, p. 306 (Bk. I, propositions) [folio ``0320``]
 * :ref:`Friedlein 352, 14–18 <conc-friedlein-352-14-18>` (:ref:`text <sec-prop-26>`) — Eudemus's famous report in his History of Geometry attributing Prop. I.26 to Thales, who must have used it in his method of finding the distance of ships at sea.
   - ``euclid`` (``proclus:in-euclid:352.14-18``): Heath Vol. I, p. 36 (chapter_iv) [folio ``0050``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 347–353; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

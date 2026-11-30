@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.15
 :breadcrumb_title: I.15
-:folio: Friedlein 298–305
+:folio: Friedlein 298
+:folios: Friedlein 298, Friedlein 299, Friedlein 300, Friedlein 301, Friedlein 302, Friedlein 303, Friedlein 304, Friedlein 305
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 298
-   :page: 298
 
 .. _sec-prop-15:
 
@@ -18,10 +16,6 @@ Prop. I.15: Vertical Angles & Proclus's Excursus on Porisms
 
 .. picture:: 0291.g2.svg
    :alt: Euclid Book I Proposition 15 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 298–305). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XV. THEOREM VIII.
 

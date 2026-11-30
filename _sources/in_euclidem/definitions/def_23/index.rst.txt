@@ -2,23 +2,17 @@
 :layout: book
 :canonical_id: I.Def.23
 :breadcrumb_title: I.Def.23
-:folio: Friedlein 175–177
+:folio: Friedlein 175
+:folios: Friedlein 175, Friedlein 176, Friedlein 177
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 175
-   :page: 175
 
 .. _sec-def-23:
 
 Def. 23: Parallel Straight Lines (Euclid, Posidonius & Geminus)
 ===============================================================
 
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 175–177). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-*Euclidean Reference*: :just:`I.def.23` · *Friedlein pp. 175–177*
+*Euclidean Reference*: :just:`I.def.23`
 
 DEFINITION XXXV.
 

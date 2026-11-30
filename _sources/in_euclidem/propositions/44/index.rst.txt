@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.44
 :breadcrumb_title: I.44
-:folio: Friedlein 419–421
+:folio: Friedlein 419
+:folios: Friedlein 419, Friedlein 420, Friedlein 421, Friedlein 422
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 419
-   :page: 419
 
 .. _sec-prop-44-45:
 .. _sec-prop-44:
@@ -19,12 +17,6 @@ Prop. I.44: Pythagorean Application of Areas to a Segment (Parabole)
 
 .. picture:: 0356.g1.svg
    :alt: Euclid Book I Proposition 44 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 419–421). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-**Editorial Key (Friedlein 419–420)**: On :just:`Prop. I.44 <I.44>`, :person:`Eudemus <eudemus>` testifies that :term:`parabole <parabole>` (exact application), :term:`hyperbole <hyperbole>` (exceeding), and :term:`elleipsis <elleipsis>` (falling-short) are ancient discoveries of the Pythagorean muse, later transferred by :person:`Apollonius <apollonius>` to the conic sections.
 
 PROPOSITION XLIV. PROBLEM XII.
 

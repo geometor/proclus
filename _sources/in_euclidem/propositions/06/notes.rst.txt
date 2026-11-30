@@ -26,3 +26,9 @@ Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 251–258)
   - ``euclid`` (``proclus:in-euclid:254.22-27``): Heath Vol. I, p. 136 (chapter_ix) [folio ``0150``]
 * :ref:`Friedlein 255, 8–26 <conc-friedlein-255-8-26>` (:ref:`text <sec-prop-06>`) — Correspondence between Reductio ad Absurdum and geometric Analysis, and why difficult converses are characteristically established indirectly.
   - ``euclid`` (``proclus:in-euclid:255.8-26``): Heath Vol. I, p. 137 (chapter_ix) [folio ``0151``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 251–258; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

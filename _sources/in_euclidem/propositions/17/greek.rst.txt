@@ -2,13 +2,11 @@
 :layout: book
 :canonical_id: I.17
 :breadcrumb_title: I.17
-:folio: Friedlein 310–312
+:folio: Friedlein 310
+:folios: Friedlein 310, Friedlein 311, Friedlein 312
 :book: Book I: Propositions
 :type: greek
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 310
-   :page: 310
 
 .. _sec-prop-17-el:
 
@@ -16,10 +14,6 @@ Prop. I.17: Παντὸς τριγώνου δύο γωνίαι δύο ὀρθῶ
 ==========================================================
 
 *Euclid*: :just:`I.17`
-
-.. note::
-
-   *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 310–312; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``). Switch tracks above for **English**, **Summary**, or **Notes**.
 
 ΧΥ͂Π, ἔϊθον. Χ. Παντὸς τριγώνου αἷ δίο 1 γωνίαι δύο ὀρθῶν ἑλασσονές εἰσι πάντη μεταλαμβανόμεναι.
 
@@ -30,9 +24,6 @@ Prop. I.17: Παντὸς τριγώνου δύο γωνίαι δύο ὀρθῶ
 90 γένεσιν ἀπιδόντα τῶν τριγώνων τὴν αἰτίαν εὑρεῖν
 
 1 εἰ καὶ ἐντὸς ονιίθδδο ἡ ΠΗ. [εἰ οἱ. 8, 0 Ῥγοῦδβ.
-
-.. folio:: Friedlein 311
-   :page: 311
 
 “« ’ ᾿ ὌΠ τοῦ προκειμένου συμπτώματος. ἔστωσαν οὐν αἱ αβ
 
@@ -49,9 +40,6 @@ Prop. I.17: Παντὸς τριγώνου δύο γωνίαι δύο ὀρθῶ
 ἂν αἴτιον εἴη; ἀλλ᾽ ὅπερ εἶπον τὸ μὲν αἴτιόν ἐστι τὸ ῥηθέν, ἡ σύνευσις τῶν εὐθειῶν [ ἐπὶ τὴν βάσιν ἐλαττοῦσα τὰς ὀρθάς.
 
 8--10 Ῥυϊουὶ βραγδο 2 ἐγ δηραϊαπι ἃ δα ἱπβοτίρδίί. [ἢ δἰίοσα ἤρφατα, ᾳυδιη 8 οπιϊβὶς, ἰῃὰ Η οἱ Ζ Ἰἰξίοτδα ἃ β 88πῖ ρογπιίδίδθ.
-
-.. folio:: Friedlein 312
-   :page: 312
 
 Τοῦ δὲ στοιχειωτοῦ διὰ τῆς ἐκτὸς γωνίας δείξαντος τὸ ζητούμενον φέρε καὶ μὴ προσεκβάλλοντές τινα τῶν πλευρῶν τὸ αὐτὸ κατασχευάσωμεν. ἔστω τρίγω-
 

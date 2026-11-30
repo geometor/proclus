@@ -28,7 +28,8 @@ Comprising **Friedlein pp. 208–436** (*Books III & IV* of Taylor's division), 
 Architectural Structure of Book I
 ---------------------------------
 
-### Triangles, Congruence & Perpendiculars (Props. I.1–I.15, *Friedlein* 208–305)
+Triangles, Congruence & Perpendiculars (Props. I.1–I.15, *Friedlein* 208–305)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In the first fifteen propositions of Book I (*Friedlein* pp. 208–305), :person:`Euclid <euclid>` establishes the elementary constructive toolkit, fundamental triangle congruence laws, bisections, perpendiculars, and linear angle relations—all without ever invoking parallel lines:
 
@@ -45,7 +46,8 @@ In the first fifteen propositions of Book I (*Friedlein* pp. 208–305), :person
    - :just:`Props. I.11–I.12 <I.12>` erect and drop perpendiculars, recording :person:`Apollonius's <apollonius>` constructions and :person:`Oenopides of Chios's <oenopides>` astronomical term :term:`kata gnomona <gnomon>` (*Friedlein* 283).
    - :just:`Props. I.13–I.15 <I.15>` establish supplementary and vertical angles (discovered by :person:`Thales <thales>`, proved scientifically by Euclid, *Friedlein* 299) and conclude with Proclus's famous **Excursus on Porisms** (*Friedlein* 301–305).
 
-### Inequalities, Parallels & Angle-Sum (Props. I.16–I.32, *Friedlein* 305–384)
+Inequalities, Parallels & Angle-Sum (Props. I.16–I.32, *Friedlein* 305–384)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spanning the second half of Proclus's Book III and the dramatic opening of Book IV (*Friedlein* pp. 305–384), **Propositions I.16–I.32** carry Euclidean geometry from **absolute (neutral) triangle inequalities** across the **watershed of the Parallel Postulate** to the **universal interior angle-sum of the triangle**:
 
@@ -61,7 +63,8 @@ Spanning the second half of Proclus's Book III and the dramatic opening of Book 
 3. **The Triangle Angle-Sum & Pythagorean Demonstration (:just:`I.32`, *Friedlein* 376–384)**:
    - :just:`Prop. I.32 <I.32>` proves that the exterior angle equals the two remote interiors and the three interior angles equal two right angles. Proclus preserves **the ancient Pythagorean proof** via :person:`Eudemus <eudemus>` (*Friedlein* 379, 2–15), analyzes :person:`Aristotle's <aristotle>` doctrine of commensurately universal (*καθόλου πρῶτον*) demonstration, and generalizes the interior angle-sum to any convex :math:`n`-gon as :math:`(2n - 4)` right angles (*Friedlein* 383).
 
-### Areas, Application & Pythagoras (Props. I.33–I.48, *Friedlein* 384–436)
+Areas, Application & Pythagoras (Props. I.33–I.48, *Friedlein* 384–436)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In the grand finale of Book I (*Friedlein* pp. 384–432), :person:`Euclid <euclid>` ascends from congruence to **equivalence of area**, culminating in the **Pythagorean Application of Areas** and **the Theorem of Pythagoras**:
 
@@ -80,7 +83,8 @@ In the grand finale of Book I (*Friedlein* pp. 384–432), :person:`Euclid <eucl
 GEOMETOR Philosophical & Mathematical Commentary
 ------------------------------------------------
 
-### Foundational Critiques & Symmetry (Props. I.1–I.15)
+Foundational Critiques & Symmetry (Props. I.1–I.15)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. **Zeno of Sidon's Continuity & Uniqueness Critiques (`Friedlein 214–218`)**:
    In :just:`Prop. I.1 <I.1>`, two questions arise that modern axiomatics (Pasch, Hilbert) later formalized: (a) why must the two circles intersect? and (b) as :person:`Zeno of Sidon <zeno-of-sidon>` asked, how do we know the two radii :math:`CA, CB` do not share a common segment near :math:`C`? In `geometor/model`, exact polynomial intersection of the two unit circles :math:`(x)^2 + y^2 = 1` and :math:`(x - 1)^2 + y^2 = 1` algebraically exhibits the two conjugate equilateral vertices :math:`(1/2, \pm \sqrt{3}/2)` over :math:`\mathbb{Q}(\sqrt{3})`, while Zeno's uniqueness critique highlights the implicit uniqueness content of :just:`Postulates 1–2 <I.post.1>` defended by :person:`Posidonius <posidonius>`.
@@ -89,7 +93,8 @@ GEOMETOR Philosophical & Mathematical Commentary
 3. **Trisection, Indivisible Lines & Oenopides' Gnomon (`Friedlein 272–289`)**:
    Proclus's distinction between straightedge-and-compass angle bisection (:just:`I.9 <I.9>`) and general angle trisection (`Friedlein 272`, requiring cubic/transcendental curves—conics, conchoids, or quadratrices) anticipates Wantzel's 1837 algebraic degree criterion (:math:`2^k` vs. degree :math:`3`), while :person:`Oenopides' <oenopides>` astronomical perpendicular (:just:`I.12 <I.12>`, `Friedlein 283, 7–10`) anchors Book I's constructive restrictions in classical celestial measurement.
 
-### Neutral Geometry & The Deductive Fault Line (Props. I.16–I.32)
+Neutral Geometry & The Deductive Fault Line (Props. I.16–I.32)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. **Neutral vs. Euclidean Geometry (`I.16`–`I.28` vs. `I.29`–`I.32`)**:
    Proclus's commentary makes visible the exact deductive fault line of Book I: every proposition through :just:`Prop. I.28 <I.28>` belongs to **neutral (absolute) geometry**, independent of :just:`Postulate 5 <I.post.5>` (provided straight lines are unbounded, as assumed in :just:`Prop. I.16 <I.16>`). Note Taylor's two 1792 typographic heading misprints in this span—`PROPOSITION XXIV` for `XXI` and `PROPOSITION XV` for `XXVI`—silently corrected in our English section headings.
@@ -100,7 +105,8 @@ GEOMETOR Philosophical & Mathematical Commentary
 3. **The Pythagorean Angle-Sum Proof (`Friedlein 379, 2–15`)**:
    Preserved from :person:`Eudemus <eudemus>`, the Pythagorean proof of :just:`Prop. I.32 <I.32>` draws a single line :math:`DE \parallel BC` through vertex :math:`A`, immediately exhibiting the three angles of :math:`\triangle ABC` assembled into a straight angle (:math:`2R`) around :math:`A` via alternate interior angles (:just:`I.29 <I.29>`) and :just:`Prop. I.13 <I.13>`.
 
-### Locus Theorems, Area Application & Pythagoras (Props. I.33–I.48)
+Locus Theorems, Area Application & Pythagoras (Props. I.33–I.48)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. **Locus Theorems (`Friedlein 394–396`) & Textual Lacuna at `I.36`–`I.37` (`Friedlein 403, 5`)**:
    Proclus's recognition of :just:`Prop. I.35 <I.35>` as the prototype of **locus theorems** (:term:`τοπικὰ θεωρήματα <topikon-theorema>`) links elementary area-shearing to higher Greek locus geometry (:person:`Hermotimus <hermotimus>`, Aristaeus, :person:`Apollonius <apollonius>`). Note at `Friedlein 403, 5` (cited by :cite:`Heath <heath:1926>`, Vol. I, p. 332) a famous manuscript lacuna spanning the end of Proclus's note on :just:`I.36 <I.36>` and the opening of :just:`I.37 <I.37>`, present in all extant Greek codices and noted by :person:`Barocius <barocius>` and :person:`Friedlein <friedlein>`. (Also note Taylor's 1792 heading misprint `PROPOSITION LXVIII` for `XLVIII`, normalized in our heading.)

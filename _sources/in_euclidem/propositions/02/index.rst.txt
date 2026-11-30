@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.2
 :breadcrumb_title: I.2
-:folio: Friedlein 220–229
+:folio: Friedlein 220
+:folios: Friedlein 220, Friedlein 221, Friedlein 222, Friedlein 223, Friedlein 224, Friedlein 225, Friedlein 226, Friedlein 227, Friedlein 228
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 220
-   :page: 220
 
 .. _sec-prop-02-03:
 .. _sec-prop-02:
@@ -19,10 +17,6 @@ Prop. I.2: Transferring a Segment to a Given Point
 
 .. picture:: 0258.g1.svg
    :alt: Euclid Book I Proposition 2 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 220–229). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION II. PROBLEM II.
 

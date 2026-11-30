@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.35
 :breadcrumb_title: I.35
-:folio: Friedlein 394–400
+:folio: Friedlein 394
+:folios: Friedlein 394, Friedlein 395, Friedlein 396, Friedlein 397, Friedlein 398, Friedlein 399, Friedlein 400
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 394
-   :page: 394
 
 .. _sec-prop-35:
 
@@ -18,10 +16,6 @@ Prop. I.35: Parallelograms on the Same Base & Birth of Locus Theorems
 
 .. picture:: 0341.g1.svg
    :alt: Euclid Book I Proposition 35 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 394–400). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXXV. THEOREM XXV.
 

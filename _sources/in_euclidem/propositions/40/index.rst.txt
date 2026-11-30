@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.40
 :breadcrumb_title: I.40
-:folio: Friedlein 410–412
+:folio: Friedlein 410
+:folios: Friedlein 410, Friedlein 411, Friedlein 412
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 410
-   :page: 410
 
 .. _sec-prop-40:
 
@@ -18,10 +16,6 @@ Prop. I.40: Equal Triangles on Equal Bases Are in the Same Parallels
 
 .. picture:: 0351.g1.svg
    :alt: Euclid Book I Proposition 40 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 410–412). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XL. THEOREM XXX.
 

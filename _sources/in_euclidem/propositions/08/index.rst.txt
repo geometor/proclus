@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.8
 :breadcrumb_title: I.8
-:folio: Friedlein 266–269
+:folio: Friedlein 266
+:folios: Friedlein 266, Friedlein 267, Friedlein 268, Friedlein 269
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 266
-   :page: 266
 
 .. _sec-prop-08:
 
@@ -18,10 +16,6 @@ Prop. I.8: Second Congruence Theorem (SSS) & Philo's Proof
 
 .. picture:: 0275.g1.svg
    :alt: Euclid Book I Proposition 8 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 266–269). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION VIII. THEOREM V.
 

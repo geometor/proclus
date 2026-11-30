@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.38
 :breadcrumb_title: I.38
-:folio: Friedlein 405–407
+:folio: Friedlein 405
+:folios: Friedlein 405, Friedlein 406, Friedlein 407
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 405
-   :page: 405
 
 .. _sec-prop-38:
 
@@ -18,10 +16,6 @@ Prop. I.38: Triangles on Equal Bases in the Same Parallels
 
 .. picture:: 0347.g1.svg
    :alt: Euclid Book I Proposition 38 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 405–407). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXXVIII. THEOREM XXVII.
 
