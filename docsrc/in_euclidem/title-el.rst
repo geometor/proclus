@@ -40,7 +40,7 @@
 Κριτικὸς Μηχανισμός
 -------------------
 
-* :doc:`concordance`
-* :doc:`bibliography`
+* :doc:`/concordance/index`
+* :doc:`/bibliography/index`
 * :doc:`people/index`
 * :doc:`glossary`

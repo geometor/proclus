@@ -28,4 +28,4 @@ Textual Witnesses & Apparatus
 
 * **Critical Greek Text**: :person:`Gottfried Friedlein <friedlein>`, *Procli Diadochi in primum Euclidis Elementorum librum commentarii* (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).
 * **English Translation**: :person:`Thomas Taylor <taylor>`, *The Philosophical and Mathematical Commentaries of Proclus on the First Book of Euclid's Elements* (:cite:`Vol. I <taylor:1788>` & :cite:`Vol. II <taylor:1789>`, London, 1788–1789 / 1792).
-* **Cross-Corpus Concordance**: All **164 canonical Friedlein loci** cited across :cite:`Heath's Elements <heath:1926>` (``geometor/euclid``) and :cite:`Hoenen's De Noetica Geometriae <hoenen:1954>` (``geometor/hoenen``) are indexed in the :doc:`Friedlein Citation Concordance <concordance>`.
+* **Cross-Corpus Concordance**: All **164 canonical Friedlein loci** cited across :cite:`Heath's Elements <heath:1926>` (``geometor/euclid``) and :cite:`Hoenen's De Noetica Geometriae <hoenen:1954>` (``geometor/hoenen``) are indexed in the :doc:`Friedlein Citation Concordance </concordance/index>`.
