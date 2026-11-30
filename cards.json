@@ -498,21 +498,71 @@
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/barocius-1560": {
+      "id": "concordance/barocius-1560",
+      "docname": "concordance/barocius-1560",
+      "type": "reference",
+      "title": "Barocius 1560",
+      "url": "https://geometor.github.io/proclus/concordance/barocius-1560.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Franciscus Barocius (Francesco Barozzi) (1533) — Procli Diadochi Lycii in primum Euclidis Elementorum librum commentariorum ad universam mathematicam disciplinam principium Franciscus Barocius (Francesco…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Barocius 1560",
+      "facets": {
+        "year": "1533",
+        "year_sort": 1533,
+        "year_display": "1533",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "barocius_1560"
+      },
+      "labels": [
+        "cite-barocius-1560"
+      ]
+    },
+    "concordance/grynaeus-1533": {
+      "id": "concordance/grynaeus-1533",
+      "docname": "concordance/grynaeus-1533",
+      "type": "reference",
+      "title": "Grynaeus 1533",
+      "url": "https://geometor.github.io/proclus/concordance/grynaeus-1533.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Simon Grynaeus (ed.) (1533) — Εὐκλείδου Στοιχείων βιβλ. ιε΄ … Procli in primum Euclidis Elementorum librum commentariorum libri IIII (Editio Princeps) Simon Grynaeus (ed.) — Εὐκλείδου Στοιχείων βιβλ. ιε΄ ……",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Grynaeus 1533",
+      "facets": {
+        "year": "1533",
+        "year_sort": 1533,
+        "year_display": "1533",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "grynaeus_1533"
+      },
+      "labels": [
+        "cite-grynaeus-1533"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/proclus/concordance.html",
+      "url": "https://geometor.github.io/proclus/concordance/",
       "kicker": "GEOMETOR • proclus",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following proclus.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "proclus-concordance",
-        "cite-barocius-1560",
-        "cite-grynaeus-1533"
+        "proclus-concordance"
       ]
     },
     "in_euclidem/concordance": {
@@ -7713,6 +7763,9 @@
           "Greek"
         ]
       },
+      "bib": {
+        "citation_key": "friedlein_1873_teubner"
+      },
       "labels": [
         "source-friedlein-1873-teubner"
       ]
@@ -7829,6 +7882,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "taylor_1792_gutenberg"
+      },
       "labels": [
         "source-taylor-1792-gutenberg"
       ]
@@ -7874,9 +7930,9 @@
     "cite-plato-rep-vii-525a-534e": "bibliography/plato-rep-vii-525a-534e",
     "cite-plato-timaeus-31c-36d": "bibliography/plato-timaeus-31c-36d",
     "cite-ptolemy-parallel-lines": "bibliography/ptolemy-parallel-lines",
-    "proclus-concordance": "concordance",
-    "cite-barocius-1560": "concordance",
-    "cite-grynaeus-1533": "concordance",
+    "cite-barocius-1560": "concordance/barocius-1560",
+    "cite-grynaeus-1533": "concordance/grynaeus-1533",
+    "proclus-concordance": "concordance/index",
     "friedlein-concordance": "in_euclidem/concordance",
     "concordance-prologue-1": "in_euclidem/concordance",
     "conc-friedlein-12-14": "in_euclidem/concordance",
