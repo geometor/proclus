@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.26
 :breadcrumb_title: I.26
-:folio: Friedlein 347–353
+:folio: Friedlein 347
+:folios: Friedlein 347, Friedlein 348, Friedlein 349, Friedlein 350, Friedlein 351, Friedlein 352, Friedlein 353
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 347
-   :page: 347
 
 .. _sec-prop-26:
 
@@ -18,12 +16,6 @@ Prop. I.26: Congruence by ASA and AAS & Thales' Ship Distance Theorem
 
 .. picture:: 0316.g1.svg
    :alt: Euclid Book I Proposition 26 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 347–353). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-**Editorial Key (Friedlein 352, 14–18)**: On :just:`Prop. I.26 <I.26>`, :person:`Eudemus <eudemus>` attributes ASA triangle congruence to :person:`Thales <thales>`, noting that measuring the distance of ships at sea necessarily relies upon this theorem.
 
 PROPOSITION XXVI. THEOREM XVII.
 

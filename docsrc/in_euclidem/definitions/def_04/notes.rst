@@ -24,3 +24,9 @@ Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 109–113)
   - ``euclid`` (``proclus:in-euclid:111.9-20``): Heath Vol. I, p. 161 [folio ``0175``]
 * :ref:`Friedlein 112, 1 <conc-friedlein-112-1>` (:ref:`text <sec-def-04>`) — Perseus's discovery of the three spiric curves (sections of the torus/spira) and quotation of Perseus's dedicatory epigram.
   - ``euclid`` (``proclus:in-euclid:112.1``): Heath Vol. I, p. 162 [folio ``0176``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 109–113; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

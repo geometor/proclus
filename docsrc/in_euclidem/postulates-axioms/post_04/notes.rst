@@ -22,3 +22,9 @@ Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 188–191)
   - ``euclid`` (``proclus:in-euclid:189.190``): Heath Vol. I, p. 25 [folio ``0039``]
 * :ref:`Friedlein 189, 11 <conc-friedlein-189-11>` (:ref:`text <sec-post-4>`) — Geminus's attempted proof of Postulate 4 (that all right angles are equal) from the uniformity of right-angled inclination.
   - ``euclid`` (``proclus:in-euclid:189.11``): Heath Vol. I, p. 201 [folio ``0215``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 188–191; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

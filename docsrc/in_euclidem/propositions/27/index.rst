@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.27
 :breadcrumb_title: I.27
-:folio: Friedlein 354–360
+:folio: Friedlein 354
+:folios: Friedlein 354, Friedlein 355, Friedlein 356, Friedlein 357, Friedlein 358, Friedlein 359, Friedlein 360, Friedlein 361
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 354
-   :page: 354
 
 .. _sec-prop-27-28:
 .. _sec-prop-27:
@@ -19,10 +17,6 @@ Prop. I.27: Alternate Angles Imply Parallel Lines (Book IV Opening)
 
 .. picture:: 0321.g1.svg
    :alt: Euclid Book I Proposition 27 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 354–360). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 BOOK IV.
 

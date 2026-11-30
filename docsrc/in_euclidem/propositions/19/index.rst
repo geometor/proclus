@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.19
 :breadcrumb_title: I.19
-:folio: Friedlein 317–321
+:folio: Friedlein 317
+:folios: Friedlein 317, Friedlein 319, Friedlein 320, Friedlein 321
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 317
-   :page: 317
 
 .. _sec-prop-19:
 
@@ -18,10 +16,6 @@ Prop. I.19: Greater Angle Subtended by Greater Side
 
 .. picture:: 0298.g1.svg
    :alt: Euclid Book I Proposition 19 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 317–321). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XIX. THEOREM XII.
 

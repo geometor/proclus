@@ -15,6 +15,8 @@ GEOMETOR Philosophical & Mathematical Commentary
 
 Mediating the Academy debate between :person:`Speusippus <speusippus>` and :person:`Menaechmus <menaechmus>`, Proclus codifies the **six canonical parts** of a complete Euclidean proposition (*Friedlein* 203–207): :term:`protasis`, :term:`ekthesis`, :term:`diorismos`, :term:`kataskeue`, :term:`apodeixis`, and :term:`symperasma`.
 
+**Editorial Key (Friedlein 203–207 — The Six Canonical Parts)**: Every complete proposition comprises six formal moments: (1) :term:`πρότασις <protasis>` (enunciation, Taylor: *proposition*), (2) :term:`ἔκθεσις <ekthesis>` (setting-out, Taylor: *exposition*), (3) :term:`διορισμός <diorismos>` (specification, Taylor: *determination*), (4) :term:`κατασκευή <kataskeue>` (construction), (5) :term:`ἀπόδειξις <apodeixis>` (demonstration), and (6) :term:`συμπέρασμα <symperasma>` (conclusion, Taylor: *epilogue*).
+
 Friedlein Loci Cited in GEOMETOR (5 Loci in pp. 199–207)
 --------------------------------------------------------
 
@@ -28,3 +30,9 @@ Friedlein Loci Cited in GEOMETOR (5 Loci in pp. 199–207)
   - ``euclid`` (``proclus:in-euclid:205.13-15``): Heath Vol. I, p. 132 [folio ``0146``]
 * :ref:`Friedlein 207, 4–25 <conc-friedlein-207-4-25>` (:ref:`text <sec-six-parts>`) — When Ekthesis and Kataskeue may be omitted (as in universal arithmetic propositions), and how Symperasma converts the particular proof back to the universal Protasis.
   - ``euclid`` (``proclus:in-euclid:207.4-25``): Heath Vol. I, p. 131 [folio ``0145``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 199–207; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

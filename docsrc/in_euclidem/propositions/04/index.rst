@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.4
 :breadcrumb_title: I.4
-:folio: Friedlein 233–243
+:folio: Friedlein 233
+:folios: Friedlein 233, Friedlein 234, Friedlein 235, Friedlein 236, Friedlein 237, Friedlein 238, Friedlein 239, Friedlein 240, Friedlein 241, Friedlein 242, Friedlein 243
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 233
-   :page: 233
 
 .. _sec-prop-04:
 
@@ -18,10 +16,6 @@ Prop. I.4: First Congruence Theorem (SAS) & Superposition
 
 .. picture:: 0261.g1.svg
    :alt: Euclid Book I Proposition 4 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 233–243). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION IV. THEOREM I.
 

@@ -2,23 +2,17 @@
 :layout: book
 :canonical_id: I.Post.4
 :breadcrumb_title: I.Post.4
-:folio: Friedlein 188–191
+:folio: Friedlein 188
+:folios: Friedlein 188, Friedlein 189, Friedlein 190, Friedlein 191
 :book: Postulates & Axioms
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 188
-   :page: 188
 
 .. _sec-post-4:
 
 Postulate 4: Equality of All Right Angles
 =========================================
 
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 188–191). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-*Euclidean Reference*: :just:`I.post.4` · *Friedlein pp. 188–191*
+*Euclidean Reference*: :just:`I.post.4`
 
 IV.
 
@@ -39,4 +33,3 @@ and on them let the semicircles *a e b*, *b f c*, with a proper centre and inter
 [Illustration]
 
 And hence, it appears, that all right angles are mutually equal to each other, and that not every thing equal to a right angle, is consequently a right angle: for if it be not rectilinear, how can it be called right. But it is also manifest from this Petition, that angular rectitude is allied to equality, in the same manner as acuteness and obtuseness are related to inequality. For rectitude and equality, as also similitude, are of the same co-ordination, (for each exists under bound): but acuteness and obtuseness, as also dissimilitude, are of the same series with inequality. For they are all produced from *bound* and *infinite*. Hence some, regarding the quantity of angles, say, that a right angle is equal to a right: but others, considering their quality, affirm that one is similar to another. For similitude in qualities is the same as equality in quantities.
-

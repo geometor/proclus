@@ -34,3 +34,9 @@ Friedlein Loci Cited in GEOMETOR (8 Loci in pp. 298–305)
   - ``euclid`` (``proclus:in-euclid:304-2``): Heath Vol. II, p. 109 (Bk. IV, propositions) [folio ``0115``]
 * :ref:`Friedlein 305, 24 <conc-friedlein-305-24>` (:ref:`text <sec-prop-15>`) — Opening of Prop. I.16 commentary: why omitting the construction misleads critics like Philippus into questioning the exterior-angle enunciation.
   - ``euclid`` (``proclus:in-euclid:305.24``): Heath Vol. I, p. 20 (chapter_iii) [folio ``0034``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 298–305; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

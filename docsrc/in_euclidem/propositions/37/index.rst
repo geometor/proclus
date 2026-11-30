@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.37
 :breadcrumb_title: I.37
-:folio: Friedlein 403–405
+:folio: Friedlein 403
+:folios: Friedlein 403, Friedlein 404, Friedlein 405
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 403
-   :page: 403
 
 .. _sec-prop-37:
 
@@ -18,10 +16,6 @@ Prop. I.37: Triangles on the Same Base in the Same Parallels
 
 .. picture:: 0346.g1.svg
    :alt: Euclid Book I Proposition 37 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 403–405). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXXVII. THEOREM XXVII.
 

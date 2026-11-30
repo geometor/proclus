@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.41
 :breadcrumb_title: I.41
-:folio: Friedlein 412–415
+:folio: Friedlein 412
+:folios: Friedlein 412, Friedlein 413, Friedlein 414, Friedlein 415
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 412
-   :page: 412
 
 .. _sec-prop-41:
 
@@ -18,10 +16,6 @@ Prop. I.41: Parallelogram is Double the Triangle on the Same Base
 
 .. picture:: 0352.g1.svg
    :alt: Euclid Book I Proposition 41 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 412–415). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XLI. THEOREM XXXI.
 

@@ -15,6 +15,8 @@ GEOMETOR Philosophical & Mathematical Commentary
 
 Proclus's commentary on :just:`Prop. I.5 <I.5>` (*Friedlein* pp. 244–251) forms an essential link in Book I's systematic construction of plane geometry.
 
+**Editorial Key (Friedlein 248–251)**: Commentary on :just:`Prop. I.5 <I.5>` (*pons asinorum*) recording :person:`Thales's <thales>` discovery and :person:`Pappus's <pappus>` zero-construction symmetry proof (:cite:`Collectio <pappus:collectio>`, comparing :math:`\triangle ABC` with :math:`\triangle ACB`).
+
 Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 244–251)
 -------------------------------------------------------------------------
 
@@ -26,3 +28,9 @@ Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 244–251)
   - ``euclid`` (``proclus:in-euclid:250.20``): Heath Vol. I, p. 252 (Bk. I, propositions) [folio ``0266``]
 * :ref:`Friedlein 251, 2–11 <conc-friedlein-251-2-11>` (:ref:`text <sec-prop-05>`) — Geminus's classification of theorems and introductory transition to the theory of geometric conversion.
   - ``euclid`` (``proclus:in-euclid:251.2-11``): Heath Vol. I, p. 41 (chapter_iv) [folio ``0055``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 244–251; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

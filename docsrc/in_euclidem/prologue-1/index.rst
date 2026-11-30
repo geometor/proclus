@@ -1,7 +1,8 @@
 :order: 10
 :type: chapter
 :canonical_id: prologue-1
-:folio: Friedlein 3–47
+:folio: Friedlein 1
+:folios: Friedlein 1, Friedlein 3, Friedlein 4, Friedlein 5, Friedlein 6, Friedlein 7, Friedlein 8, Friedlein 9, Friedlein 10, Friedlein 11, Friedlein 12, Friedlein 13, Friedlein 14, Friedlein 15, Friedlein 16, Friedlein 17, Friedlein 18, Friedlein 19, Friedlein 20, Friedlein 21, Friedlein 22, Friedlein 23, Friedlein 24, Friedlein 25, Friedlein 26, Friedlein 27, Friedlein 28, Friedlein 29, Friedlein 30, Friedlein 31, Friedlein 32, Friedlein 33, Friedlein 34, Friedlein 35, Friedlein 36, Friedlein 37, Friedlein 38, Friedlein 39, Friedlein 40, Friedlein 41, Friedlein 42, Friedlein 43, Friedlein 44, Friedlein 45, Friedlein 46, Friedlein 47
 :book: Prologue I
 
 .. _unit-prologue-1-en:
@@ -9,23 +10,10 @@
 Prologue Part I: Mathematical Being & Common Science
 ====================================================
 
-*Intermediate Being (Metaxy), Limit & Unlimited, Common Mathematical Principles, Critique of Abstraction, and the Ascent to Dialectic* — **Friedlein (1873) pp. 3–47** · *Book I (Chaps. I–XV)*
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 3–47). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
 .. _sec-prol1-metaxy:
 
 Chap. I: Intermediate Mathematical Essence (Metaxy)
 ---------------------------------------------------
-
-.. folio:: Friedlein 1
-   :page: 1
-
-*Friedlein pp. 1–5*
-
-**Editorial Key (Friedlein 3–5)**: :person:`Proclus <proclus>` opens by establishing :term:`mathematical essence <ousia-mathematike>` as ontologically :term:`intermediate <metaxy>` between indivisible intelligibles grasped by :term:`nous <nous>` and divisible sensibles grasped by :term:`opinion <doxa>` (:cite:`Republic VI, 509d–511e <plato:rep:VI.510b-511d>`).
 
 CHAP. I.
 
@@ -38,11 +26,6 @@ It is necessary that the mathematical essence should neither be separated from t
 Chap. II: Limit (Peras) and the Unlimited (Apeiron)
 ---------------------------------------------------
 
-.. folio:: Friedlein 5
-   :page: 5
-
-*Friedlein pp. 5–7*
-
 CHAP. II.
 
 *Concerning the common Principles of Beings, and of the Mathematical Essence, bound and infinite.*
@@ -53,11 +36,6 @@ But it is necessary that, considering the principles of the whole mathematical e
 
 Chap. III–IV: Common Theorems Pervading All Mathematics
 -------------------------------------------------------
-
-.. folio:: Friedlein 7
-   :page: 7
-
-*Friedlein pp. 7–11*
 
 CHAP. III.
 
@@ -75,13 +53,6 @@ But it is requisite to believe, that these common properties do not primarily su
 
 Chap. V–VI: Dianoia, Innate Logoî, and Critique of Abstraction
 --------------------------------------------------------------
-
-.. folio:: Friedlein 11
-   :page: 11
-
-*Friedlein pp. 11–19*
-
-**Editorial Key (Friedlein 12, 14–22)**: :person:`Proclus <proclus>` here refutes the empiricist/Peripatetic doctrine that mathematical concepts are :term:`later-born abstractions <hysterogenes>` drawn from sense-perception—a locus directly cited in :person:`Hoenen's <hoenen>` :cite:`De Noetica Geometriae <hoenen:1954>` (Caput III, p. 67).
 
 CHAP. V.
 
@@ -105,11 +76,6 @@ If then, mathematical species do not subsist by material abstraction, nor by a c
 
 Chap. VII–X: Platonic Utility of Mathematics & Reply to Critics
 ---------------------------------------------------------------
-
-.. folio:: Friedlein 19
-   :page: 19
-
-*Friedlein pp. 19–32*
 
 CHAP. VII.
 
@@ -140,11 +106,6 @@ But, perhaps, some of our own family will here rise up against us, and, proposin
 Chap. XI–XIII: Criteria of Mathematics & Pythagorean Quadrivium
 ---------------------------------------------------------------
 
-.. folio:: Friedlein 32
-   :page: 32
-
-*Friedlein pp. 32–37*
-
 CHAP. XI.
 
 But let us now consider what are the things which may be required of a mathematician, and how any one may rightly judge concerning his distinguishing peculiarities. For :person:`Aristotle <aristotle>` indeed, says, that he who is simply learned in all disciplines, is adapted to judge of all: but that he who is alone skilled in the mathematical sciences, can alone determine concerning the magnitude of reasons inherent in these. It is requisite, therefore, that we should previously assume the terms of judging, and that we should know, in the first place, in what things it is proper to demonstrate generally, and in what to regard the peculiarities of singulars. For many of the same properties reside in things differing in species, as two right angles in all triangles: but many have indeed the same predicament, yet differ in their individuals in a common species, as similitude in figures and numbers. But one demonstration is not to be sought for by the mathematician in these, for the principles of figures and numbers are not the same, but differ in their subject genus. And if the essential accident is one, the demonstration will also be one: for the possession of two right angles is the same in all triangles, and that general something to which this pertains is the same in all, I mean triangle, and a triangular reason. In the same manner, likewise, the possession of external angles to four right ones, not only pertains to triangles, but also to all right-lined figures; and the demonstration, so far as they are right-lined, agrees in all. For every reason brings with it, at the same time, a certain property and passion, of which all participate through that reason, whether triangular, or rectilinear, or universally figure. But the second limit by which a mathematician is to be judged, is, if he demonstrates according to his subject-matter, and renders necessary reasons, and such as cannot be confuted, but are at the same time neither probable, nor replenished with a similitude of truth. For, says Aristotle, it is just the same to require demonstrations from a rhetorician, and to assent to a mathematician disputing probably; since every one, endued with science and art, ought to render reasons adapted to the subjects of his investigation. In like manner also, :person:`Plato <plato>` in the Timæus, requires credible reasons of the natural philosopher, as one who is employed in the resemblances of truth: but of him who discourses concerning intelligibles, and a stable essence, he demands reasons which can neither be confuted nor moved. For subjects every where cause a difference in sciences and arts, since, if some of them are immoveable, others are conversant with motion; and some are more simple, but others more composite; and some are intelligibles, but others sensibles. Hence we must not require the same certainty from every part of the mathematical science. For if one part, after a manner, borders upon sensibles, but another part is the knowledge of intelligible subjects, they cannot both be equally certain, but one must inherit a higher degree of evidence than the other. And hence it is, that we call arithmetic more certain than the science of harmony. Nor must we think it just that mathematics and other sciences should use the same demonstrations; for their subjects afford them no small variety. In the third place, we must affirm, that he who rightly judges mathematical reasons, must consider sameness and difference, what subsists by itself, and what is accidental, what proportion is, and every consideration of a similar kind. For almost all errors of this sort happen to those who think they demonstrate mathematically, when at the same time they by no means demonstrate, since they either demonstrate the same thing as if different in each species, or that which is different as if it were the same: or when they regard that which is accidental, as if it were an essential property; or that which subsists by itself, as if it were accidental. For instance, when they endeavour to demonstrate that the circumference of a circle is more beautiful than a right line, or an equilateral than an isosceles triangle. For the determination of these does not belong to the mathematician, but to the first philosopher alone. Lastly, in the fourth place, we must affirm, that since the mathematical science obtains a middle situation between intelligibles and sensibles, and exhibits in itself many images of divine concerns, and many exemplars of natural reasons, we may behold in it three kinds of demonstration, one approaching nearer to intellect, the second more accommodated to cogitation, and the third bordering on opinion. For it is requisite that demonstrations should differ according to the varieties of problems, and receive a division correspondent to the genera of beings, since the mathematical science is connected with all these, and adapts its reasons to the universality of things. And thus much for a discussion of the subject proposed.
@@ -166,22 +127,12 @@ Again, some think (among whom is :person:`Geminus <geminus>`) that the mathemati
 Chap. XIII (cont.): Geminus's Classification of Pure & Mixed Sciences
 ---------------------------------------------------------------------
 
-.. folio:: Friedlein 38
-   :page: 38
-
-*Friedlein pp. 38–42*
-
 they do not discourse concerning intelligible numbers or figures, but of such as are sensible alone. For neither is it the office of geodesia to measure the cylinder or the cone, but material masses as if they were cones, and wells as if they were cylinders. Neither does it accomplish this purpose by intelligible right lines, but by such as are sensible, sometimes indeed by a more certain means, as by the solar rays: but at other times by grosser ones, as by a line and perpendicular. In like manner, the reckoner does not survey the passions of numbers by themselves, but as they are resident in sensible objects. From whence he also imposes a name upon these derived from the things which he reckons, calling them μηλίαι, & φιαλίται. Besides this, he does not, admit of any least, like the arithmetician, who receives that minimum, as a genus of relation. For some one man is considered by him as the measure of the whole multitude of men, as unity also is the common measure of all numbers. Again, optics and canonics are produced from geometry and arithmetic. And optics uses the visual rays which are constituted by the rays of the eyes, as lines and angles. But it is divided into that which is properly called optics (because it renders the cause of these appearances, which are accustomed to present themselves to us different from their reality, on account of the different situations and distances of visible objects, as the coincidence of parallel lines, or the appearance of quadrangles as if they were circles); and into universal catoptrics, which is conversant about various and manifold refractions, and is connected with imaginative or conjectural knowledge: as also into that which is called sciography, or the delineation of shadows, which shews how appearances in images may seem neither inelegant nor deformed, on account of the distances and altitudes of the things designed. But canonics (music) or the regular art, considers the apparent reasons of harmonies, finding out the sections of rules, every where using the assistance of sense, and, as :person:`Plato <plato>` says, seeming to prefer the testimony of the ears to intellect itself. But to the parts we have hitherto enumerated, mechanics must he added, as it is a certain part of the whole science, and of the knowledge of sensible objects, and of things united with matter. But under this exists the art effective of instruments, which is called (ὀργανoποιητικὴ) I mean of those instruments proper for the purposes of war: such, indeed, as :person:`Archimedes <archimedes>` is reported to have constructed, resisting the besiegers of sea and land; and that which is effective of miracles, and which is called (θαυματοποιητικὴ.) One part of this constructs with the greatest artifice pneumatic engines, such as Ctesibius and :person:`Heron <heron>` fabricated: but another operates with weights, the motion of which is reckoned to be the cause of inequilibrity; but their station of equilibrity, as Timæus also has determined: and again, another part imitates animate foldings and motions by strings and ropes. Again, under mechanics is placed the knowledge of equilibriums, and of such instruments as are called centroponderants: also (σφαιροποιία) or the art effective of spheres, imitating the celestial revolutions, such as Archimedes fabricated; and lastly, every thing endued with a power of moving matter. But the last of all is astrology, which treats of the mundane motions, of the magnitudes of the celestial bodies, their figures and illuminations, their distances from the earth, and every thing of this kind; assuming many things indeed to itself from sense, but communicating much with the natural speculation. One part of this is gnomonics, which is exercised in settling the dimension of hororary gnomons: but the other is metheoroscopics, which finds out the differences of elevations, and the distances of the stars, and also teaches many other and various astrological theorems. The third part is dioptrics, which ascertains by dioptric instruments of this kind the distances of the sun and moon, and of the five other stars. And such is the account of the parts of the mathematical science, delivered by the ancients, and transmitted to our memory by the informing hand of time.
 
 .. _sec-prol1-dialectic:
 
 Chap. XIV–XV: Dialectic as Unifying Capstone & Name of Mathesis
 ---------------------------------------------------------------
-
-.. folio:: Friedlein 42
-   :page: 42
-
-*Friedlein pp. 42–47*
 
 CHAP. XIV.
 

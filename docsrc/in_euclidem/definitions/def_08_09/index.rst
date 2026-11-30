@@ -2,25 +2,17 @@
 :layout: book
 :canonical_id: I.Def.8–9
 :breadcrumb_title: I.Def.8–9
-:folio: Friedlein 121–131
+:folio: Friedlein 121
+:folios: Friedlein 121, Friedlein 122, Friedlein 123, Friedlein 124, Friedlein 125, Friedlein 126, Friedlein 127, Friedlein 128, Friedlein 129, Friedlein 130, Friedlein 131
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 121
-   :page: 121
 
 .. _sec-def-08-09:
 
 Defs. 8–9: Plane Angle, Category of Angle & Horn Angles (Keratoeides)
 =====================================================================
 
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 121–131). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-*Euclidean Reference*: :just:`I.def.8` · *Friedlein pp. 121–131*
-
-**Editorial Key (Friedlein 121–127)**: Following his master :person:`Syrianus <syrianus>` and :person:`Plutarch of Athens <plutarch-of-athens>`, :person:`Proclus <proclus>` examines why the :term:`horn angle <keratoeides>` (*κερατοειδὴς γωνία*) between circle and tangent challenges simple reduction of angles to pure quantity, quality, or relation.
+*Euclidean Reference*: :just:`I.def.8`
 
 DEFINITION VIII.
 
@@ -33,4 +25,3 @@ DEFINITION IX.
 But when the Lines containing the Angle, are right, the Angle is called RECTILINEAR.
 
 An angle is the symbol and image of the connection and compression, which subsists in the divine genera, and of that order which collects divisibles into one, particles into an impartible nature, and the many into conciliating community. For it is the bond of a multitude of lines and superficies, the collector of magnitude into the impartibility of points, and the comprehender of every figure which is composed by its confining nature. On which account, the oracles call the angular junctions of figures, knots, so far as they bring with them an image of connecting union, and divine conjunctions, by which discrete natures mutually cohere with each other. The angles, therefore, subsisting in superficies, express the more immaterial, simple, and perfect unions which superficies contain: but those which are in solids, represent the unions, which proceed even to inferiors, and supply a community to things disjunct, and a construction of the same nature, to things which on every side receive a perfect partition. But of the angles in superficies, some shadow forth primary and unmixt unions; but others, such as comprehend in themselves, an infinity of progressions. And some, indeed, are the sources of union to intellectual forms; but others, to sensible reasons; and others, again, are copulative of those forms which obtain between these, a middle situation. Hence, the angles which are made from circumferences, imitate those causes which envelop intellectual variety in coercive union; for circumferences, hastening to coalesce with each other, are images of intellect, and intellectual forms. On the contrary, rectilineal angles, are the symbols of those unions which preside over sensibles, and afford a conjunction of the reasons subsisting in these: but mixt angles represent the preservers of the communion, as well of sensible, as of intellectual forms, according to one immoveable union. It is requisite, therefore, by regarding these paradigms, or exemplars, to render the causes of each. For among the Pythagoreans we shall find various angles dedicated to various gods. Thus, Philolaus, consecrates to some a triangular, but to others a quadrangular angle; and to others, again, different angles. Likewise, he permits the same to many gods, and many to the same god, according to the different powers which they contain. And with a view to this, and to the demiurgic triangle, which is the primary cause of all the ornament of the elements, it appears to me, that Theodorus Asinæus the philosopher, constitutes some of the gods, according to sides; but others, according to angles. The first, indeed, supplying progression and power; but the second, the conjunction of the universe, and the collection of progressive natures again into one. But these, indeed, direct us to the knowledge of the things which are. And we must not wonder that lines are here said to contain an angle. For the one and impartible nature which is found in these, is adventitious: but in the gods themselves, and in true beings, the whole, and impartible good, precedes things many, and divided.
-

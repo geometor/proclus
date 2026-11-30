@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.9
 :breadcrumb_title: I.9
-:folio: Friedlein 270–277
+:folio: Friedlein 270
+:folios: Friedlein 270, Friedlein 271, Friedlein 272, Friedlein 273, Friedlein 274, Friedlein 275, Friedlein 276, Friedlein 277
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 270
-   :page: 270
 
 .. _sec-prop-09-10:
 .. _sec-prop-09:
@@ -19,10 +17,6 @@ Prop. I.9: Bisection of a Rectilineal Angle & Trisection Analysis
 
 .. picture:: 0278.g2.svg
    :alt: Euclid Book I Proposition 9 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 270–277). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION IX. PROBLEM IV.
 

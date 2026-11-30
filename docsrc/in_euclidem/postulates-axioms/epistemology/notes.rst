@@ -26,3 +26,9 @@ Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 178–184)
   - ``euclid`` (``proclus:in-euclid:181.16-23``): Heath Vol. I, p. 123 [folio ``0137``]
 * :ref:`Friedlein 182, 21–183, 13 <conc-friedlein-182-21-183-13>` (:ref:`text <sec-post-epistemology>`) — Third distinction between postulate and axiom following Aristotle's Posterior Analytics (demonstrable/assumed without learner's prior conviction vs. self-evident).
   - ``euclid`` (``proclus:in-euclid:182.21-183.13``): Heath Vol. I, p. 124 [folio ``0138``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 178–184; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

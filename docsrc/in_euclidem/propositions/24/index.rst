@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.24
 :breadcrumb_title: I.24
-:folio: Friedlein 336–343
+:folio: Friedlein 336
+:folios: Friedlein 336, Friedlein 337, Friedlein 338, Friedlein 339, Friedlein 340, Friedlein 341, Friedlein 342, Friedlein 343, Friedlein 344
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 336
-   :page: 336
 
 .. _sec-prop-24-25:
 .. _sec-prop-24:
@@ -19,10 +17,6 @@ Prop. I.24: Hinge Theorem: Greater Included Angle Subtends Greater Base
 
 .. picture:: 0310.g2.svg
    :alt: Euclid Book I Proposition 24 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 336–343). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXIV. THEOREM XV.
 

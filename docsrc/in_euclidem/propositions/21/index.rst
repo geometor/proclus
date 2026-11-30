@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.21
 :breadcrumb_title: I.21
-:folio: Friedlein 326–329
+:folio: Friedlein 326
+:folios: Friedlein 326, Friedlein 327, Friedlein 328, Friedlein 329
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 326
-   :page: 326
 
 .. _sec-prop-21:
 
@@ -18,10 +16,6 @@ Prop. I.21: Interior Triangle Segments and Greater Enclosed Angle
 
 .. picture:: 0303.g1.svg
    :alt: Euclid Book I Proposition 21 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 326–329). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXI. THEOREM XIV.
 

@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.6
 :breadcrumb_title: I.6
-:folio: Friedlein 251–258
+:folio: Friedlein 251
+:folios: Friedlein 251, Friedlein 252, Friedlein 253, Friedlein 254, Friedlein 255, Friedlein 256, Friedlein 257, Friedlein 258
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 251
-   :page: 251
 
 .. _sec-prop-06:
 
@@ -18,10 +16,6 @@ Prop. I.6: Converse of the Isosceles Theorem & Conversion Theory
 
 .. picture:: 0269.g1.svg
    :alt: Euclid Book I Proposition 6 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 251–258). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION VI. THEOREM III.
 

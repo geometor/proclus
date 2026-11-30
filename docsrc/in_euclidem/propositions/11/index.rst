@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.11
 :breadcrumb_title: I.11
-:folio: Friedlein 280–284
+:folio: Friedlein 280
+:folios: Friedlein 280, Friedlein 281, Friedlein 282, Friedlein 283
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 280
-   :page: 280
 
 .. _sec-prop-11-12:
 .. _sec-prop-11:
@@ -19,12 +17,6 @@ Prop. I.11: Erecting a Perpendicular at a Point on a Line
 
 .. picture:: 0283.g1.svg
    :alt: Euclid Book I Proposition 11 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 280–284). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-**Editorial Key (Friedlein 283, 7–10)**: On :just:`Prop. I.12 <I.12>`, :person:`Proclus <proclus>` preserves the testimony that :person:`Oenopides of Chios <oenopides>` first investigated dropping a perpendicular for astronomy and called it drawn :term:`gnomon-wise <gnomon>` (*κατὰ γνώμονα*).
 
 PROPOSITION XI. PROBLEM VI.
 

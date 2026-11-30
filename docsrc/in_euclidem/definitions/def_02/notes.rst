@@ -15,6 +15,8 @@ GEOMETOR Philosophical & Mathematical Commentary
 
 Alongside :just:`I.def.2` (*"breadthless length"*), Proclus examines the dynamic generation of the line as the :term:`flux of a point <rhysis>` (*Friedlein* 97, 6–13) and contrasts it with the Pythagorean correspondence of point, line, surface, and solid to monad, dyad, triad, and tetrad.
 
+**Editorial Key (Friedlein 97, 6–13)**: Alongside :just:`I.Def.2 <I.def.2>` (*breadthless length*), :person:`Proclus <proclus>` records the genetic definition of the line as the :term:`flux of a point <rhysis>` (*ῥύσις σημείου*)—cited by both :cite:`Heath <heath:1926>` (Vol. I, p. 159) and :cite:`Hoenen <hoenen:1954>` (Caput IV, p. 107 n. 8).
+
 Friedlein Loci Cited in GEOMETOR (5 Loci in pp. 96–103)
 -------------------------------------------------------
 
@@ -28,3 +30,9 @@ Friedlein Loci Cited in GEOMETOR (5 Loci in pp. 96–103)
   - ``euclid`` (``proclus:in-euclid:100.5-19``): Heath Vol. I, p. 159 [folio ``0173``]
 * :ref:`Friedlein 100, 6 <conc-friedlein-100-6>` (:ref:`text <sec-def-02>`) — Terminology of common notions and first concepts in Proclus's discussion of linear magnitude.
   - ``euclid`` (``proclus:in-euclid:100.6``): Heath Vol. I, p. 221 [folio ``0235``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 96–103; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).
