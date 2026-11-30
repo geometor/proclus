@@ -73,6 +73,419 @@
         "about-textual-transmission"
       ]
     },
+    "bibliography/aristotle-anal-post-i-1-10": {
+      "id": "bibliography/aristotle-anal-post-i-1-10",
+      "docname": "bibliography/aristotle-anal-post-i-1-10",
+      "type": "reference",
+      "title": "Posterior Analytics",
+      "url": "https://geometor.github.io/proclus/bibliography/aristotle-anal-post-i-1-10.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Aristotle — Posterior Analytics (I.1–2, I.4–5, I.10 (71a–77a)) [c. 335 BCE] Key: aristotle:anal-post:I.1-10 Theory of apodictic science, first principles (axioms, hypotheses, postulates), and universal…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Posterior Analytics",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-335",
+        "year_sort": -335,
+        "year_label": "ca. 335 BCE",
+        "year_display": "ca. 335 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_anal_post_i_1_10"
+      },
+      "labels": [
+        "cite-aristotle-anal-post-i-1-10"
+      ]
+    },
+    "bibliography/aristotle-de-anima-iii-4-8": {
+      "id": "bibliography/aristotle-de-anima-iii-4-8",
+      "docname": "bibliography/aristotle-de-anima-iii-4-8",
+      "type": "reference",
+      "title": "De Anima",
+      "url": "https://geometor.github.io/proclus/bibliography/aristotle-de-anima-iii-4-8.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Aristotle — De Anima (I.4 (409a4), III.4–8 (429a–432a)) [c. 330 BCE] Key: aristotle:de-anima:III.4-8 Motion of a point generating a line (97), soul as ‘place of forms’ (topos eidon, 16), and passive intellect /…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "De Anima",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-330",
+        "year_sort": -330,
+        "year_label": "ca. 330 BCE",
+        "year_display": "ca. 330 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_de_anima_iii_4_8"
+      },
+      "labels": [
+        "cite-aristotle-de-anima-iii-4-8"
+      ]
+    },
+    "bibliography/aristotle-de-caelo-i-5": {
+      "id": "bibliography/aristotle-de-caelo-i-5",
+      "docname": "bibliography/aristotle-de-caelo-i-5",
+      "type": "reference",
+      "title": "De Caelo",
+      "url": "https://geometor.github.io/proclus/bibliography/aristotle-de-caelo-i-5.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Aristotle — De Caelo (I.5, 271b28–30) [c. 335 BCE] Key: aristotle:de-caelo:I.5 Lemma invoked by Proclus (Friedlein 371, 10) in his attempted proof of Postulate 5: two straight lines diverging from one point…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "De Caelo",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-335",
+        "year_sort": -335,
+        "year_label": "ca. 335 BCE",
+        "year_display": "ca. 335 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_de_caelo_i_5"
+      },
+      "labels": [
+        "cite-aristotle-de-caelo-i-5"
+      ]
+    },
+    "bibliography/aristotle-met-981b-1078a": {
+      "id": "bibliography/aristotle-met-981b-1078a",
+      "docname": "bibliography/aristotle-met-981b-1078a",
+      "type": "reference",
+      "title": "Metaphysics",
+      "url": "https://geometor.github.io/proclus/bibliography/aristotle-met-981b-1078a.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Aristotle — Metaphysics (A.1 (981b20), B.2 (997b35), M.3 (1078a)) [c. 330 BCE] Key: aristotle:met:981b-1078a Egyptian leisure of the priestly caste (64–65), Protagoras’s critique of geometric tangency (139–140)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Metaphysics",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-330",
+        "year_sort": -330,
+        "year_label": "ca. 330 BCE",
+        "year_display": "ca. 330 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_met_981b_1078a"
+      },
+      "labels": [
+        "cite-aristotle-met-981b-1078a"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements (Στοιχεῖα), Book I",
+      "url": "https://geometor.github.io/proclus/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Euclid — Elements (Στοιχεῖα), Book I (Defs. 1–23, Posts. 1–5, CN 1–5, Props. I.1–I.48) [c. 300 BCE] Key: euclid:elements The canonical treatise expounded throughout Proclus’s Commentary; cross-linked via GEOMETOR…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Elements (Στοιχεῖα), Book I",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/eudemus-history-of-geometry": {
+      "id": "bibliography/eudemus-history-of-geometry",
+      "docname": "bibliography/eudemus-history-of-geometry",
+      "type": "reference",
+      "title": "History of Geometry (Γεωμετρικὴ Ἱστορία, fragments)",
+      "url": "https://geometor.github.io/proclus/bibliography/eudemus-history-of-geometry.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Eudemus of Rhodes — History of Geometry (Γεωμετρικὴ Ἱστορία, fragments) (apud Proclum, Friedlein 64–70, 125, 157, 250, 299, 333, 352, 379, 419) [c. 320 BCE] Key: eudemus:history-of-geometry Lost Peripatetic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "History of Geometry (Γεωμετρικὴ Ἱστορία, fragments)",
+      "facets": {
+        "author": "Eudemus of Rhodes",
+        "year": "-320",
+        "year_sort": -320,
+        "year_label": "ca. 320 BCE",
+        "year_display": "ca. 320 BCE"
+      },
+      "bib": {
+        "citation_key": "eudemus_history_of_geometry"
+      },
+      "labels": [
+        "cite-eudemus-history-of-geometry"
+      ]
+    },
+    "bibliography/geminus-philokalia": {
+      "id": "bibliography/geminus-philokalia",
+      "docname": "bibliography/geminus-philokalia",
+      "type": "reference",
+      "title": "Theory of the Mathematical Sciences / Philokalia (fragments)",
+      "url": "https://geometor.github.io/proclus/bibliography/geminus-philokalia.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Geminus of Rhodes — Theory of the Mathematical Sciences / Philokalia (fragments) (apud Proclum, Friedlein 38–42, 105, 111, 126, 176–177, 181–192, 241, 251) [1st cent. BCE] Key: geminus:philokalia Encyclopedic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Theory of the Mathematical Sciences / Philokalia (fragments)",
+      "facets": {
+        "author": "Geminus of Rhodes"
+      },
+      "bib": {
+        "citation_key": "geminus_philokalia"
+      },
+      "labels": [
+        "cite-geminus-philokalia"
+      ]
+    },
+    "bibliography/heath-1926": {
+      "id": "bibliography/heath-1926",
+      "docname": "bibliography/heath-1926",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements (2nd ed., 3 vols.)",
+      "url": "https://geometor.github.io/proclus/bibliography/heath-1926.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Sir Thomas Little Heath — The Thirteen Books of Euclid’s Elements (2nd ed., 3 vols.) (Cambridge University Press, 1926 (geometor/euclid)) [1926] Key: heath:1926 Primary modern critical commentary on Euclid in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements (2nd ed., 3 vols.)",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "heath_1926"
+      },
+      "labels": [
+        "cite-heath-1926"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/proclus/bibliography/",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Works cited and referenced inside the original treatises (through 485).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "codex-bibliography"
+      ]
+    },
+    "bibliography/pappus-collectio": {
+      "id": "bibliography/pappus-collectio",
+      "docname": "bibliography/pappus-collectio",
+      "type": "reference",
+      "title": "Mathematical Collection & Commentary on Euclid",
+      "url": "https://geometor.github.io/proclus/bibliography/pappus-collectio.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Pappus of Alexandria — Mathematical Collection & Commentary on Euclid (apud Proclum, Friedlein 189, 197, 249–250) [c. 320 CE] Key: pappus:collectio Source of the famous zero-construction symmetry proof of Prop.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Mathematical Collection & Commentary on Euclid",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "320",
+        "year_sort": 320,
+        "year_label": "ca. 320 CE",
+        "year_display": "ca. 320 CE"
+      },
+      "bib": {
+        "citation_key": "pappus_collectio"
+      },
+      "labels": [
+        "cite-pappus-collectio"
+      ]
+    },
+    "bibliography/plato-meno-81e-85d": {
+      "id": "bibliography/plato-meno-81e-85d",
+      "docname": "bibliography/plato-meno-81e-85d",
+      "type": "reference",
+      "title": "Meno",
+      "url": "https://geometor.github.io/proclus/bibliography/plato-meno-81e-85d.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Plato — Meno (81e–85d) [c. 385 BCE] Key: plato:meno:81e-85d Recollection (anamnesis) demonstrated by Socrates eliciting the doubling of the square from an untaught boy, proving mathematical logoi are innate in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Meno",
+      "facets": {
+        "author": "Plato",
+        "year": "-385",
+        "year_sort": -385,
+        "year_label": "ca. 385 BCE",
+        "year_display": "ca. 385 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_meno_81e_85d"
+      },
+      "labels": [
+        "cite-plato-meno-81e-85d"
+      ]
+    },
+    "bibliography/plato-parmenides-137e": {
+      "id": "bibliography/plato-parmenides-137e",
+      "docname": "bibliography/plato-parmenides-137e",
+      "type": "reference",
+      "title": "Parmenides",
+      "url": "https://geometor.github.io/proclus/bibliography/plato-parmenides-137e.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Plato — Parmenides (137e) [c. 370 BCE] Key: plato:parmenides:137e Plato’s optical definition of the straight line as ‘that of which the middle covers both extremities’ (Friedlein 109–110).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Parmenides",
+      "facets": {
+        "author": "Plato",
+        "year": "-370",
+        "year_sort": -370,
+        "year_label": "ca. 370 BCE",
+        "year_display": "ca. 370 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_parmenides_137e"
+      },
+      "labels": [
+        "cite-plato-parmenides-137e"
+      ]
+    },
+    "bibliography/plato-philebus-16c-26d": {
+      "id": "bibliography/plato-philebus-16c-26d",
+      "docname": "bibliography/plato-philebus-16c-26d",
+      "type": "reference",
+      "title": "Philebus",
+      "url": "https://geometor.github.io/proclus/bibliography/plato-philebus-16c-26d.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Plato — Philebus (16c–26d) [c. 355 BCE] Key: plato:philebus:16c-26d Metaphysics of Limit (peras) and the Unlimited (apeiron) as cosmic principles generating all mathematical harmony and figure (Friedlein 5–7).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Philebus",
+      "facets": {
+        "author": "Plato",
+        "year": "-355",
+        "year_sort": -355,
+        "year_label": "ca. 355 BCE",
+        "year_display": "ca. 355 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_philebus_16c_26d"
+      },
+      "labels": [
+        "cite-plato-philebus-16c-26d"
+      ]
+    },
+    "bibliography/plato-rep-vi-510b-511d": {
+      "id": "bibliography/plato-rep-vi-510b-511d",
+      "docname": "bibliography/plato-rep-vi-510b-511d",
+      "type": "reference",
+      "title": "Republic",
+      "url": "https://geometor.github.io/proclus/bibliography/plato-rep-vi-510b-511d.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Plato — Republic (VI, 509d–511e (The Divided Line)) [c. 375 BCE] Key: plato:rep:VI.510b-511d Foundational Platonic text establishing dianoia and mathematical objects as intermediate (metaxy) between sensibles and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Republic",
+      "facets": {
+        "author": "Plato",
+        "year": "-375",
+        "year_sort": -375,
+        "year_label": "ca. 375 BCE",
+        "year_display": "ca. 375 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_rep_vi_510b_511d"
+      },
+      "labels": [
+        "cite-plato-rep-vi-510b-511d"
+      ]
+    },
+    "bibliography/plato-rep-vii-525a-534e": {
+      "id": "bibliography/plato-rep-vii-525a-534e",
+      "docname": "bibliography/plato-rep-vii-525a-534e",
+      "type": "reference",
+      "title": "Republic",
+      "url": "https://geometor.github.io/proclus/bibliography/plato-rep-vii-525a-534e.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Plato — Republic (VII, 525a–534e (Curriculum of the Quadrivium & Dialectic)) [c. 375 BCE] Key: plato:rep:VII.525a-534e Mathematics as the ‘prelude’ awakening the eye of the soul and Dialectic as the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Republic",
+      "facets": {
+        "author": "Plato",
+        "year": "-375",
+        "year_sort": -375,
+        "year_label": "ca. 375 BCE",
+        "year_display": "ca. 375 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_rep_vii_525a_534e"
+      },
+      "labels": [
+        "cite-plato-rep-vii-525a-534e"
+      ]
+    },
+    "bibliography/plato-timaeus-31c-36d": {
+      "id": "bibliography/plato-timaeus-31c-36d",
+      "docname": "bibliography/plato-timaeus-31c-36d",
+      "type": "reference",
+      "title": "Timaeus",
+      "url": "https://geometor.github.io/proclus/bibliography/plato-timaeus-31c-36d.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Plato — Timaeus (31c–36d, 53c–56c) [c. 360 BCE] Key: plato:timaeus:31c-36d Harmonic composition of the World-Soul and construction of the five regular cosmic polyhedra—identified by Proclus as the ultimate skopos…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Timaeus",
+      "facets": {
+        "author": "Plato",
+        "year": "-360",
+        "year_sort": -360,
+        "year_label": "ca. 360 BCE",
+        "year_display": "ca. 360 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_timaeus_31c_36d"
+      },
+      "labels": [
+        "cite-plato-timaeus-31c-36d"
+      ]
+    },
+    "bibliography/ptolemy-parallel-lines": {
+      "id": "bibliography/ptolemy-parallel-lines",
+      "docname": "bibliography/ptolemy-parallel-lines",
+      "type": "reference",
+      "title": "That Straight Lines Produced from Angles Less Than Two Right Angles Meet (fragments)",
+      "url": "https://geometor.github.io/proclus/bibliography/ptolemy-parallel-lines.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Claudius Ptolemy — That Straight Lines Produced from Angles Less Than Two Right Angles Meet (fragments) (apud Proclum, Friedlein 191, 362–368) [2nd cent. CE] Key: ptolemy:parallel-lines Lost monograph attempting…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "That Straight Lines Produced from Angles Less Than Two Right Angles Meet (fragments)",
+      "facets": {
+        "author": "Claudius Ptolemy",
+        "year": "150",
+        "year_sort": 150,
+        "year_label": "ca. 150 CE",
+        "year_display": "ca. 150 CE"
+      },
+      "bib": {
+        "citation_key": "ptolemy_parallel_lines"
+      },
+      "labels": [
+        "cite-ptolemy-parallel-lines"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -85,41 +498,21 @@
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "in_euclidem/bibliography": {
-      "id": "in_euclidem/bibliography",
-      "docname": "in_euclidem/bibliography",
-      "type": "apparatus",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/proclus/in_euclidem/bibliography.html",
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/proclus/concordance.html",
       "kicker": "GEOMETOR • proclus",
-      "description": "Critical register of primary editions, translations, ancient mathematical authorities cited by Proclus, and modern GEOMETOR companion treatises. Every :cite: reference in the Codex resolves directly to its entry below.",
-      "description_source": "fallback",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following proclus.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
-      "image_alt": "Bibliography",
+      "image_alt": "Concordance",
       "labels": [
-        "codex-bibliography",
+        "proclus-concordance",
         "cite-barocius-1560",
-        "cite-friedlein-1873",
-        "cite-grynaeus-1533",
-        "cite-taylor-1788",
-        "cite-taylor-1789",
-        "cite-aristotle-anal-post-i-1-10",
-        "cite-aristotle-de-anima-iii-4-8",
-        "cite-aristotle-de-caelo-i-5",
-        "cite-aristotle-met-981b-1078a",
-        "cite-ptolemy-parallel-lines",
-        "cite-euclid-elements",
-        "cite-eudemus-history-of-geometry",
-        "cite-geminus-philokalia",
-        "cite-pappus-collectio",
-        "cite-plato-meno-81e-85d",
-        "cite-plato-parmenides-137e",
-        "cite-plato-philebus-16c-26d",
-        "cite-plato-rep-vi-510b-511d",
-        "cite-plato-rep-vii-525a-534e",
-        "cite-plato-timaeus-31c-36d",
-        "cite-hoenen-1954",
-        "cite-heath-1926"
+        "cite-grynaeus-1533"
       ]
     },
     "in_euclidem/concordance": {
@@ -7272,6 +7665,32 @@
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
       "image_alt": "Modules"
     },
+    "sources/friedlein-1873": {
+      "id": "sources/friedlein-1873",
+      "docname": "sources/friedlein-1873",
+      "type": "source_record",
+      "title": "Procli Diadochi in primum Euclidis Elementorum librum commentarii",
+      "url": "https://geometor.github.io/proclus/sources/friedlein-1873.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Proclus Diadochus (ed. Gottfried Friedlein) — Procli Diadochi in primum Euclidis Elementorum librum commentarii (Leipzig: B. G. Teubner, 1873) [1873] Key: friedlein:1873 Standard critical Teubner Greek edition…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "Procli Diadochi in primum Euclidis Elementorum librum commentarii",
+      "facets": {
+        "author": "Proclus Diadochus (ed. Gottfried Friedlein)",
+        "year": "450",
+        "year_sort": 450,
+        "year_label": "ca. 450 CE",
+        "year_display": "ca. 450 CE",
+        "edition_year": "1873"
+      },
+      "bib": {
+        "citation_key": "friedlein_1873"
+      },
+      "labels": [
+        "cite-friedlein-1873"
+      ]
+    },
     "sources/friedlein-1873-teubner": {
       "id": "sources/friedlein-1873-teubner",
       "docname": "sources/friedlein-1873-teubner",
@@ -7298,6 +7717,30 @@
         "source-friedlein-1873-teubner"
       ]
     },
+    "sources/hoenen-1954": {
+      "id": "sources/hoenen-1954",
+      "docname": "sources/hoenen-1954",
+      "type": "source_record",
+      "title": "De Noetica Geometriae: Origine Theoriae Cognitionis",
+      "url": "https://geometor.github.io/proclus/sources/hoenen-1954.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Petrus H. J. Hoenen, S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Analecta Gregoriana Vol. 63, 1954 (geometor/hoenen)) [1954] Key: hoenen:1954 Companion GEOMETOR treatise engaging Proclus…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "De Noetica Geometriae: Origine Theoriae Cognitionis",
+      "facets": {
+        "author": "Petrus H. J. Hoenen, S.J.",
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954"
+      },
+      "bib": {
+        "citation_key": "hoenen_1954"
+      },
+      "labels": [
+        "cite-hoenen-1954"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -7310,6 +7753,58 @@
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/taylor-1788": {
+      "id": "sources/taylor-1788",
+      "docname": "sources/taylor-1788",
+      "type": "source_record",
+      "title": "The Philosophical and Mathematical Commentaries of Proclus, on the First Book of Euclid’s Elements, Vol. I",
+      "url": "https://geometor.github.io/proclus/sources/taylor-1788.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Thomas Taylor (trans.) — The Philosophical and Mathematical Commentaries of Proclus, on the First Book of Euclid’s Elements, Vol. I (London, 1788 / 1792 (Project Gutenberg #74253)) [1788/1792] Key: taylor:1788…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "The Philosophical and Mathematical Commentaries of Proclus, on the First Book of Euclid’s Elements, Vol. I",
+      "facets": {
+        "author": "Thomas Taylor (trans.)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1788"
+      },
+      "bib": {
+        "citation_key": "taylor_1788"
+      },
+      "labels": [
+        "cite-taylor-1788"
+      ]
+    },
+    "sources/taylor-1789": {
+      "id": "sources/taylor-1789",
+      "docname": "sources/taylor-1789",
+      "type": "source_record",
+      "title": "The Philosophical and Mathematical Commentaries of Proclus, on the First Book of Euclid’s Elements, Vol. II",
+      "url": "https://geometor.github.io/proclus/sources/taylor-1789.html",
+      "kicker": "GEOMETOR • proclus",
+      "description": "Thomas Taylor (trans.) — The Philosophical and Mathematical Commentaries of Proclus, on the First Book of Euclid’s Elements, Vol. II (London, 1789 / 1792 (Project Gutenberg #79455)) [1789/1792] Key: taylor:1789…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
+      "image_alt": "The Philosophical and Mathematical Commentaries of Proclus, on the First Book of Euclid’s Elements, Vol. II",
+      "facets": {
+        "author": "Thomas Taylor (trans.)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1789"
+      },
+      "bib": {
+        "citation_key": "taylor_1789"
+      },
+      "labels": [
+        "cite-taylor-1789"
       ]
     },
     "sources/taylor-1792-gutenberg": {
@@ -7361,29 +7856,27 @@
     "proclus-mission": "about/index",
     "about-proclus": "about/proclus-diadochus",
     "about-textual-transmission": "about/textual-transmission",
-    "codex-bibliography": "in_euclidem/bibliography",
-    "cite-barocius-1560": "in_euclidem/bibliography",
-    "cite-friedlein-1873": "in_euclidem/bibliography",
-    "cite-grynaeus-1533": "in_euclidem/bibliography",
-    "cite-taylor-1788": "in_euclidem/bibliography",
-    "cite-taylor-1789": "in_euclidem/bibliography",
-    "cite-aristotle-anal-post-i-1-10": "in_euclidem/bibliography",
-    "cite-aristotle-de-anima-iii-4-8": "in_euclidem/bibliography",
-    "cite-aristotle-de-caelo-i-5": "in_euclidem/bibliography",
-    "cite-aristotle-met-981b-1078a": "in_euclidem/bibliography",
-    "cite-ptolemy-parallel-lines": "in_euclidem/bibliography",
-    "cite-euclid-elements": "in_euclidem/bibliography",
-    "cite-eudemus-history-of-geometry": "in_euclidem/bibliography",
-    "cite-geminus-philokalia": "in_euclidem/bibliography",
-    "cite-pappus-collectio": "in_euclidem/bibliography",
-    "cite-plato-meno-81e-85d": "in_euclidem/bibliography",
-    "cite-plato-parmenides-137e": "in_euclidem/bibliography",
-    "cite-plato-philebus-16c-26d": "in_euclidem/bibliography",
-    "cite-plato-rep-vi-510b-511d": "in_euclidem/bibliography",
-    "cite-plato-rep-vii-525a-534e": "in_euclidem/bibliography",
-    "cite-plato-timaeus-31c-36d": "in_euclidem/bibliography",
-    "cite-hoenen-1954": "in_euclidem/bibliography",
-    "cite-heath-1926": "in_euclidem/bibliography",
+    "cite-aristotle-anal-post-i-1-10": "bibliography/aristotle-anal-post-i-1-10",
+    "cite-aristotle-de-anima-iii-4-8": "bibliography/aristotle-de-anima-iii-4-8",
+    "cite-aristotle-de-caelo-i-5": "bibliography/aristotle-de-caelo-i-5",
+    "cite-aristotle-met-981b-1078a": "bibliography/aristotle-met-981b-1078a",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-eudemus-history-of-geometry": "bibliography/eudemus-history-of-geometry",
+    "cite-geminus-philokalia": "bibliography/geminus-philokalia",
+    "cite-heath-1926": "bibliography/heath-1926",
+    "bibliography": "bibliography/index",
+    "codex-bibliography": "bibliography/index",
+    "cite-pappus-collectio": "bibliography/pappus-collectio",
+    "cite-plato-meno-81e-85d": "bibliography/plato-meno-81e-85d",
+    "cite-plato-parmenides-137e": "bibliography/plato-parmenides-137e",
+    "cite-plato-philebus-16c-26d": "bibliography/plato-philebus-16c-26d",
+    "cite-plato-rep-vi-510b-511d": "bibliography/plato-rep-vi-510b-511d",
+    "cite-plato-rep-vii-525a-534e": "bibliography/plato-rep-vii-525a-534e",
+    "cite-plato-timaeus-31c-36d": "bibliography/plato-timaeus-31c-36d",
+    "cite-ptolemy-parallel-lines": "bibliography/ptolemy-parallel-lines",
+    "proclus-concordance": "concordance",
+    "cite-barocius-1560": "concordance",
+    "cite-grynaeus-1533": "concordance",
     "friedlein-concordance": "in_euclidem/concordance",
     "concordance-prologue-1": "in_euclidem/concordance",
     "conc-friedlein-12-14": "in_euclidem/concordance",
@@ -7881,8 +8374,12 @@
     "summary-propositions": "in_euclidem/propositions/summary",
     "in-euclidem-summary": "in_euclidem/summary",
     "in-euclidem-title-el": "in_euclidem/title-el",
+    "cite-friedlein-1873": "sources/friedlein-1873",
     "source-friedlein-1873-teubner": "sources/friedlein-1873-teubner",
+    "cite-hoenen-1954": "sources/hoenen-1954",
     "sources": "sources/index",
+    "cite-taylor-1788": "sources/taylor-1788",
+    "cite-taylor-1789": "sources/taylor-1789",
     "source-taylor-1792-gutenberg": "sources/taylor-1792-gutenberg",
     "usage": "usage/index"
   }

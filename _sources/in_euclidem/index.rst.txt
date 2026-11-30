@@ -50,7 +50,7 @@ Scholarly Apparatus
 -------------------
 
 * :doc:`Friedlein Citation Concordance <concordance>` — Bidirectional mapping of all **164 canonical Friedlein loci** cited across ``geometor/euclid`` (156 keys, 159 occurrences) and ``geometor/hoenen``.
-* :doc:`Bibliography <bibliography>` — Editions, ancient mathematical sources, and companion GEOMETOR treatises.
+* :doc:`Bibliography </bibliography/index>` — Editions, ancient mathematical sources, and companion GEOMETOR treatises.
 * :doc:`People <people/index>` — Prosopographical register of **54** geometers, philosophers, and commentators (including the complete Eudemian Summary).
 * :doc:`Glossary <glossary>` — Lexicon of **44** technical Greek, Latin, and English terms.
 
@@ -60,7 +60,6 @@ Scholarly Apparatus
    :caption: Scholarly Apparatus
 
    concordance
-   bibliography
    people/index
    glossary
 
