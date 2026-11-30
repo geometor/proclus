@@ -32,3 +32,4 @@ docsrc/modules/api/
 .doctrees
 resources/sources/*.pdf
 resources/in_euclidem/sources/*.pdf
+docsrc/_static/social/*.png.sha
