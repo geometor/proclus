@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.5
 :breadcrumb_title: I.5
-:folio: Friedlein 244–251
+:folio: Friedlein 244
+:folios: Friedlein 244, Friedlein 245, Friedlein 246, Friedlein 247, Friedlein 248, Friedlein 249, Friedlein 250, Friedlein 251
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 244
-   :page: 244
 
 .. _sec-prop-05:
 
@@ -18,12 +16,6 @@ Prop. I.5: Isosceles Base Angles & Pappus's Symmetry Proof
 
 .. picture:: 0265.g1.svg
    :alt: Euclid Book I Proposition 5 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 244–251). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-**Editorial Key (Friedlein 248–251)**: Commentary on :just:`Prop. I.5 <I.5>` (*pons asinorum*) recording :person:`Thales's <thales>` discovery and :person:`Pappus's <pappus>` zero-construction symmetry proof (:cite:`Collectio <pappus:collectio>`, comparing :math:`\triangle ABC` with :math:`\triangle ACB`).
 
 PROPOSITION V. THEOREM II.
 

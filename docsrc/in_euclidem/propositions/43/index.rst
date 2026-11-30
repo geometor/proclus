@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.43
 :breadcrumb_title: I.43
-:folio: Friedlein 417–418
+:folio: Friedlein 417
+:folios: Friedlein 417, Friedlein 418
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 417
-   :page: 417
 
 .. _sec-prop-43:
 
@@ -18,10 +16,6 @@ Prop. I.43: Equality of Complements in Parallelograms (Parapleromata)
 
 .. picture:: 0354.g1.svg
    :alt: Euclid Book I Proposition 43 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 417–418). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XLIII. THEOREM XXXII.
 

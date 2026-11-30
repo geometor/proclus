@@ -24,3 +24,9 @@ Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 159–168)
   - ``euclid`` (``proclus:in-euclid:166.10``): Heath Vol. I, p. 188 [folio ``0202``]
 * :ref:`Friedlein 168, 24 <conc-friedlein-168-24>` (:ref:`text <sec-def-19-21>`) — Etymology and geometric properties of equilateral, isosceles, and scalene triangles.
   - ``euclid`` (``proclus:in-euclid:168.24``): Heath Vol. I, p. 188 [folio ``0202``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 159–168; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

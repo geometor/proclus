@@ -22,3 +22,9 @@ Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 423–425)
   - ``euclid`` (``proclus:in-euclid:423.18``): Heath Vol. I, p. 348 (Bk. I, propositions) [folio ``0362``]
 * :ref:`Friedlein 424–425 <conc-friedlein-424-425>` (:ref:`text <sec-prop-46>`) — Proofs that squares described on equal straight lines are equal, and conversely that equal squares have equal sides.
   - ``euclid`` (``proclus:in-euclid:424-5``): Heath Vol. I, p. 348 (Bk. I, propositions) [folio ``0362``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 423–425; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

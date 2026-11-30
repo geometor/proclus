@@ -73,7 +73,7 @@ def render_concordance_rst(concordance: dict[str, Any]) -> str:
     container_units = {"definitions", "postulates-axioms", "propositions"}
     for u in CODEX_UNITS:
         u_entries = by_unit[u.slug]
-        target_doc = f"{u.slug}/index" if u.slug in container_units else f"{u.slug}/{u.slug}-en"
+        target_doc = f"{u.slug}/index"
         lines.extend(
             [
                 f"   * - :doc:`{u.number_label} <{target_doc}>`",
@@ -91,10 +91,10 @@ def render_concordance_rst(concordance: dict[str, Any]) -> str:
             track_links = f"Codex: :doc:`{u.number_label} Overview <{u.slug}/index>`"
         else:
             track_links = (
-                f"Codex tracks: :doc:`English <{u.slug}/{u.slug}-en>` · "
-                f":doc:`Greek (1873) <{u.slug}/{u.slug}-el>` · "
-                f":doc:`Summary <{u.slug}/{u.slug}-summary>` · "
-                f":doc:`Notes <{u.slug}/{u.slug}-notes>`"
+                f"Codex tracks: :doc:`English <{u.slug}/index>` · "
+                f":doc:`Greek (1873) <{u.slug}/el>` · "
+                f":doc:`Summary <{u.slug}/summary>` · "
+                f":doc:`Notes <{u.slug}/notes>`"
             )
         lines.extend(
             [
@@ -392,6 +392,7 @@ def verify_codex_tracks(book_dir: Path | None = None) -> dict[str, Any]:
 
     required_root_files = [
         "index.rst",
+        "summary.rst",
         "concordance.rst",
         "bibliography.rst",
         "people/index.rst",
@@ -414,6 +415,9 @@ def verify_codex_tracks(book_dir: Path | None = None) -> dict[str, Any]:
             c_idx = udir / "index.rst"
             if not c_idx.is_file():
                 errors.append(f"Missing {unit.slug} container file: {c_idx}")
+            c_sum = udir / "summary.rst"
+            if not c_sum.is_file():
+                errors.append(f"Missing {unit.slug} container summary: {c_sum}")
             sub_dirs = sorted(d for d in udir.iterdir() if d.is_dir()) if udir.is_dir() else []
             expected_n = container_expected_counts[unit.slug]
             if len(sub_dirs) != expected_n:
@@ -430,11 +434,14 @@ def verify_codex_tracks(book_dir: Path | None = None) -> dict[str, Any]:
                     txt = f.read_text(encoding="utf-8")
                     if code_block_re.search(txt):
                         errors.append(f"Forbidden embedded Python code-block found in historical treatise: {f}")
-                    if suffix in ("index", "greek") and ".. folio::" not in txt:
-                        errors.append(f"Expected `.. folio::` Friedlein milestone markers in {f}")
+                    if suffix in ("index", "greek"):
+                        if ":folios:" not in txt:
+                            errors.append(f"Expected `:folios:` Friedlein provenance frontmatter in {f}")
+                        if ".. folio::" in txt:
+                            errors.append(f"Forbidden inline `.. folio::` directive in {f}; use `:folios:` frontmatter")
         else:
-            for suffix in ("en", "el", "summary", "notes"):
-                f = udir / f"{unit.slug}-{suffix}.rst"
+            for suffix in ("index", "el", "summary", "notes"):
+                f = udir / f"{suffix}.rst"
                 if not f.is_file():
                     errors.append(f"Missing unit track file: {f}")
                     continue
@@ -442,8 +449,11 @@ def verify_codex_tracks(book_dir: Path | None = None) -> dict[str, Any]:
                 txt = f.read_text(encoding="utf-8")
                 if code_block_re.search(txt):
                     errors.append(f"Forbidden embedded Python code-block found in historical treatise: {f}")
-                if suffix in ("en", "el") and ".. folio::" not in txt:
-                    errors.append(f"Expected `.. folio::` Friedlein milestone markers in {f}")
+                if suffix in ("index", "el"):
+                    if ":folios:" not in txt:
+                        errors.append(f"Expected `:folios:` Friedlein provenance frontmatter in {f}")
+                    if ".. folio::" in txt:
+                        errors.append(f"Forbidden inline `.. folio::` directive in {f}; use `:folios:` frontmatter")
 
     # Also check root index.rst has :layout: book
     idx_path = bdir / "index.rst"

@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.28
 :breadcrumb_title: I.28
-:folio: Friedlein 360–364
+:folio: Friedlein 360
+:folios: Friedlein 360, Friedlein 362, Friedlein 363, Friedlein 364
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 360
-   :page: 360
 
 .. _sec-prop-28:
 
@@ -18,10 +16,6 @@ Prop. I.28: Exterior and Interior Angles Implying Parallels
 
 .. picture:: 0324.g1.svg
    :alt: Euclid Book I Proposition 28 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 360–364). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXVIII. THEOREM XIX.
 

@@ -2,25 +2,15 @@
 :layout: book
 :canonical_id: Six Parts
 :breadcrumb_title: Six Parts
-:folio: Friedlein 199–207
+:folio: Friedlein 199
+:folios: Friedlein 199, Friedlein 200, Friedlein 201, Friedlein 202, Friedlein 203, Friedlein 204, Friedlein 205, Friedlein 206, Friedlein 207
 :book: Postulates & Axioms
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 199
-   :page: 199
 
 .. _sec-six-parts:
 
 Problems vs. Theorems & The Six Canonical Parts of a Proposition
 ================================================================
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 199–207). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-*Friedlein pp. 199–207*
-
-**Editorial Key (Friedlein 203–207 — The Six Canonical Parts)**: Every complete proposition comprises six formal moments: (1) :term:`πρότασις <protasis>` (enunciation, Taylor: *proposition*), (2) :term:`ἔκθεσις <ekthesis>` (setting-out, Taylor: *exposition*), (3) :term:`διορισμός <diorismos>` (specification, Taylor: *determination*), (4) :term:`κατασκευή <kataskeue>` (construction), (5) :term:`ἀπόδειξις <apodeixis>` (demonstration), and (6) :term:`συμπέρασμα <symperasma>` (conclusion, Taylor: *epilogue*).
 
 concerning these, it remains that we consider things consequent to principles; for thus far principles extend themselves. But of those who oppose geometry, some very much doubt concerning principles, endeavouring to shew that the terms have no subsistence, whose arguments, indeed, are known in common, who endeavour to take away all science, and, like hostile foes from a foreign region, demolish the fruits and fecundity of philosophy, as is the case with the Pyrrhonian philosophers; but others only propose to themselves the subversion of geometrical principles, as the Epicureans. Others, again, admitting the principles, affirm, that things consequent to the principles cannot be demonstrated, unless something else is granted, which was not previously assumed in the principles. :person:`Zeno of Sidon <zeno-of-sidon>` exercised this mode of contradiction, who was a Sidonian by birth, but of the Epicurean sect, against whom Possidonius wrote an entire book, exhibiting the whole of his imbecile opinion; and thus much may suffice for the difference of opinions concerning principles. We shall shortly consider the troublesome objection of Zeno: but now, after we have briefly resumed the consideration of theorems and problems, their difference, and the divisions they receive, we shall proceed, to an exposition of the things exhibited by the institutor of the elements, gathering the more beautiful observations upon the propositions found in the writings of the antients, and contracting the infinite prolixity of their discourses; but delivering such things as are more artificial, and full of methods producing science, dwelling more on an accurate treatise of things than on the variety of cases and assumptions, to which young men, for the most part, eagerly incline.
 

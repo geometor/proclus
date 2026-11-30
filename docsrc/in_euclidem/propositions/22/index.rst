@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.22
 :breadcrumb_title: I.22
-:folio: Friedlein 330–333
+:folio: Friedlein 330
+:folios: Friedlein 330, Friedlein 331, Friedlein 332, Friedlein 333
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 330
-   :page: 330
 
 .. _sec-prop-22-23:
 .. _sec-prop-22:
@@ -19,10 +17,6 @@ Prop. I.22: Construction of a Triangle from Three Segments
 
 .. picture:: 0306.g1.svg
    :alt: Euclid Book I Proposition 22 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 330–333). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXII. PROBLEM VIII.
 

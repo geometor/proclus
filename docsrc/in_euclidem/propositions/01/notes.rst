@@ -15,6 +15,8 @@ GEOMETOR Philosophical & Mathematical Commentary
 
 Proclus's commentary on :just:`Prop. I.1 <I.1>` (*Friedlein* pp. 208–219) forms an essential link in Book I's systematic construction of plane geometry.
 
+**Editorial Key (Friedlein 208–219)**: Commentary on :just:`Prop. I.1 <I.1>` preserving :person:`Zeno of Sidon's <zeno-of-sidon>` Epicurean critique (uniqueness of shared segments) and :person:`Posidonius's <posidonius>` foundational defense.
+
 Friedlein Loci Cited in GEOMETOR (12 Loci in pp. 208–219)
 -------------------------------------------------------------------------
 
@@ -42,3 +44,9 @@ Friedlein Loci Cited in GEOMETOR (12 Loci in pp. 208–219)
   - ``euclid`` (``proclus:in-euclid:215.24``): Heath Vol. I, p. 197 (Bk. I, first_principles) [folio ``0211``]
 * :ref:`Friedlein 217, 10 <conc-friedlein-217-10>` (:ref:`text <sec-prop-01>`) — Critique of attempting to prove uniqueness of straight segments from circle bisection without circularity.
   - ``euclid`` (``proclus:in-euclid:217.10``): Heath Vol. I, p. 198 (Bk. I, first_principles) [folio ``0212``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 208–219; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

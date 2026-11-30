@@ -1,7 +1,8 @@
 :order: 20
 :type: chapter
 :canonical_id: prologue-2
-:folio: Friedlein 48–84
+:folio: Friedlein 48
+:folios: Friedlein 48, Friedlein 49, Friedlein 50, Friedlein 51, Friedlein 52, Friedlein 53, Friedlein 54, Friedlein 55, Friedlein 56, Friedlein 57, Friedlein 58, Friedlein 59, Friedlein 60, Friedlein 61, Friedlein 62, Friedlein 63, Friedlein 64, Friedlein 65, Friedlein 66, Friedlein 67, Friedlein 68, Friedlein 69, Friedlein 70, Friedlein 71, Friedlein 72, Friedlein 73, Friedlein 74, Friedlein 75, Friedlein 76, Friedlein 77, Friedlein 78, Friedlein 79, Friedlein 80, Friedlein 81, Friedlein 82, Friedlein 83, Friedlein 84
 :book: Prologue II
 
 .. _unit-prologue-2-en:
@@ -9,23 +10,10 @@
 Prologue Part II: Philosophy & History of Geometry
 ==================================================
 
-*Mathematical Imagination (Phantasia & Probole), Intelligible Matter, The Eudemian Summary of Greek Geometry, and the Purpose of the Elements* — **Friedlein (1873) pp. 48–84** · *Book II (Chaps. I–IX)*
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 48–84). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
 .. _sec-prol2-matter-phantasia:
 
 Chap. I–II: Intelligible Matter, Sensible Inexactitude & Phantasia
 ------------------------------------------------------------------
-
-.. folio:: Friedlein 48
-   :page: 48
-
-*Friedlein pp. 48–57*
-
-**Editorial Key (Friedlein 49–56)**: The classical Neoplatonic doctrine of :term:`mathematical imagination <phantasia>` and :term:`intelligible matter <hyle-noete>`: :term:`dianoia <dianoia>` unfolds its partless internal *logoi* by :term:`projection <probole>` onto the mirror-like screen of *phantasia*, reconciling universal apodictic necessity with plural congruent figures (cf. :cite:`Hoenen 1954 <hoenen:1954>`, Caput I §1 & Caput III, p. 67).
 
 CHAP. I.
 
@@ -44,11 +32,6 @@ But let us now speak of that science which possesses a power of contemplating th
 Chap. III: Projection (Probole) & Cosmic Geometry
 -------------------------------------------------
 
-.. folio:: Friedlein 57
-   :page: 57
-
-*Friedlein pp. 57–64*
-
 CHAP. III.
 
 *From whence the whole of Geometry originated, how far it proceeds, and in what its Utility consists.*
@@ -60,13 +43,6 @@ But, beginning still higher, let us contemplate the whole of geometry, from when
 Chap. IV: Origin of Geometry & The Eudemian Summary (Thales to Euclid)
 ----------------------------------------------------------------------
 
-.. folio:: Friedlein 64
-   :page: 64
-
-*Friedlein pp. 64–70*
-
-**Editorial Key (Friedlein 64–70 — The Eudemian Summary)**: Excerpted from :person:`Eudemus of Rhodes's <eudemus>` lost :cite:`History of Geometry <eudemus:history-of-geometry>`, this priceless chronicle traces Greek geometry from Egyptian land-measurement through :person:`Thales <thales>`, :person:`Pythagoras <pythagoras>`, :person:`Oenopides <oenopides>`, :person:`Hippocrates of Chios <hippocrates-of-chios>`, :person:`Plato's <plato>` Academy, :person:`Leodamas <leodamas>`, :person:`Archytas <archytas>`, :person:`Theaetetus <theaetetus>`, :person:`Leon <leon>`, :person:`Eudoxus <eudoxus>`, :person:`Menaechmus <menaechmus>`, :person:`Theudius <theudius>`, and :person:`Philippus of Medma <philippus>` to :person:`Euclid <euclid>`.
-
 CHAP. IV.
 
 *On the Origin of Geometry, and its Inventors.*
@@ -77,11 +53,6 @@ But let us now explain the origin of geometry, as existing in the present age of
 
 Chap. V–VII: Purpose of Book I & Meaning of Element (Stoicheion)
 ----------------------------------------------------------------
-
-.. folio:: Friedlein 70
-   :page: 70
-
-*Friedlein pp. 70–75*
 
 CHAP. V.
 
@@ -105,11 +76,6 @@ But what gave rise to the name of elementary institution, and of element itself,
 
 Chap. VIII–IX: Organization of First Principles, Problems & Theorems
 --------------------------------------------------------------------
-
-.. folio:: Friedlein 75
-   :page: 75
-
-*Friedlein pp. 75–84*
 
 CHAP. VIII.
 

@@ -20,3 +20,9 @@ Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 220–229)
 
 * :ref:`Friedlein 221, 7–11 <conc-friedlein-221-7-11>` (:ref:`text <sec-prop-02>`) — Commentary on Prop. I.2: enumeration of geometric cases depending on whether the given point lies on the segment, at its extremity, or outside it.
   - ``euclid`` (``proclus:in-euclid:221.7-11``): Heath Vol. I, p. 129 (chapter_ix) [folio ``0143``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 220–229; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

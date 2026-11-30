@@ -4,6 +4,13 @@ changelog
 
 :project: geometor.proclus
 
+0.1.4 (2026-11-30)
+------------------
+
+- **Footer-Folio Provenance & Split-Word Healing**: Migrated all 554 inline ``.. folio::`` directives across 136 English and Greek Book Codex track files under ``docsrc/in_euclidem/`` into ascending, track-synchronized ``:folios:`` frontmatter driving the Book Codex bottom navigation bar, healing all 29 files with hyphenated Greek words split across Friedlein page breaks.
+- **Primary-Track Purity**: Stripped 136 repeated ``.. note::`` edition-track boilerplate headers (68 English, 68 Greek) and 18 inline ``**Editorial Key**`` commentary blocks from primary ``index.rst`` / ``greek.rst`` / ``el.rst`` leaves, relocating Taylor/Friedlein edition provenance (including CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``) and editorial keys cleanly into sibling ``notes.rst`` files.
+- **Book Structure & Container Summaries**: Resolved the duplicate ``.. collection::`` / ``.. toctree::`` conflict in ``docsrc/in_euclidem/index.rst``, converted 6 stray Markdown ``###`` headings in ``docsrc/in_euclidem/propositions/index.rst`` to valid RST subheadings, authored scholarly container ``summary.rst`` pages for ``in_euclidem``, ``definitions``, ``postulates-axioms``, and ``propositions``, and aligned ``compile_codex.verify_codex_tracks()`` and unit tests with the English-first ``index.rst``/``:folios:`` standard.
+
 0.1.3 (2026-11-14)
 ------------------
 

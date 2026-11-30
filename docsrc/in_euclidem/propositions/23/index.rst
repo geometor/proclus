@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.23
 :breadcrumb_title: I.23
-:folio: Friedlein 333–335
+:folio: Friedlein 333
+:folios: Friedlein 333, Friedlein 334, Friedlein 335
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 333
-   :page: 333
 
 .. _sec-prop-23:
 
@@ -18,10 +16,6 @@ Prop. I.23: Constructing an Angle Equal to a Given Angle (Oenopides)
 
 .. picture:: 0308.g1.svg
    :alt: Euclid Book I Proposition 23 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 333–335). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXIII. PROBLEM IX.
 

@@ -26,3 +26,9 @@ Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 233–243)
   - ``euclid`` (``proclus:in-euclid:241.21``): Heath Vol. I, p. 44 (chapter_iv) [folio ``0058``]
 * :ref:`Friedlein 242, 16 <conc-friedlein-242-16>` (:ref:`text <sec-prop-04>`) — Proclus's synthesis resolving Carpus and Geminus: problems predominate in genesis/art, theorems in dignity and contemplative science.
   - ``euclid`` (``proclus:in-euclid:242.16``): Heath Vol. I, p. 140 (chapter_ix) [folio ``0154``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 233–243; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

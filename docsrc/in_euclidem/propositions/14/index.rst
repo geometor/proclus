@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.14
 :breadcrumb_title: I.14
-:folio: Friedlein 294–298
+:folio: Friedlein 294
+:folios: Friedlein 294, Friedlein 295, Friedlein 296, Friedlein 297, Friedlein 298
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 294
-   :page: 294
 
 .. _sec-prop-14:
 
@@ -18,10 +16,6 @@ Prop. I.14: Converse of Adjacent Angles (Straight Line Condition)
 
 .. picture:: 0290.g1.svg
    :alt: Euclid Book I Proposition 14 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 294–298). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XIV. THEOREM VI.
 

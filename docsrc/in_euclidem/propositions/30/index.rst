@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.30
 :breadcrumb_title: I.30
-:folio: Friedlein 373–375
+:folio: Friedlein 373
+:folios: Friedlein 373, Friedlein 374, Friedlein 375
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 373
-   :page: 373
 
 .. _sec-prop-30-31:
 .. _sec-prop-30:
@@ -19,10 +17,6 @@ Prop. I.30: Transitivity of Parallel Straight Lines
 
 .. picture:: 0328.g1.svg
    :alt: Euclid Book I Proposition 30 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 373–375). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXX. THEOREM XXI.
 

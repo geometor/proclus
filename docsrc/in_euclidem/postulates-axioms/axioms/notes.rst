@@ -29,3 +29,9 @@ Friedlein Loci Cited in GEOMETOR (5 Loci in pp. 193–198)
   - ``euclid`` (``proclus:in-euclid:197.6-198.5``): Heath Vol. I, p. 224 [folio ``0238``]
 * :ref:`Friedlein 198, 5–15 <conc-friedlein-198-5-15>` (:ref:`text <sec-axioms>`) — Editorial criterion separating Euclid's genuine five (or three) Common Notions from later scholiastic interpolations.
   - ``euclid`` (``proclus:in-euclid:198.5-15``): Heath Vol. I, p. 45 [folio ``0059``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 193–198; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

@@ -2,23 +2,17 @@
 :layout: book
 :canonical_id: I.Def.15–18
 :breadcrumb_title: I.Def.15–18
-:folio: Friedlein 146–159
+:folio: Friedlein 146
+:folios: Friedlein 146, Friedlein 147, Friedlein 148, Friedlein 149, Friedlein 150, Friedlein 151, Friedlein 152, Friedlein 153, Friedlein 154, Friedlein 155, Friedlein 156, Friedlein 157, Friedlein 158
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 146
-   :page: 146
 
 .. _sec-def-15-18:
 
 Defs. 15–18: Circle, Center, Diameter (Thales) & Semicircle
 ===========================================================
 
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 146–159). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
-
-*Euclidean Reference*: :just:`I.def.15` · *Friedlein pp. 146–159*
+*Euclidean Reference*: :just:`I.def.15`
 
 DEFINITION XV.
 
@@ -39,4 +33,3 @@ A DIAMETER of a Circle is a certain straight Line, drawn through the Centre, whi
 DEFINITION XVIII.
 
 A SEMI-CIRCLE is the Figure contained by the Diameter, and that Part of the Circumference which is cut off by the Diameter.
-

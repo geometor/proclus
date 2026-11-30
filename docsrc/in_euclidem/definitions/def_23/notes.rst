@@ -26,3 +26,9 @@ Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 175–177)
   - ``euclid`` (``proclus:in-euclid:177.11``): Heath Vol. I, p. 191 [folio ``0205``]
 * :ref:`Friedlein 177, 21 <conc-friedlein-177-21>` (:ref:`text <sec-def-23>`) — Closing attribution of the parallel-line classification to Geminus's Philokalia / Theory of Mathematics.
   - ``euclid`` (``proclus:in-euclid:177.21``): Heath Vol. I, p. 27 [folio ``0041``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 175–177; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

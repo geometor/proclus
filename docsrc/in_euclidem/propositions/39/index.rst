@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.39
 :breadcrumb_title: I.39
-:folio: Friedlein 407–410
+:folio: Friedlein 407
+:folios: Friedlein 407, Friedlein 408, Friedlein 409
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 407
-   :page: 407
 
 .. _sec-prop-39:
 
@@ -18,10 +16,6 @@ Prop. I.39: Equal Triangles on the Same Base Are in the Same Parallels
 
 .. picture:: 0350.g2.svg
    :alt: Euclid Book I Proposition 39 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 407–410). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXXIX. THEOREM XXXIX.
 

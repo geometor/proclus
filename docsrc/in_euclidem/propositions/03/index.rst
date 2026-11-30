@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.3
 :breadcrumb_title: I.3
-:folio: Friedlein 230–232
+:folio: Friedlein 229
+:folios: Friedlein 229, Friedlein 230, Friedlein 231, Friedlein 232
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 230
-   :page: 230
 
 .. _sec-prop-03:
 
@@ -18,10 +16,6 @@ Prop. I.3: Cutting Off the Greater Segment Equal to the Less
 
 .. picture:: 0260.g1.svg
    :alt: Euclid Book I Proposition 3 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 230–232). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION III. PROBLEM III.
 

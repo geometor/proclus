@@ -15,6 +15,8 @@ GEOMETOR Philosophical & Mathematical Commentary
 
 Proclus's commentary on :just:`Prop. I.29 <I.29>` (*Friedlein* pp. 364–373) forms an essential link in Book I's systematic construction of plane geometry.
 
+**Editorial Key (Friedlein 365–373)**: On :just:`Prop. I.29 <I.29>`, :person:`Proclus <proclus>` preserves :person:`Claudius Ptolemy's <ptolemy>` :cite:`monograph on parallel lines <ptolemy:parallel-lines>`, exposes its subtle circularity, and presents his own proof of :just:`Postulate 5 <I.post.5>` from :person:`Aristotle's <aristotle>` bounded-divergence lemma (:cite:`De Caelo I.5 <aristotle:de-caelo:I.5>`).
+
 Friedlein Loci Cited in GEOMETOR (5 Loci in pp. 364–373)
 -------------------------------------------------------------------------
 
@@ -28,3 +30,9 @@ Friedlein Loci Cited in GEOMETOR (5 Loci in pp. 364–373)
   - ``euclid`` (``proclus:in-euclid:368.26``): Heath Vol. I, p. 206 (Bk. I, first_principles) [folio ``0220``]
 * :ref:`Friedlein 371, 10 <conc-friedlein-371-10>` (:ref:`text <sec-prop-29>`) — Proclus's own attempted proof of Postulate 5, explicitly invoking Aristotle's De Caelo I.5 lemma that diverging rays separate beyond any given finite distance.
   - ``euclid`` (``proclus:in-euclid:371.10``): Heath Vol. I, p. 45 (chapter_iv) [folio ``0059``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 364–373; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

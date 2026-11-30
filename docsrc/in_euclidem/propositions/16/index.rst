@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.16
 :breadcrumb_title: I.16
-:folio: Friedlein 305–310
+:folio: Friedlein 305
+:folios: Friedlein 305, Friedlein 306, Friedlein 307, Friedlein 308, Friedlein 309, Friedlein 310
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 305
-   :page: 305
 
 .. _sec-prop-16-17:
 .. _sec-prop-16:
@@ -19,10 +17,6 @@ Prop. I.16: Exterior Angle Greater than Either Interior Opposite
 
 .. picture:: 0293.g1.svg
    :alt: Euclid Book I Proposition 16 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 305–310). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XVI. THEOREM IX.
 

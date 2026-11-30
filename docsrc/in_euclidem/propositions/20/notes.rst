@@ -22,3 +22,9 @@ Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 322–326)
   - ``euclid`` (``proclus:in-euclid:322``): Heath Vol. I, p. 287 (Bk. I, propositions) [folio ``0301``]
 * :ref:`Friedlein 323–326 <conc-friedlein-323-326>` (:ref:`text <sec-prop-20>`) — Heron's and Porphyry's elegant alternative demonstrations of the triangle inequality (Prop. I.20) without producing a side of the triangle.
   - ``euclid`` (``proclus:in-euclid:323-6``): Heath Vol. I, p. 287 (Bk. I, propositions) [folio ``0301``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 322–326; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

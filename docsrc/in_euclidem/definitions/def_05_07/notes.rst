@@ -24,3 +24,9 @@ Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 113–121)
   - ``euclid`` (``proclus:in-euclid:117.8``): Heath Vol. I, p. 172 [folio ``0186``]
 * :ref:`Friedlein 117, 20 <conc-friedlein-117-20>` (:ref:`text <sec-def-05-07>`) — Archimedean and Platonic characterizations of the plane surface as minimum area with given perimeter or 'middle overshadowing the ends'.
   - ``euclid`` (``proclus:in-euclid:117.20``): Heath Vol. I, p. 172 [folio ``0186``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1788>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 113–121; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

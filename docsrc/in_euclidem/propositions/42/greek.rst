@@ -2,13 +2,11 @@
 :layout: book
 :canonical_id: I.42
 :breadcrumb_title: I.42
-:folio: Friedlein 415–417
+:folio: Friedlein 415
+:folios: Friedlein 415, Friedlein 416
 :book: Book I: Propositions
 :type: greek
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 415
-   :page: 415
 
 .. _sec-prop-42-43-el:
 .. _sec-prop-42-el:
@@ -17,13 +15,6 @@ Prop. I.42: Παραλληλόγραμμον τριγώνῳ ἴσον συστ�
 =====================================================
 
 *Euclid*: :just:`I.42`
-
-.. note::
-
-   *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 415–417; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``). Switch tracks above for **English**, **Summary**, or **Notes**.
-
-.. folio:: Friedlein 416
-   :page: 416
 
 σθω. ἔστω δὴ τετράπλευρον τὸ αβγὸ καὶ παράλληλος ἐν αὐτῷ ἡ αὃ [τῇ] γβ, καὶ τεμνέσθω δίχα ἡ ὃγ κατὰ ᾿Ξ . τὸ ε, καὶ ἐπεξεύχθωσαν αἴ ξα εβ, καὶ ἐκβεβλή-
 

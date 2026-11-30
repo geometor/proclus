@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.33
 :breadcrumb_title: I.33
-:folio: Friedlein 384–389
+:folio: Friedlein 384
+:folios: Friedlein 384, Friedlein 385, Friedlein 386, Friedlein 387
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 384
-   :page: 384
 
 .. _sec-prop-33-34:
 .. _sec-prop-33:
@@ -19,10 +17,6 @@ Prop. I.33: Straight Lines Joining Equal and Parallel Segments
 
 .. picture:: 0337.g1.svg
    :alt: Euclid Book I Proposition 33 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 384–389). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXXIII. THEOREM XXIII.
 

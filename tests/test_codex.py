@@ -56,7 +56,7 @@ class TestCodexTracksAndStructure:
                 for sub_idx in sorted((book_dir / u.slug).glob("*/index.rst")):
                     en_texts.append(sub_idx.read_text(encoding="utf-8"))
             else:
-                en_texts.append((book_dir / u.slug / f"{u.slug}-en.rst").read_text(encoding="utf-8"))
+                en_texts.append((book_dir / u.slug / "index.rst").read_text(encoding="utf-8"))
         all_en_text = "\n".join(en_texts)
         conc = load_concordance()
         missing_anchors = [

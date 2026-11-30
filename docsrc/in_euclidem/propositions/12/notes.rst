@@ -20,3 +20,9 @@ Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 284–289)
 
 * :ref:`Friedlein 286, 12–289, 6 <conc-friedlein-286-12-289-6>` (:ref:`text <sec-prop-12>`) — Continuity analysis of circle-line intersection in Prop. I.12 and the three-case classification of objections.
   - ``euclid`` (``proclus:in-euclid:286.12-289.6``): Heath Vol. I, p. 272 (Bk. I, propositions) [folio ``0286``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 284–289; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

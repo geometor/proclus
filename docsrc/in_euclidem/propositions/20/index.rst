@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.20
 :breadcrumb_title: I.20
-:folio: Friedlein 322–326
+:folio: Friedlein 322
+:folios: Friedlein 322, Friedlein 323, Friedlein 324, Friedlein 325, Friedlein 326
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 322
-   :page: 322
 
 .. _sec-prop-20-21:
 .. _sec-prop-20:
@@ -19,10 +17,6 @@ Prop. I.20: Triangle Inequality & Epicurean Critique
 
 .. picture:: 0300.g2.svg
    :alt: Euclid Book I Proposition 20 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 322–326). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XX. THEOREM XIII.
 

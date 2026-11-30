@@ -24,3 +24,9 @@ Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 354–360)
   - ``euclid`` (``proclus:in-euclid:356.11``): Heath Vol. I, p. 266 (Bk. I, propositions) [folio ``0280``]
 * :ref:`Friedlein 357, 9 <conc-friedlein-357-9>` (:ref:`text <sec-prop-27>`) — Commentary on Prop. I.27: definition and directional analysis of alternate angles (enallax goniai) formed by a transversal.
   - ``euclid`` (``proclus:in-euclid:357.9``): Heath Vol. I, p. 308 (Bk. I, propositions) [folio ``0322``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 354–360; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

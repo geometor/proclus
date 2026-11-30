@@ -22,3 +22,9 @@ Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 294–298)
   - ``euclid`` (``proclus:in-euclid:297.1-298.10``): Heath Vol. I, p. 24 (chapter_iii) [folio ``0038``]
 * :ref:`Friedlein 298, 14–24 <conc-friedlein-298-14-24>` (:ref:`text <sec-prop-14>`) — Commentary on Prop. I.15: exact distinction between adjacent angles (ephexes) and vertical angles (kata koryphen).
   - ``euclid`` (``proclus:in-euclid:298.14-24``): Heath Vol. I, p. 278 (Bk. I, propositions) [folio ``0292``]
+
+Sources & Edition Provenance
+----------------------------
+
+* **English Translation**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated with :person:`Gottfried Friedlein's <friedlein>` critical Greek edition.
+* **Critical Greek Text**: *Procli Diadochi in primum Euclidis Elementorum librum commentarii*, ed. :person:`Gottfried Friedlein <friedlein>` (:cite:`Leipzig: B. G. Teubner, 1873 <friedlein:1873>`, pp. 294–298; CTS ``urn:cts:greekLit:tlg4036.tlg011.opp-grc1``).

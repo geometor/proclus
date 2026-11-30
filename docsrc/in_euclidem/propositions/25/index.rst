@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.25
 :breadcrumb_title: I.25
-:folio: Friedlein 344–347
+:folio: Friedlein 344
+:folios: Friedlein 344, Friedlein 345, Friedlein 346, Friedlein 347
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 344
-   :page: 344
 
 .. _sec-prop-25:
 
@@ -18,10 +16,6 @@ Prop. I.25: Converse Hinge Theorem: Greater Base Implies Greater Angle
 
 .. picture:: 0313.g1.svg
    :alt: Euclid Book I Proposition 25 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 344–347). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XXV. THEOREM XVI.
 

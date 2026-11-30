@@ -2,12 +2,10 @@
 :layout: book
 :canonical_id: I.17
 :breadcrumb_title: I.17
-:folio: Friedlein 310–312
+:folio: Friedlein 310
+:folios: Friedlein 310, Friedlein 311, Friedlein 312
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
-
-.. folio:: Friedlein 310
-   :page: 310
 
 .. _sec-prop-17:
 
@@ -18,10 +16,6 @@ Prop. I.17: Sum of Any Two Angles Less than Two Right Angles
 
 .. picture:: 0296.g1.svg
    :alt: Euclid Book I Proposition 17 diagram
-
-.. note::
-
-   **Edition Track (English)**: Public-domain translation by :person:`Thomas Taylor <taylor>` (:cite:`London, 1788–1789 / 1792 <taylor:1789>`), collated and synchronized with :person:`Gottfried Friedlein's <friedlein>` :cite:`1873 Teubner Greek edition <friedlein:1873>` (pp. 310–312). Switch tracks above for the **Greek (1873)** text, **Summary**, or **Notes**.
 
 PROPOSITION XVII. THEOREM X.
 
