@@ -18,7 +18,7 @@ Proclus refutes :person:`Apollonius's <apollonius>` circular attempt to prove :j
 Friedlein Loci Cited in GEOMETOR (5 Loci in pp. 193–198)
 --------------------------------------------------------
 
-* :ref:`Friedlein 194, 8 <conc-friedlein-194-8>` (:ref:`text <sec-axioms>`) — Apollonius's attempted demonstration of Common Notion 1 ('things equal to the same are equal to one another') via a middle space/coincidence, and Proclus's refutation.
+* :ref:`Friedlein 194, 8 <conc-friedlein-194-8>` (:ref:`text <sec-axioms>`) — Apollonius's attempted demonstration of :ref:`Common Notion 1 <euclid:i.cn.1>` ('things equal to the same are equal to one another') via a middle space/coincidence, and Proclus's refutation.
   - ``euclid`` (``proclus:in-euclid:194.8``): Heath Vol. I, p. 221 [folio ``0235``]
   - ``euclid`` (``proclus:in-euclid:194.8``): Heath Vol. I, p. 121 [folio ``0135``]
 * :ref:`Friedlein 194, 10 <conc-friedlein-194-10>` (:ref:`text <sec-axioms>`) — Critique of proving axioms through things less evident than the axioms themselves.

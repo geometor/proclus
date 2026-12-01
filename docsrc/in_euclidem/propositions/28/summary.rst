@@ -15,7 +15,7 @@ Prop. I.28: Exterior and Interior Angles Implying Parallels — Analytical Summa
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.28 (*Friedlein* pp. 360–364), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.28 <I.28>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.28 <euclid:i.28>` (*Friedlein* pp. 360–364), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.28 <I.28>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

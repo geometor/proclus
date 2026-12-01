@@ -13,7 +13,7 @@ That Straight Lines Produced from Angles Less Than Two Right Angles Meet (fragme
 
 **Claudius Ptolemy** — *That Straight Lines Produced from Angles Less Than Two Right Angles Meet (fragments)* (apud Proclum, Friedlein 191, 362–368) [2nd cent. AD]
   Key: ``ptolemy:parallel-lines``
-  Lost monograph attempting to demonstrate Euclid's Fifth Postulate; preserved solely in Proclus's Commentary on Prop. I.29.
+  Lost monograph attempting to demonstrate Euclid's Fifth Postulate; preserved solely in Proclus's Commentary on :ref:`Prop. I.29 <euclid:i.29>`.
 
 .. citation-formats::
 

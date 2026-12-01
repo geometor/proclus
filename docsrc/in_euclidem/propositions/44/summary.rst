@@ -15,7 +15,7 @@ Prop. I.44: Pythagorean Application of Areas to a Segment (Parabole) — Analyti
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.44 (*Friedlein* pp. 419–421), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.44 <I.44>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.44 <euclid:i.44>` (*Friedlein* pp. 419–421), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.44 <I.44>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

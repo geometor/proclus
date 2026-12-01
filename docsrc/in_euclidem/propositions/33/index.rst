@@ -6,6 +6,7 @@
 :folios: Friedlein 384, Friedlein 385, Friedlein 386, Friedlein 387
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Bridges parallel theory and quadrilateral geometry by proving that segments joining equal and parallel lines on the same sides are themselves equal and parallel.
 
 .. _sec-prop-33-34:
 .. _sec-prop-33:

@@ -6,6 +6,7 @@
 :folios: Friedlein 415, Friedlein 416
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Constructs a parallelogram in a given rectilinear angle equal in area to a given triangle, initiating Book I's constructive transformation of polygonal areas.
 
 .. _sec-prop-42-43:
 .. _sec-prop-42:

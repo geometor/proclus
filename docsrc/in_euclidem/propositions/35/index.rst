@@ -6,6 +6,7 @@
 :folios: Friedlein 394, Friedlein 395, Friedlein 396, Friedlein 397, Friedlein 398, Friedlein 399, Friedlein 400
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Hails the equality of parallelograms on the same base in the same parallels as the first locus theorem (topikon theorema), proving area invariance despite unbounded perimeter growth.
 
 .. _sec-prop-35:
 

@@ -15,7 +15,7 @@ Prop. I.18: Greater Side Subtends Greater Angle — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.18 (*Friedlein* pp. 313–317), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.18 <I.18>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.18 <euclid:i.18>` (*Friedlein* pp. 313–317), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.18 <I.18>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

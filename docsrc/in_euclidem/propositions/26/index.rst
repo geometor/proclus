@@ -6,6 +6,7 @@
 :folios: Friedlein 347, Friedlein 348, Friedlein 349, Friedlein 350, Friedlein 351, Friedlein 352, Friedlein 353
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Completes triangle congruence (ASA and AAS), presenting Porphyry's combinatorial audit of why SSA and AAA fail and Eudemus's testimony that Thales used I.26 to measure ship distances at sea.
 
 .. _sec-prop-26:
 

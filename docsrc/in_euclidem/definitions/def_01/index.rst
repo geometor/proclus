@@ -6,6 +6,7 @@
 :folios: Friedlein 85, Friedlein 86, Friedlein 87, Friedlein 88, Friedlein 89, Friedlein 90, Friedlein 91, Friedlein 92, Friedlein 93, Friedlein 94, Friedlein 95, Friedlein 96
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Contrasts Euclid's negative definition of the point as that which has no part with the Pythagorean positive definition of a monad having position, showing why boundary principles transcend dimension.
 
 .. _sec-def-01:
 

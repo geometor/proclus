@@ -15,7 +15,7 @@ Prop. I.23: Constructing an Angle Equal to a Given Angle (Oenopides) — Analyti
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.23 (*Friedlein* pp. 333–335), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.23 <I.23>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.23 <euclid:i.23>` (*Friedlein* pp. 333–335), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.23 <I.23>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

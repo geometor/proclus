@@ -15,7 +15,7 @@ Prop. I.27: Alternate Angles Imply Parallel Lines (Book IV Opening) — Analytic
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.27 (*Friedlein* pp. 354–360), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.27 <I.27>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.27 <euclid:i.27>` (*Friedlein* pp. 354–360), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.27 <I.27>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

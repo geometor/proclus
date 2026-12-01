@@ -20,7 +20,7 @@ Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 251–258)
 
 * :ref:`Friedlein 251, 2–11 <conc-friedlein-251-2-11>` (:ref:`text <sec-prop-06>`) — Geminus's classification of theorems and introductory transition to the theory of geometric conversion.
   - ``euclid`` (``proclus:in-euclid:251.2-11``): Heath Vol. I, p. 41 (chapter_iv) [folio ``0055``]
-* :ref:`Friedlein 252, 5 <conc-friedlein-252-5>` (:ref:`text <sec-prop-06>`) — Commentary on Prop. I.6: exact theory of complete/leading conversion vs. partial conversion, developed by Menaechmus and Amphinomus.
+* :ref:`Friedlein 252, 5 <conc-friedlein-252-5>` (:ref:`text <sec-prop-06>`) — Commentary on :ref:`Prop. I.6 <euclid:i.6>`: exact theory of complete/leading conversion vs. partial conversion, developed by Menaechmus and Amphinomus.
   - ``euclid`` (``proclus:in-euclid:252.5``): Heath Vol. I, p. 256 (Bk. I, propositions) [folio ``0270``]
 * :ref:`Friedlein 254, 22–27 <conc-friedlein-254-22-27>` (:ref:`text <sec-prop-06>`) — Logical structure of Reductio ad Absurdum (apagoge eis adynaton): assuming the contradictory of the conclusion alongside the hypothesis to refute a known truth.
   - ``euclid`` (``proclus:in-euclid:254.22-27``): Heath Vol. I, p. 136 (chapter_ix) [folio ``0150``]

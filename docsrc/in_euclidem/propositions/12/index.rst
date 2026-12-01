@@ -6,6 +6,7 @@
 :folios: Friedlein 284, Friedlein 285, Friedlein 286, Friedlein 287, Friedlein 288, Friedlein 289
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Drops a perpendicular from an external point onto an infinite straight line, preserving Oenopides of Chios's astronomical origin of the problem (kata gnomona) and circle-line intersection cases.
 
 .. _sec-prop-12:
 

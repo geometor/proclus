@@ -5,6 +5,8 @@
 :breadcrumb_title: Definitions
 :folio: Friedlein 85–177
 :book: Definitions (I.Def.1–23)
+:excerpt: Interprets Euclid's twenty-three Book I definitions as an ontological descent from the indivisible point through line, surface, angle, and figure to circles, triangles, quadrilaterals, and parallels.
+:card_image: in_euclidem/propositions/15/0291.g2.svg
 
 .. _unit-definitions-en:
 .. _unit-definitions-el:

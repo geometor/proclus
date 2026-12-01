@@ -6,6 +6,7 @@
 :folios: Friedlein 426, Friedlein 427, Friedlein 428, Friedlein 429
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Celebrates Euclid's own area-shearing proof of Pythagoras's theorem and its Book VI generalization to similar figures, while recording the Pythagorean odd and Platonic even triple generators.
 
 .. _sec-prop-47:
 

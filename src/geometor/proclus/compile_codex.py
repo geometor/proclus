@@ -394,13 +394,14 @@ def verify_codex_tracks(book_dir: Path | None = None) -> dict[str, Any]:
         "index.rst",
         "summary.rst",
         "concordance.rst",
-        "bibliography.rst",
         "people/index.rst",
         "glossary.rst",
     ]
     for rf in required_root_files:
         if not (bdir / rf).is_file():
             errors.append(f"Missing book apparatus/index file: {bdir / rf}")
+    if not (bdir / "bibliography.rst").is_file() and not (bdir.parent / "bibliography" / "index.rst").is_file():
+        errors.append(f"Missing bibliography apparatus: {bdir.parent / 'bibliography' / 'index.rst'}")
 
     code_block_re = re.compile(r"^\.\.\s+code-block::\s*(?:python|py)\b", re.MULTILINE)
     container_expected_counts = {

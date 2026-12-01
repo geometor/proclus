@@ -5,6 +5,8 @@
 :folio: Friedlein 208–436
 :book: Propositions I.1–I.48
 :type: chapter
+:excerpt: Provides a proposition-by-proposition philosophical and mathematical commentary on all forty-eight theorems and problems of Euclid's Book I, from the equilateral triangle to Pythagoras's theorem and its converse.
+:card_image: in_euclidem/propositions/47/0363.g1.svg
 
 .. _unit-propositions-en:
 .. _unit-propositions-1-15-en:
@@ -40,7 +42,7 @@ In the first fifteen propositions of Book I (*Friedlein* pp. 208–305), :person
    - :just:`Prop. I.4 <I.4>` (SAS) is the first *theorem* in Euclid, proved via :term:`superposition <epharmoge>`; Proclus appends the debate between :person:`Carpus of Antioch <carpus>` and :person:`Geminus <geminus>` on whether problems precede theorems (*Friedlein* 241–243).
    - :just:`Prop. I.5 <I.5>` (*pons asinorum*) records :person:`Thales's <thales>` discovery alongside :person:`Pappus's <pappus>` astonishing zero-construction proof (*Friedlein* 249–250), comparing :math:`\triangle ABC` directly with its mirror orientation :math:`\triangle ACB`!
    - :just:`Prop. I.6 <I.6>` occasions Proclus's master-analysis of :term:`geometric conversion <antistrophe>` (Menaechmus and Amphinomus) and :term:`reductio ad absurdum <adynaton>` (*Friedlein* 252–256).
-   - :just:`Props. I.7–I.8 <I.8>` establish SSS congruence, enriched with :person:`Philo of Byzantium's <philo>` elegant three-case proof bypassing Lemma I.7 (*Friedlein* 266–268).
+   - :just:`Props. I.7–I.8 <I.8>` establish SSS congruence, enriched with :person:`Philo of Byzantium's <philo>` elegant three-case proof bypassing Lemma :just:`I.7 <euclid:I.7>` (*Friedlein* 266–268).
 3. **Bisections, Perpendiculars, Vertical Angles & Porisms (:just:`I.9`–:just:`I.15`, *Friedlein* 270–305)**:
    - :just:`Props. I.9–I.10 <I.9>` bisect any rectilinear angle and finite segment—explaining why **angle trisection** requires higher curves (conchoids of :person:`Nicomedes <nicomedes>`, quadratrices of :person:`Hippias <hippias>`, spirals of :person:`Archimedes <archimedes>`, *Friedlein* 272) and why universal bisectability refutes :person:`Xenocrates' <xenocrates>` *indivisible lines* (*Friedlein* 277–279).
    - :just:`Props. I.11–I.12 <I.12>` erect and drop perpendiculars, recording :person:`Apollonius's <apollonius>` constructions and :person:`Oenopides of Chios's <oenopides>` astronomical term :term:`kata gnomona <gnomon>` (*Friedlein* 283).
@@ -52,14 +54,14 @@ Inequalities, Parallels & Angle-Sum (Props. I.16–I.32, *Friedlein* 305–384)
 Spanning the second half of Proclus's Book III and the dramatic opening of Book IV (*Friedlein* pp. 305–384), **Propositions I.16–I.32** carry Euclidean geometry from **absolute (neutral) triangle inequalities** across the **watershed of the Parallel Postulate** to the **universal interior angle-sum of the triangle**:
 
 1. **Neutral Geometry of Inequalities & Triangle Determination (:just:`I.16`–:just:`I.26`, *Friedlein* 305–353)**:
-   - :just:`Props. I.16–I.17 <I.16>` prove without Postulate 5 that an exterior angle exceeds either remote interior angle and that any two angles of a triangle are less than two right angles.
-   - :just:`Props. I.18–I.21 <I.20>` pair greater sides with greater angles and prove the **Triangle Inequality** (:just:`I.20 <I.20>`). When Epicureans mock I.20 as *"evident even to an ass walking straight to its hay"* (*Friedlein* 322), Proclus replies that sense perceives only *that* (*τὸ ὅτι*), whereas science demands *why* (*τὸ διότι*), and preserves :person:`Heron's <heron>` and :person:`Porphyry's <porphyry>` alternative proofs (*Friedlein* 323–326).
+   - :just:`Props. I.16–I.17 <I.16>` prove without :just:`Postulate 5 <euclid:I.post.5>` that an exterior angle exceeds either remote interior angle and that any two angles of a triangle are less than two right angles.
+   - :just:`Props. I.18–I.21 <I.20>` pair greater sides with greater angles and prove the **Triangle Inequality** (:just:`I.20 <I.20>`). When Epicureans mock :just:`I.20 <euclid:I.20>` as *"evident even to an ass walking straight to its hay"* (*Friedlein* 322), Proclus replies that sense perceives only *that* (*τὸ ὅτι*), whereas science demands *why* (*τὸ διότι*), and preserves :person:`Heron's <heron>` and :person:`Porphyry's <porphyry>` alternative proofs (*Friedlein* 323–326).
    - :just:`Props. I.22–I.23 <I.22>` construct triangles from three given segments—vindicating the necessity of the :term:`diorismos <diorismos>`—and copy any rectilinear angle (attributed by :person:`Eudemus <eudemus>` to :person:`Oenopides <oenopides>`, *Friedlein* 333).
    - :just:`Props. I.24–I.25 <I.24>` establish the Hinge Theorems (enriched with :person:`Menelaus's <menelaus>` direct proof, *Friedlein* 345–347).
-   - :just:`Prop. I.26 <I.26>` completes triangle congruence (ASA and AAS), featuring Porphyry's exhaustive combinatorial proof of why SSA and AAA fail (*Friedlein* 351) and Eudemus's report that :person:`Thales <thales>` used I.26 to determine **the distance of ships at sea** (*Friedlein* 352, 14–18).
+   - :just:`Prop. I.26 <I.26>` completes triangle congruence (ASA and AAS), featuring Porphyry's exhaustive combinatorial proof of why SSA and AAA fail (*Friedlein* 351) and Eudemus's report that :person:`Thales <thales>` used :just:`I.26 <euclid:I.26>` to determine **the distance of ships at sea** (*Friedlein* 352, 14–18).
 2. **Theory of Parallels & The Attempted Proofs of Postulate 5 (:just:`I.27`–:just:`I.31`, *Friedlein* 354–376)**:
-   - :just:`Props. I.27–I.28 <I.27>` establish sufficient conditions for parallel lines without Postulate 5.
-   - At :just:`Prop. I.29 <I.29>`—the exact moment Euclid first invokes :just:`Postulate 5 <I.post.5>`—Proclus inserts his monumental nine-page critical excursion (*Friedlein* 365–373): (a) summarizing :person:`Claudius Ptolemy's <ptolemy>` lost treatise attempting to prove I.29 and Postulate 5; (b) exposing the hidden symmetry fallacy in Ptolemy's argument; (c) refuting a Zeno-like infinite-bisection sophism; and (d) presenting **Proclus's own attempted proof**, explicitly assuming :person:`Aristotle's <aristotle>` lemma that diverging rays separate beyond any finite bound—thereby isolating bounded equidistance as an exact logical equivalent of the Parallel Postulate!
+   - :just:`Props. I.27–I.28 <I.27>` establish sufficient conditions for parallel lines without :just:`Postulate 5 <euclid:I.post.5>`.
+   - At :just:`Prop. I.29 <I.29>`—the exact moment Euclid first invokes :just:`Postulate 5 <I.post.5>`—Proclus inserts his monumental nine-page critical excursion (*Friedlein* 365–373): (a) summarizing :person:`Claudius Ptolemy's <ptolemy>` lost treatise attempting to prove :just:`I.29 <euclid:I.29>` and :just:`Postulate 5 <euclid:I.post.5>`; (b) exposing the hidden symmetry fallacy in Ptolemy's argument; (c) refuting a Zeno-like infinite-bisection sophism; and (d) presenting **Proclus's own attempted proof**, explicitly assuming :person:`Aristotle's <aristotle>` lemma that diverging rays separate beyond any finite bound—thereby isolating bounded equidistance as an exact logical equivalent of the Parallel Postulate!
 3. **The Triangle Angle-Sum & Pythagorean Demonstration (:just:`I.32`, *Friedlein* 376–384)**:
    - :just:`Prop. I.32 <I.32>` proves that the exterior angle equals the two remote interiors and the three interior angles equal two right angles. Proclus preserves **the ancient Pythagorean proof** via :person:`Eudemus <eudemus>` (*Friedlein* 379, 2–15), analyzes :person:`Aristotle's <aristotle>` doctrine of commensurately universal (*καθόλου πρῶτον*) demonstration, and generalizes the interior angle-sum to any convex :math:`n`-gon as :math:`(2n - 4)` right angles (*Friedlein* 383).
 
@@ -78,7 +80,7 @@ In the grand finale of Book I (*Friedlein* pp. 384–432), :person:`Euclid <eucl
 3. **The Square & The Theorem of Pythagoras (:just:`I.46`–:just:`I.48`, *Friedlein* 423–432)**:
    - :just:`Prop. I.46 <I.46>` constructs the square on any segment.
    - On :just:`Prop. I.47 <I.47>`, Proclus treats the anecdote of :person:`Pythagoras's <pythagoras>` ox-sacrifice with scholarly circumspection (*Friedlein* 426, 6–9), expressing supreme admiration for **Euclid himself** both for the luminous Book I area-shearing demonstration (via the famous "windmill" configuration of :just:`I.4`, :just:`I.41`, and :just:`I.46`) and for generalizing the theorem in Book VI (:just:`VI.31`) to arbitrary similar figures! He also records the two classical integer right-triangle generators (*Friedlein* 428–429): the **Pythagorean odd-number rule** and the **Platonic even-number rule**.
-   - :just:`Prop. I.48 <I.48>` proves the converse of I.47 and closes the *Commentary* (*Friedlein* 432) with a tribute to :person:`Syrianus <syrianus>` and an invitation to future philosophical commentators on the remaining books of Euclid.
+   - :just:`Prop. I.48 <I.48>` proves the converse of :just:`I.47 <euclid:I.47>` and closes the *Commentary* (*Friedlein* 432) with a tribute to :person:`Syrianus <syrianus>` and an invitation to future philosophical commentators on the remaining books of Euclid.
 
 GEOMETOR Philosophical & Mathematical Commentary
 ------------------------------------------------

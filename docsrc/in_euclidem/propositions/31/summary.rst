@@ -15,7 +15,7 @@ Prop. I.31: Drawing a Parallel Line Through a Given Point — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.31 (*Friedlein* pp. 375–376), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.31 <I.31>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.31 <euclid:i.31>` (*Friedlein* pp. 375–376), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.31 <I.31>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

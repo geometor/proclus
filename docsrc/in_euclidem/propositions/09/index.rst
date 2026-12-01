@@ -6,6 +6,7 @@
 :folios: Friedlein 270, Friedlein 271, Friedlein 272, Friedlein 273, Friedlein 274, Friedlein 275, Friedlein 276, Friedlein 277
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Bisects any rectilinear angle, answers objections regarding the equilateral vertex placement, and explains why general angle trisection requires higher curves such as conchoids, quadratrices, or spirals.
 
 .. _sec-prop-09-10:
 .. _sec-prop-09:

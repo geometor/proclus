@@ -15,7 +15,7 @@ Prop. I.13: Sum of Adjacent Angles on a Straight Line — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.13 (*Friedlein* pp. 290–294), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.13 <I.13>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.13 <euclid:i.13>` (*Friedlein* pp. 290–294), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.13 <I.13>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

@@ -6,6 +6,7 @@
 :folios: Friedlein 146, Friedlein 147, Friedlein 148, Friedlein 149, Friedlein 150, Friedlein 151, Friedlein 152, Friedlein 153, Friedlein 154, Friedlein 155, Friedlein 156, Friedlein 157, Friedlein 158
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Celebrates the circle as the primary and most symmetric plane figure, distinguishes its interior center from poles outside the plane, and records Thales's proof that the diameter bisects the circle.
 
 .. _sec-def-15-18:
 

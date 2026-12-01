@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.4 <I.4>` (*Friedlein* pp. 233–243) form
 Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 233–243)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 234, 21 <conc-friedlein-234-21>` (:ref:`text <sec-prop-04>`) — Commentary on Prop. I.4: why this is the first Theorem in the Elements and why SAS congruence relies on superposition (epharmoge) without prior theorems.
+* :ref:`Friedlein 234, 21 <conc-friedlein-234-21>` (:ref:`text <sec-prop-04>`) — Commentary on :ref:`Prop. I.4 <euclid:i.4>`: why this is the first Theorem in the Elements and why SAS congruence relies on superposition (epharmoge) without prior theorems.
   - ``euclid`` (``proclus:in-euclid:234.21``): Heath Vol. I, p. 128 (chapter_ix) [folio ``0142``]
 * :ref:`Friedlein 241, 19–243, 11 <conc-friedlein-241-19-243-11>` (:ref:`text <sec-prop-04>`) — Carpus of Antioch (in his Astronomical Treatise) vs. Geminus on whether Problems precede Theorems in natural order.
   - ``euclid`` (``proclus:in-euclid:241.19-243.11``): Heath Vol. I, p. 127 (chapter_ix) [folio ``0141``]

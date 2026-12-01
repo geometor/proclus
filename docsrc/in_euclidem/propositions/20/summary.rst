@@ -15,7 +15,7 @@ Prop. I.20: Triangle Inequality & Epicurean Critique — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.20 (*Friedlein* pp. 322–326), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.20 <I.20>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.20 <euclid:i.20>` (*Friedlein* pp. 322–326), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.20 <I.20>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

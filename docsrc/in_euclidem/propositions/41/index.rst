@@ -6,6 +6,7 @@
 :folios: Friedlein 412, Friedlein 413, Friedlein 414, Friedlein 415
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demonstrates that a parallelogram is double a triangle sharing its base and parallels, appending Proclus's original geometric exercise computing the area relations of trapezia.
 
 .. _sec-prop-41:
 

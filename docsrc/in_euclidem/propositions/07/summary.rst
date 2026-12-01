@@ -15,7 +15,7 @@ Prop. I.7: Rigidity Lemma for Triangles on the Same Base — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.7 (*Friedlein* pp. 258–266), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.7 <I.7>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.7 <euclid:i.7>` (*Friedlein* pp. 258–266), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.7 <I.7>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

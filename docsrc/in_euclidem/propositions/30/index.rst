@@ -6,6 +6,7 @@
 :folios: Friedlein 373, Friedlein 374, Friedlein 375
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demonstrates the transitivity of parallelism for coplanar straight lines, verifying the distinct relative positions of the three lines and noting its dependence on Proposition I.29.
 
 .. _sec-prop-30-31:
 .. _sec-prop-30:

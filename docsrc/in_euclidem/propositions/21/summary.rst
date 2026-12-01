@@ -15,7 +15,7 @@ Prop. I.21: Interior Triangle Segments and Greater Enclosed Angle — Analytical
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.21 (*Friedlein* pp. 326–329), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.21 <I.21>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.21 <euclid:i.21>` (*Friedlein* pp. 326–329), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.21 <I.21>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

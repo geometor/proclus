@@ -15,7 +15,7 @@ Prop. I.43: Equality of Complements in Parallelograms (Parapleromata) — Analyt
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.43 (*Friedlein* pp. 417–418), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.43 <I.43>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.43 <euclid:i.43>` (*Friedlein* pp. 417–418), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.43 <I.43>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

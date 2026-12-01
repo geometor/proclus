@@ -5,6 +5,8 @@
 :breadcrumb_title: Postulates & Axioms
 :folio: Friedlein 178–207
 :book: Postulates & Axioms
+:excerpt: Investigates the epistemology distinguishing hypotheses, postulates, and common notions, critiques the Parallel Postulate, and codifies the six canonical parts of a Euclidean proposition.
+:card_image: in_euclidem/propositions/29/0325.g1.svg
 
 .. _unit-postulates-axioms-en:
 .. _unit-postulates-axioms-el:

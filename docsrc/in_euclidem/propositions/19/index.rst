@@ -6,6 +6,7 @@
 :folios: Friedlein 317, Friedlein 319, Friedlein 320, Friedlein 321
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes the converse of I.18—that the greater angle is subtended by the greater side—by exhaustive trichotomy, noting Heron's direct geometric demonstration.
 
 .. _sec-prop-19:
 

@@ -6,6 +6,7 @@
 :folios: Friedlein 310, Friedlein 311, Friedlein 312
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes that any two interior angles of a triangle are together less than two right angles and verifies its logical converse and non-Euclidean scope without Postulate 5.
 
 .. _sec-prop-17:
 

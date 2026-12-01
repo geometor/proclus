@@ -15,7 +15,7 @@ Prop. I.1: Construction of the Equilateral Triangle — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.1 (*Friedlein* pp. 208–219), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.1 <I.1>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.1 <euclid:i.1>` (*Friedlein* pp. 208–219), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.1 <I.1>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

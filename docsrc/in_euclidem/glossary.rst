@@ -76,7 +76,7 @@ Lexicon of Greek mathematical, logical, and Neoplatonic epistemological terminol
 .. _term-diorismos:
 
 **diorismos** (*διορισμός*) · Lat. *determinatio* — specification / condition of possibility (3rd of 6 parts)
-  In theorems/problems, restating the sought goal on the set-out figure; in problems like I.22, also the necessary and sufficient condition for solvability.
+  In theorems/problems, restating the sought goal on the set-out figure; in problems like :ref:`I.22 <euclid:i.22>`, also the necessary and sufficient condition for solvability.
   *Friedlein loci*: 66–67, 203–205, 330–331.
 
 .. _term-doxa:
@@ -100,19 +100,19 @@ Lexicon of Greek mathematical, logical, and Neoplatonic epistemological terminol
 .. _term-enstasis:
 
 **enstasis** (*ἔνστασις*) · Lat. *instantia* — logical objection
-  A counter-argument blocking either a geometric construction or a step of demonstration (e.g. Zeno of Sidon against I.1).
+  A counter-argument blocking either a geometric construction or a step of demonstration (e.g. Zeno of Sidon against :ref:`I.1 <euclid:i.1>`).
   *Friedlein loci*: 212–213, 214.
 
 .. _term-epharmoge:
 
 **epharmoge** (*ἐφαρμογή*) · Lat. *superpositio / congruentia* — superposition / coincidence
-  Fitting one geometric magnitude onto another in imagination without physical distortion (CN 4, Prop. I.4, I.8).
+  Fitting one geometric magnitude onto another in imagination without physical distortion (:ref:`CN 4 <euclid:i.cn.4>`, :ref:`Prop. I.4 <euclid:i.4>`, :ref:`I.8 <euclid:i.8>`).
   *Friedlein loci*: 188, 196, 234–240.
 
 .. _term-gnomon:
 
 **kata gnomona** (*κατὰ γνώμονα*) · Lat. *ad gnomonem / perpendiculariter* — gnomon-wise (perpendicular)
-  Oenopides of Chios's archaic astronomical name for the perpendicular (Prop. I.12), drawn from the upright sundial pointer.
+  Oenopides of Chios's archaic astronomical name for the perpendicular (:ref:`Prop. I.12 <euclid:i.12>`), drawn from the upright sundial pointer.
   *Friedlein loci*: 283.
 
 .. _term-homoiomeres:
@@ -124,7 +124,7 @@ Lexicon of Greek mathematical, logical, and Neoplatonic epistemological terminol
 .. _term-horos:
 
 **horos** (*ὅρος*) · Lat. *definitio / terminus* — definition / boundary
-  Both a conceptual definition delimiting an essence (Defs. 1–23) and the geometric boundary enclosing a figure (Def. 13).
+  Both a conceptual definition delimiting an essence (Defs. 1–23) and the geometric boundary enclosing a figure (:ref:`Def. 13 <euclid:i.def.13>`).
   *Friedlein loci*: 76, 85, 136–137.
 
 .. _term-hyle-noete:
@@ -190,7 +190,7 @@ Lexicon of Greek mathematical, logical, and Neoplatonic epistemological terminol
 .. _term-parabole:
 
 **parabole** (*παραβολή*) · Lat. *applicatio spatiorum* — application of areas (exact)
-  Pythagorean construction applying a given area exactly along a given segment (Prop. I.44); transferred by Apollonius to the parabola.
+  Pythagorean construction applying a given area exactly along a given segment (:ref:`Prop. I.44 <euclid:i.44>`); transferred by Apollonius to the parabola.
   *Friedlein loci*: 419–420.
 
 .. _term-peras:
@@ -208,7 +208,7 @@ Lexicon of Greek mathematical, logical, and Neoplatonic epistemological terminol
 .. _term-porisma:
 
 **porisma** (*πόρισμα*) · Lat. *porisma / corollarium* — porism / corollary
-  Either (1) an incidental gain emerging unbidden from a demonstration (as I.15 Porism), or (2) finding an existing geometric entity intermediate between problem and theorem.
+  Either (1) an incidental gain emerging unbidden from a demonstration (as :ref:`I.15 <euclid:i.15>` Porism), or (2) finding an existing geometric entity intermediate between problem and theorem.
   *Friedlein loci*: 212, 301–305.
 
 .. _term-problema:
@@ -274,5 +274,5 @@ Lexicon of Greek mathematical, logical, and Neoplatonic epistemological terminol
 .. _term-topikon-theorema:
 
 **topikon theorema** (*τοπικὸν θεώρημα*) · Lat. *theorema locale* — locus theorem
-  Theorem invariant across an infinite locus of positions—inaugurated in the Elements by Prop. I.35 (equal parallelograms between parallel lines).
+  Theorem invariant across an infinite locus of positions—inaugurated in the Elements by :ref:`Prop. I.35 <euclid:i.35>` (equal parallelograms between parallel lines).
   *Friedlein loci*: 394–396.

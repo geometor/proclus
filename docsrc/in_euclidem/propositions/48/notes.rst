@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.48 <I.48>` (*Friedlein* pp. 430–436) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 430–436)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 432, 9 <conc-friedlein-432-9>` (:ref:`text <sec-prop-48>`) — Closing peroration of the Commentary on Book I (Prop. I.48), honoring Syrianus's oral teaching and inviting successors to expound the remaining Books of Euclid.
+* :ref:`Friedlein 432, 9 <conc-friedlein-432-9>` (:ref:`text <sec-prop-48>`) — Closing peroration of the Commentary on Book I (:ref:`Prop. I.48 <euclid:i.48>`), honoring Syrianus's oral teaching and inviting successors to expound the remaining Books of Euclid.
   - ``euclid`` (``proclus:in-euclid:432.9``): Heath Vol. I, p. 32 (chapter_iv) [folio ``0046``]
 
 Sources & Edition Provenance

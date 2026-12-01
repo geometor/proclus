@@ -38,7 +38,7 @@ Overview by Codex Unit
    * - :doc:`Postulates & Axioms <postulates-axioms/index>`
      - pp. 178–207
      - 19
-     - Epistemology of First Principles, Compass & Straightedge Postulates, Critique of Postulate 5, Common Notions, and the Six Parts of a Proposition
+     - Epistemology of First Principles, Compass & Straightedge Postulates, Critique of :ref:`Postulate 5 <euclid:i.post.5>`, Common Notions, and the Six Parts of a Proposition
    * - :doc:`Propositions I.1–I.48 <propositions/index>`
      - pp. 208–436
      - 82
@@ -422,7 +422,7 @@ Codex: :doc:`Definitions Overview <definitions/index>`
 .. _conc-friedlein-136-8:
 
 **Friedlein 136, 8** — :ref:`Defs. 10–12: Right Angle, Perpendicular, Obtuse & Acute Angles <sec-def-10-12>` · Euclid :just:`I.def.10`
-  Commentary on Def. 13 (Horos / Boundary): why Euclid uses 'boundary' rather than 'extremity' (peras) to include surfaces and lines bounding figures.
+  Commentary on :ref:`Def. 13 <euclid:i.def.13>` (Horos / Boundary): why Euclid uses 'boundary' rather than 'extremity' (peras) to include surfaces and lines bounding figures.
 
   * `euclid` ``proclus:in-euclid:136.8`` — Heath Vol. I, p. 182 (Bk. I, first_principles) [folio ``0196``]
 
@@ -443,21 +443,21 @@ Codex: :doc:`Definitions Overview <definitions/index>`
 .. _conc-friedlein-143-8:
 
 **Friedlein 143, 8** — :ref:`Defs. 13–14: Boundary (Horos), Figure (Schema) & Protagoras on Tangency <sec-def-13-14>` · Euclid :just:`I.def.14`
-  Comparison of Euclid's definition of Figure (Def. 14) with Posidonius's definition ('enclosing limit'), explaining why Euclid includes the contained interior.
+  Comparison of Euclid's definition of Figure (:ref:`Def. 14 <euclid:i.def.14>`) with Posidonius's definition ('enclosing limit'), explaining why Euclid includes the contained interior.
 
   * `euclid` ``proclus:in-euclid:143.8`` — Heath Vol. I, p. 183 (Bk. I, first_principles) [folio ``0197``]
 
 .. _conc-friedlein-153-3:
 
 **Friedlein 153, 3** — :ref:`Defs. 15–18: Circle, Center, Diameter (Thales) & Semicircle <sec-def-15-18>` · Euclid :just:`I.def.15`
-  Commentary on Def. 16 (Center of a Circle): why Euclid specifies 'a point lying within the figure', distinguishing the center from poles outside the plane.
+  Commentary on :ref:`Def. 16 <euclid:i.def.16>` (Center of a Circle): why Euclid specifies 'a point lying within the figure', distinguishing the center from poles outside the plane.
 
   * `euclid` ``proclus:in-euclid:153.3`` — Heath Vol. I, p. 185 (Bk. I, first_principles) [folio ``0199``]
 
 .. _conc-friedlein-157-10:
 
 **Friedlein 157, 10** — :ref:`Defs. 15–18: Circle, Center, Diameter (Thales) & Semicircle <sec-def-15-18>` · Euclid :just:`I.def.15`
-  Commentary on Def. 17 (Diameter): Thales's first demonstration (recorded by Eudemus) that the diameter bisects the circle.
+  Commentary on :ref:`Def. 17 <euclid:i.def.17>` (Diameter): Thales's first demonstration (recorded by Eudemus) that the diameter bisects the circle.
 
   * `euclid` ``proclus:in-euclid:157.10`` — Heath Vol. I, p. 185 (Bk. I, first_principles) [folio ``0199``]
 
@@ -548,28 +548,28 @@ Codex: :doc:`Postulates & Axioms Overview <postulates-axioms/index>`
 .. _conc-friedlein-185:
 
 **Friedlein 185** — :ref:`Postulates 1–3: Straightedge & Compass Constructibility (Geminus) <sec-post-1-3>` · Euclid :just:`I.post.1`
-  Commentary on Postulate 1 quoting Geminus in Greek: because the line is the flux of a point and the straight line a uniform undeviating flux, joining two points is postulated.
+  Commentary on :ref:`Postulate 1 <euclid:i.post.1>` quoting Geminus in Greek: because the line is the flux of a point and the straight line a uniform undeviating flux, joining two points is postulated.
 
   * `hoenen` ``proclus:in-euclid:p185`` — *De Noetica Geometriae* Caput IV, §4, p. 121 (*In Euclid. Comment. ed. Friedlein pag. 185 (quoting Geminus on uniform undeviating flux)*)
 
 .. _conc-friedlein-189-190:
 
 **Friedlein 189–190** — :ref:`Postulate 4: Equality of All Right Angles <sec-post-4>` · Euclid :just:`I.post.4`
-  Discussion of Postulate 4 and Pappus's remark that the converse ('an angle equal to a right angle is not necessarily right' if curvilinear, e.g. lunular angle) fails.
+  Discussion of :ref:`Postulate 4 <euclid:i.post.4>` and Pappus's remark that the converse ('an angle equal to a right angle is not necessarily right' if curvilinear, e.g. lunular angle) fails.
 
   * `euclid` ``proclus:in-euclid:189.190`` — Heath Vol. I, p. 25 (chapter_iii) [folio ``0039``]
 
 .. _conc-friedlein-189-11:
 
 **Friedlein 189, 11** — :ref:`Postulate 4: Equality of All Right Angles <sec-post-4>` · Euclid :just:`I.post.4`
-  Geminus's attempted proof of Postulate 4 (that all right angles are equal) from the uniformity of right-angled inclination.
+  Geminus's attempted proof of :ref:`Postulate 4 <euclid:i.post.4>` (that all right angles are equal) from the uniformity of right-angled inclination.
 
   * `euclid` ``proclus:in-euclid:189.11`` — Heath Vol. I, p. 201 (Bk. I, first_principles) [folio ``0215``]
 
 .. _conc-friedlein-191-21:
 
 **Friedlein 191, 21** — :ref:`Postulate 5: The Parallel Postulate & Asymptotic Curves <sec-post-5>` · Euclid :just:`I.post.5`
-  Historical testimony that from the outset geometers attacked Postulate 5 as lacking self-evidence and sought either to prove it or redefine parallels.
+  Historical testimony that from the outset geometers attacked :ref:`Postulate 5 <euclid:i.post.5>` as lacking self-evidence and sought either to prove it or redefine parallels.
 
   * `euclid` ``proclus:in-euclid:191.21`` — Heath Vol. I, p. 202 (Bk. I, first_principles) [folio ``0216``]
   * `hoenen` ``prose`` — *De Noetica Geometriae* Caput I, §5, p. 15 (*teste Proclo: ancient objections and replacement postulates for Postulate V (Friedlein 191)*)
@@ -577,14 +577,14 @@ Codex: :doc:`Postulates & Axioms Overview <postulates-axioms/index>`
 .. _conc-friedlein-191-23:
 
 **Friedlein 191, 23** — :ref:`Postulate 5: The Parallel Postulate & Asymptotic Curves <sec-post-5>` · Euclid :just:`I.post.5`
-  Reference to Claudius Ptolemy's dedicated book attempting to demonstrate Postulate 5 from earlier Euclidean principles.
+  Reference to Claudius Ptolemy's dedicated book attempting to demonstrate :ref:`Postulate 5 <euclid:i.post.5>` from earlier Euclidean principles.
 
   * `euclid` ``proclus:in-euclid:191.23`` — Heath Vol. I, p. 43 (chapter_iv) [folio ``0057``]
 
 .. _conc-friedlein-194-8:
 
 **Friedlein 194, 8** — :ref:`Common Notions (Axioms 1–5): Apollonius, Heron & Pappus <sec-axioms>` · Euclid :just:`I.cn.1`
-  Apollonius's attempted demonstration of Common Notion 1 ('things equal to the same are equal to one another') via a middle space/coincidence, and Proclus's refutation.
+  Apollonius's attempted demonstration of :ref:`Common Notion 1 <euclid:i.cn.1>` ('things equal to the same are equal to one another') via a middle space/coincidence, and Proclus's refutation.
 
   * `euclid` ``proclus:in-euclid:194.8`` — Heath Vol. I, p. 221 (Bk. I, first_principles) [folio ``0235``]
   * `euclid` ``proclus:in-euclid:194.8`` — Heath Vol. I, p. 121 (chapter_ix) [folio ``0135``]
@@ -662,7 +662,7 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-208-21:
 
 **Friedlein 208, 21** — :ref:`Prop. I.1: Equilateral Triangle, Cases & Zeno of Sidon's Objection <sec-prop-01>` · Euclid :just:`I.1`
-  Commentary on Prop. I.1: why Euclid opens Book I with the problem of constructing the equilateral triangle.
+  Commentary on :ref:`Prop. I.1 <euclid:i.1>`: why Euclid opens Book I with the problem of constructing the equilateral triangle.
 
   * `euclid` ``proclus:in-euclid:208.21`` — Heath Vol. I, p. 130 (chapter_ix) [folio ``0144``]
 
@@ -725,14 +725,14 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-214-18:
 
 **Friedlein 214, 18** — :ref:`Prop. I.1: Equilateral Triangle, Cases & Zeno of Sidon's Objection <sec-prop-01>` · Euclid :just:`I.1`
-  Zeno of Sidon's Epicurean critique of Prop. I.1 (what if two straight lines share a common segment?) and Posidonius's refutation book against Zeno.
+  Zeno of Sidon's Epicurean critique of :ref:`Prop. I.1 <euclid:i.1>` (what if two straight lines share a common segment?) and Posidonius's refutation book against Zeno.
 
   * `euclid` ``proclus:in-euclid:214.18`` — Heath Vol. I, p. 196 (Bk. I, first_principles) [folio ``0210``]
 
 .. _conc-friedlein-215-24:
 
 **Friedlein 215, 24** — :ref:`Prop. I.1: Equilateral Triangle, Cases & Zeno of Sidon's Objection <sec-prop-01>` · Euclid :just:`I.1`
-  Posidonius's reply to Zeno of Sidon: Postulate 2 implicitly guarantees that a finite straight line can be produced in one unique straight continuation.
+  Posidonius's reply to Zeno of Sidon: :ref:`Postulate 2 <euclid:i.post.2>` implicitly guarantees that a finite straight line can be produced in one unique straight continuation.
 
   * `euclid` ``proclus:in-euclid:215.24`` — Heath Vol. I, p. 197 (Bk. I, first_principles) [folio ``0211``]
 
@@ -746,14 +746,14 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-221-7-11:
 
 **Friedlein 221, 7–11** — :ref:`Props. I.2–I.3: Transferring & Subtracting Segments <sec-prop-02-03>` · Euclid :just:`I.2`
-  Commentary on Prop. I.2: enumeration of geometric cases depending on whether the given point lies on the segment, at its extremity, or outside it.
+  Commentary on :ref:`Prop. I.2 <euclid:i.2>`: enumeration of geometric cases depending on whether the given point lies on the segment, at its extremity, or outside it.
 
   * `euclid` ``proclus:in-euclid:221.7-11`` — Heath Vol. I, p. 129 (chapter_ix) [folio ``0143``]
 
 .. _conc-friedlein-234-21:
 
 **Friedlein 234, 21** — :ref:`Prop. I.4: First Congruence Theorem (SAS), Superposition & Carpus <sec-prop-04>` · Euclid :just:`I.4`
-  Commentary on Prop. I.4: why this is the first Theorem in the Elements and why SAS congruence relies on superposition (epharmoge) without prior theorems.
+  Commentary on :ref:`Prop. I.4 <euclid:i.4>`: why this is the first Theorem in the Elements and why SAS congruence relies on superposition (epharmoge) without prior theorems.
 
   * `euclid` ``proclus:in-euclid:234.21`` — Heath Vol. I, p. 128 (chapter_ix) [folio ``0142``]
 
@@ -781,21 +781,21 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-248-22-249-19:
 
 **Friedlein 248, 22–249, 19** — :ref:`Prop. I.5: Isosceles Base Angles (Thales & Pappus's Symmetry Proof) <sec-prop-05>` · Euclid :just:`I.5`
-  Proclus's alternative proof of Prop. I.5 (isosceles base angles) taking points inside the equal sides rather than producing them.
+  Proclus's alternative proof of :ref:`Prop. I.5 <euclid:i.5>` (isosceles base angles) taking points inside the equal sides rather than producing them.
 
   * `euclid` ``proclus:in-euclid:248.22-249.19`` — Heath Vol. I, p. 254 (Bk. I, propositions) [folio ``0268``]
 
 .. _conc-friedlein-249-20-250-12:
 
 **Friedlein 249, 20–250, 12** — :ref:`Prop. I.5: Isosceles Base Angles (Thales & Pappus's Symmetry Proof) <sec-prop-05>` · Euclid :just:`I.5`
-  Pappus of Alexandria's celebrated zero-construction symmetry proof of Prop. I.5, comparing triangle ABC with itself as ACB.
+  Pappus of Alexandria's celebrated zero-construction symmetry proof of :ref:`Prop. I.5 <euclid:i.5>`, comparing triangle ABC with itself as ACB.
 
   * `euclid` ``proclus:in-euclid:249.20-250.12`` — Heath Vol. I, p. 254 (Bk. I, propositions) [folio ``0268``]
 
 .. _conc-friedlein-250-20:
 
 **Friedlein 250, 20** — :ref:`Prop. I.5: Isosceles Base Angles (Thales & Pappus's Symmetry Proof) <sec-prop-05>` · Euclid :just:`I.5`
-  Thales of Miletus's discovery of Prop. I.5, calling the equal base angles 'similar' (homoias) in archaic fashion.
+  Thales of Miletus's discovery of :ref:`Prop. I.5 <euclid:i.5>`, calling the equal base angles 'similar' (homoias) in archaic fashion.
 
   * `euclid` ``proclus:in-euclid:250.20`` — Heath Vol. I, p. 252 (Bk. I, propositions) [folio ``0266``]
 
@@ -809,7 +809,7 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-252-5:
 
 **Friedlein 252, 5** — :ref:`Prop. I.6: Converse of I.5, Conversion Theory & Reductio ad Absurdum <sec-prop-06>` · Euclid :just:`I.6`
-  Commentary on Prop. I.6: exact theory of complete/leading conversion vs. partial conversion, developed by Menaechmus and Amphinomus.
+  Commentary on :ref:`Prop. I.6 <euclid:i.6>`: exact theory of complete/leading conversion vs. partial conversion, developed by Menaechmus and Amphinomus.
 
   * `euclid` ``proclus:in-euclid:252.5`` — Heath Vol. I, p. 256 (Bk. I, propositions) [folio ``0270``]
 
@@ -830,14 +830,14 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-269:
 
 **Friedlein 269** — :ref:`Props. I.7–I.8: Rigidity Lemma & SSS Congruence (Philo's Proof) <sec-prop-07-08>` · Euclid :just:`I.8`
-  Commentary on Prop. I.8: Philo of Byzantium's elegant direct three-case proof of SSS congruence without needing Lemma I.7, and terminology of circumference.
+  Commentary on :ref:`Prop. I.8 <euclid:i.8>`: Philo of Byzantium's elegant direct three-case proof of SSS congruence without needing Lemma :ref:`I.7 <euclid:i.7>`, and terminology of circumference.
 
   * `euclid` ``proclus:in-euclid:269`` — Heath Vol. II, p. 111 (Bk. IV, propositions) [folio ``0117``]
 
 .. _conc-friedlein-270-5-24:
 
 **Friedlein 270, 5–24** — :ref:`Props. I.9–I.10: Angle & Line Bisection, Trisection & Indivisible Lines <sec-prop-09-10>` · Euclid :just:`I.9`
-  Commentary on Prop. I.9: refutation of objections to Euclid's angle-bisection construction (ensuring the inner equilateral vertex lies cleanly within the angle).
+  Commentary on :ref:`Prop. I.9 <euclid:i.9>`: refutation of objections to Euclid's angle-bisection construction (ensuring the inner equilateral vertex lies cleanly within the angle).
 
   * `euclid` ``proclus:in-euclid:270.5-24`` — Heath Vol. I, p. 45 (chapter_iv) [folio ``0059``]
 
@@ -858,35 +858,35 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-277-25-279-4:
 
 **Friedlein 277, 25–279, 4** — :ref:`Props. I.9–I.10: Angle & Line Bisection, Trisection & Indivisible Lines <sec-prop-09-10>` · Euclid :just:`I.9`
-  Commentary on Prop. I.10: refutation of Xenocrates' doctrine of indivisible lines (atomoi grammai) from the universal bisectability of segments.
+  Commentary on :ref:`Prop. I.10 <euclid:i.10>`: refutation of Xenocrates' doctrine of indivisible lines (atomoi grammai) from the universal bisectability of segments.
 
   * `euclid` ``proclus:in-euclid:277.25-279.4`` — Heath Vol. I, p. 268 (Bk. I, propositions) [folio ``0282``]
 
 .. _conc-friedlein-279-16-280-4:
 
 **Friedlein 279, 16–280, 4** — :ref:`Props. I.9–I.10: Angle & Line Bisection, Trisection & Indivisible Lines <sec-prop-09-10>` · Euclid :just:`I.9`
-  Apollonius of Perga's symmetric two-circle construction for bisecting a finite straight line (Prop. I.10) without first invoking Prop. I.9.
+  Apollonius of Perga's symmetric two-circle construction for bisecting a finite straight line (:ref:`Prop. I.10 <euclid:i.10>`) without first invoking :ref:`Prop. I.9 <euclid:i.9>`.
 
   * `euclid` ``proclus:in-euclid:279.16-280.4`` — Heath Vol. I, p. 268 (Bk. I, propositions) [folio ``0282``]
 
 .. _conc-friedlein-280-9:
 
 **Friedlein 280, 9** — :ref:`Props. I.11–I.12: Perpendiculars, Apollonius & Oenopides' Gnomon <sec-prop-11-12>` · Euclid :just:`I.12`
-  Commentary on Prop. I.11: relation between bisecting a segment and erecting a perpendicular at a given point.
+  Commentary on :ref:`Prop. I.11 <euclid:i.11>`: relation between bisecting a segment and erecting a perpendicular at a given point.
 
   * `euclid` ``proclus:in-euclid:280.9`` — Heath Vol. I, p. 32 (chapter_iv) [folio ``0046``]
 
 .. _conc-friedlein-282-8:
 
 **Friedlein 282, 8** — :ref:`Props. I.11–I.12: Perpendiculars, Apollonius & Oenopides' Gnomon <sec-prop-11-12>` · Euclid :just:`I.12`
-  Apollonius's alternative construction for erecting a perpendicular to a straight line from a point on it (Prop. I.11).
+  Apollonius's alternative construction for erecting a perpendicular to a straight line from a point on it (:ref:`Prop. I.11 <euclid:i.11>`).
 
   * `euclid` ``proclus:in-euclid:282.8`` — Heath Vol. I, p. 270 (Bk. I, propositions) [folio ``0284``]
 
 .. _conc-friedlein-283-7-10:
 
 **Friedlein 283, 7–10** — :ref:`Props. I.11–I.12: Perpendiculars, Apollonius & Oenopides' Gnomon <sec-prop-11-12>` · Euclid :just:`I.12`
-  Commentary on Prop. I.12: Oenopides of Chios first investigated dropping a perpendicular for astronomy and called the perpendicular 'drawn gnomon-wise' (kata gnomona).
+  Commentary on :ref:`Prop. I.12 <euclid:i.12>`: Oenopides of Chios first investigated dropping a perpendicular for astronomy and called the perpendicular 'drawn gnomon-wise' (kata gnomona).
 
   * `euclid` ``proclus:in-euclid:283.7-10`` — Heath Vol. I, p. 271 (Bk. I, propositions) [folio ``0285``]
 
@@ -900,35 +900,35 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-286-12-289-6:
 
 **Friedlein 286, 12–289, 6** — :ref:`Props. I.11–I.12: Perpendiculars, Apollonius & Oenopides' Gnomon <sec-prop-11-12>` · Euclid :just:`I.12`
-  Continuity analysis of circle-line intersection in Prop. I.12 and the three-case classification of objections.
+  Continuity analysis of circle-line intersection in :ref:`Prop. I.12 <euclid:i.12>` and the three-case classification of objections.
 
   * `euclid` ``proclus:in-euclid:286.12-289.6`` — Heath Vol. I, p. 272 (Bk. I, propositions) [folio ``0286``]
 
 .. _conc-friedlein-297-1-298-10:
 
 **Friedlein 297, 1–298, 10** — :ref:`Props. I.13–I.15: Adjacent & Vertical Angles (Thales) & Porisms <sec-prop-13-15>` · Euclid :just:`I.15`
-  Commentary on Prop. I.14: Porphyry's precision regarding the 'on opposite sides' condition in proving two adjacent supplementary rays form one straight line.
+  Commentary on :ref:`Prop. I.14 <euclid:i.14>`: Porphyry's precision regarding the 'on opposite sides' condition in proving two adjacent supplementary rays form one straight line.
 
   * `euclid` ``proclus:in-euclid:297.1-298.10`` — Heath Vol. I, p. 24 (chapter_iii) [folio ``0038``]
 
 .. _conc-friedlein-298-14-24:
 
 **Friedlein 298, 14–24** — :ref:`Props. I.13–I.15: Adjacent & Vertical Angles (Thales) & Porisms <sec-prop-13-15>` · Euclid :just:`I.15`
-  Commentary on Prop. I.15: exact distinction between adjacent angles (ephexes) and vertical angles (kata koryphen).
+  Commentary on :ref:`Prop. I.15 <euclid:i.15>`: exact distinction between adjacent angles (ephexes) and vertical angles (kata koryphen).
 
   * `euclid` ``proclus:in-euclid:298.14-24`` — Heath Vol. I, p. 278 (Bk. I, propositions) [folio ``0292``]
 
 .. _conc-friedlein-299-3-6:
 
 **Friedlein 299, 3–6** — :ref:`Props. I.13–I.15: Adjacent & Vertical Angles (Thales) & Porisms <sec-prop-13-15>` · Euclid :just:`I.15`
-  Eudemus's testimony that Thales first discovered the equality of vertical angles (Prop. I.15), while Euclid first gave its scientific demonstration.
+  Eudemus's testimony that Thales first discovered the equality of vertical angles (:ref:`Prop. I.15 <euclid:i.15>`), while Euclid first gave its scientific demonstration.
 
   * `euclid` ``proclus:in-euclid:299.3-6`` — Heath Vol. I, p. 278 (Bk. I, propositions) [folio ``0292``]
 
 .. _conc-friedlein-303-304:
 
 **Friedlein 303–304** — :ref:`Props. I.13–I.15: Adjacent & Vertical Angles (Thales) & Porisms <sec-prop-13-15>` · Euclid :just:`I.15`
-  Excursus on Porisms following Prop. I.15: distinction between Corollary-Porisms and the higher Porisms of Euclid's lost three-book treatise.
+  Excursus on Porisms following :ref:`Prop. I.15 <euclid:i.15>`: distinction between Corollary-Porisms and the higher Porisms of Euclid's lost three-book treatise.
 
   * `euclid` ``proclus:in-euclid:303-4`` — Heath Vol. I, p. 82 (chapter_vii) [folio ``0096``]
 
@@ -949,119 +949,119 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-304-2:
 
 **Friedlein 304, 2** — :ref:`Props. I.13–I.15: Adjacent & Vertical Angles (Thales) & Porisms <sec-prop-13-15>` · Euclid :just:`I.15`
-  Classification of Porisms into geometric vs. arithmetic, following either theorems (as I.15 Porism) or problems (as IV.15 Porism).
+  Classification of Porisms into geometric vs. arithmetic, following either theorems (as :ref:`I.15 <euclid:i.15>` Porism) or problems (as :ref:`IV.15 <euclid:iv.15>` Porism).
 
   * `euclid` ``proclus:in-euclid:304-2`` — Heath Vol. II, p. 109 (Bk. IV, propositions) [folio ``0115``]
 
 .. _conc-friedlein-305-24:
 
 **Friedlein 305, 24** — :ref:`Props. I.16–I.17: Exterior Angle & Sum of Two Interior Angles <sec-prop-16-17>` · Euclid :just:`I.16`
-  Opening of Prop. I.16 commentary: why omitting the construction misleads critics like Philippus into questioning the exterior-angle enunciation.
+  Opening of :ref:`Prop. I.16 <euclid:i.16>` commentary: why omitting the construction misleads critics like Philippus into questioning the exterior-angle enunciation.
 
   * `euclid` ``proclus:in-euclid:305.24`` — Heath Vol. I, p. 20 (chapter_iii) [folio ``0034``]
 
 .. _conc-friedlein-315-11-316-13:
 
 **Friedlein 315, 11–316, 13** — :ref:`Props. I.18–I.19: Greater Side & Greater Angle (Division Proof) <sec-prop-18-19>` · Euclid :just:`I.18`
-  Commentary on Prop. I.18: alternative construction cutting off the equal segment from the other extremity (attributed to Porphyry/Heron).
+  Commentary on :ref:`Prop. I.18 <euclid:i.18>`: alternative construction cutting off the equal segment from the other extremity (attributed to Porphyry/Heron).
 
   * `euclid` ``proclus:in-euclid:315.11-316.13`` — Heath Vol. I, p. 283 (Bk. I, propositions) [folio ``0297``]
 
 .. _conc-friedlein-318-16-23:
 
 **Friedlein 318, 16–23** — :ref:`Props. I.18–I.19: Greater Side & Greater Angle (Division Proof) <sec-prop-18-19>` · Euclid :just:`I.18`
-  Commentary on Prop. I.19: proof by exhaustive trichotomy / division (ek diaireseos) eliminating equality and inferiority.
+  Commentary on :ref:`Prop. I.19 <euclid:i.19>`: proof by exhaustive trichotomy / division (ek diaireseos) eliminating equality and inferiority.
 
   * `euclid` ``proclus:in-euclid:318.16-23`` — Heath Vol. I, p. 285 (Bk. I, propositions) [folio ``0299``]
 
 .. _conc-friedlein-322:
 
 **Friedlein 322** — :ref:`Props. I.20–I.21: Triangle Inequality (Epicurean Critique, Heron, Porphyry) <sec-prop-20-21>` · Euclid :just:`I.20`
-  Commentary on Prop. I.20: Epicurean mockery of the triangle inequality as 'known even to an ass walking straight to its fodder', and Proclus's defense of scientific cause (aitia).
+  Commentary on :ref:`Prop. I.20 <euclid:i.20>`: Epicurean mockery of the triangle inequality as 'known even to an ass walking straight to its fodder', and Proclus's defense of scientific cause (aitia).
 
   * `euclid` ``proclus:in-euclid:322`` — Heath Vol. I, p. 287 (Bk. I, propositions) [folio ``0301``]
 
 .. _conc-friedlein-323-326:
 
 **Friedlein 323–326** — :ref:`Props. I.20–I.21: Triangle Inequality (Epicurean Critique, Heron, Porphyry) <sec-prop-20-21>` · Euclid :just:`I.20`
-  Heron's and Porphyry's elegant alternative demonstrations of the triangle inequality (Prop. I.20) without producing a side of the triangle.
+  Heron's and Porphyry's elegant alternative demonstrations of the triangle inequality (:ref:`Prop. I.20 <euclid:i.20>`) without producing a side of the triangle.
 
   * `euclid` ``proclus:in-euclid:323-6`` — Heath Vol. I, p. 287 (Bk. I, propositions) [folio ``0301``]
 
 .. _conc-friedlein-327-12:
 
 **Friedlein 327, 12** — :ref:`Props. I.20–I.21: Triangle Inequality (Epicurean Critique, Heron, Porphyry) <sec-prop-20-21>` · Euclid :just:`I.20`
-  Commentary on Prop. I.21: why the two interior lines must rise specifically from the extremities of the base (counterexample when drawn from interior points).
+  Commentary on :ref:`Prop. I.21 <euclid:i.21>`: why the two interior lines must rise specifically from the extremities of the base (counterexample when drawn from interior points).
 
   * `euclid` ``proclus:in-euclid:327.12`` — Heath Vol. I, p. 290 (Bk. I, propositions) [folio ``0304``]
 
 .. _conc-friedlein-328-15:
 
 **Friedlein 328, 15** — :ref:`Props. I.20–I.21: Triangle Inequality (Epicurean Critique, Heron, Porphyry) <sec-prop-20-21>` · Euclid :just:`I.20`
-  Resolution of the geometric paradox in Prop. I.21 (shorter segments containing a greater angle) and connection to Pappus's generalizes chevrons.
+  Resolution of the geometric paradox in :ref:`Prop. I.21 <euclid:i.21>` (shorter segments containing a greater angle) and connection to Pappus's generalizes chevrons.
 
   * `euclid` ``proclus:in-euclid:328.15`` — Heath Vol. I, p. 27 (chapter_iii) [folio ``0041``]
 
 .. _conc-friedlein-330-19:
 
 **Friedlein 330, 19** — :ref:`Props. I.22–I.23: Triangle Diorismos & Copying an Angle (Oenopides) <sec-prop-22-23>` · Euclid :just:`I.23`
-  Commentary on Prop. I.22: necessity of the triangle-inequality diorismos when constructing a triangle out of three given straight lines.
+  Commentary on :ref:`Prop. I.22 <euclid:i.22>`: necessity of the triangle-inequality diorismos when constructing a triangle out of three given straight lines.
 
   * `euclid` ``proclus:in-euclid:330.19`` — Heath Vol. I, p. 34 (chapter_iv) [folio ``0048``]
 
 .. _conc-friedlein-331-8:
 
 **Friedlein 331, 8** — :ref:`Props. I.22–I.23: Triangle Diorismos & Copying an Angle (Oenopides) <sec-prop-22-23>` · Euclid :just:`I.23`
-  Proof (against Zeno-style objections) that the two circles in Prop. I.22 must intersect whenever the triangle-inequality diorismos holds.
+  Proof (against Zeno-style objections) that the two circles in :ref:`Prop. I.22 <euclid:i.22>` must intersect whenever the triangle-inequality diorismos holds.
 
   * `euclid` ``proclus:in-euclid:331.8`` — Heath Vol. I, p. 293 (Bk. I, propositions) [folio ``0307``]
 
 .. _conc-friedlein-333-5:
 
 **Friedlein 333, 5** — :ref:`Props. I.22–I.23: Triangle Diorismos & Copying an Angle (Oenopides) <sec-prop-22-23>` · Euclid :just:`I.23`
-  Commentary on Prop. I.23: Eudemus records that constructing an angle equal to a given rectilinear angle was 'rather the discovery of Oenopides'.
+  Commentary on :ref:`Prop. I.23 <euclid:i.23>`: Eudemus records that constructing an angle equal to a given rectilinear angle was 'rather the discovery of Oenopides'.
 
   * `euclid` ``proclus:in-euclid:333.5`` — Heath Vol. I, p. 295 (Bk. I, propositions) [folio ``0309``]
 
 .. _conc-friedlein-335-19:
 
 **Friedlein 335, 19** — :ref:`Props. I.22–I.23: Triangle Diorismos & Copying an Angle (Oenopides) <sec-prop-22-23>` · Euclid :just:`I.23`
-  Apollonius's streamlined compass-arc construction for copying a rectilinear angle (Prop. I.23).
+  Apollonius's streamlined compass-arc construction for copying a rectilinear angle (:ref:`Prop. I.23 <euclid:i.23>`).
 
   * `euclid` ``proclus:in-euclid:335.19`` — Heath Vol. I, p. 296 (Bk. I, propositions) [folio ``0310``]
 
 .. _conc-friedlein-339-11:
 
 **Friedlein 339, 11** — :ref:`Props. I.24–I.25: Hinge Theorems (Heron, Porphyry & Menelaus) <sec-prop-24-25>` · Euclid :just:`I.24`
-  Commentary on Prop. I.24 (Hinge Theorem): proving the missing cases where the transferred side falls on or within the base (Heron/Porphyry).
+  Commentary on :ref:`Prop. I.24 <euclid:i.24>` (Hinge Theorem): proving the missing cases where the transferred side falls on or within the base (Heron/Porphyry).
 
   * `euclid` ``proclus:in-euclid:339.11`` — Heath Vol. I, p. 298 (Bk. I, propositions) [folio ``0312``]
 
 .. _conc-friedlein-345-347:
 
 **Friedlein 345–347** — :ref:`Props. I.24–I.25: Hinge Theorems (Heron, Porphyry & Menelaus) <sec-prop-24-25>` · Euclid :just:`I.24`
-  Commentary on Prop. I.25: direct (non-reductio) alternative demonstrations of the converse Hinge Theorem by Menelaus of Alexandria and Heron.
+  Commentary on :ref:`Prop. I.25 <euclid:i.25>`: direct (non-reductio) alternative demonstrations of the converse Hinge Theorem by Menelaus of Alexandria and Heron.
 
   * `euclid` ``proclus:in-euclid:345-7`` — Heath Vol. I, p. 300 (Bk. I, propositions) [folio ``0314``]
 
 .. _conc-friedlein-351:
 
 **Friedlein 351** — :ref:`Prop. I.26: ASA/AAS Congruence & Thales' Ship-Distance Theorem <sec-prop-26>` · Euclid :just:`I.26`
-  Commentary on Prop. I.26: Porphyry's and Eudemus's exhaustive combinatorial audit of the six possible three-part triangle congruence hypotheses (why SSA and AAA fail).
+  Commentary on :ref:`Prop. I.26 <euclid:i.26>`: Porphyry's and Eudemus's exhaustive combinatorial audit of the six possible three-part triangle congruence hypotheses (why SSA and AAA fail).
 
   * `euclid` ``proclus:in-euclid:351`` — Heath Vol. I, p. 306 (Bk. I, propositions) [folio ``0320``]
 
 .. _conc-friedlein-352-14-18:
 
 **Friedlein 352, 14–18** — :ref:`Prop. I.26: ASA/AAS Congruence & Thales' Ship-Distance Theorem <sec-prop-26>` · Euclid :just:`I.26`
-  Eudemus's famous report in his History of Geometry attributing Prop. I.26 to Thales, who must have used it in his method of finding the distance of ships at sea.
+  Eudemus's famous report in his History of Geometry attributing :ref:`Prop. I.26 <euclid:i.26>` to Thales, who must have used it in his method of finding the distance of ships at sea.
 
   * `euclid` ``proclus:in-euclid:352.14-18`` — Heath Vol. I, p. 36 (chapter_iv) [folio ``0050``]
 
 .. _conc-friedlein-355-20-356-16:
 
 **Friedlein 355, 20–356, 16** — :ref:`Props. I.27–I.28: Book IV Opening & Sufficient Conditions for Parallels <sec-prop-27-28>` · Euclid :just:`I.27`
-  Opening of Book IV of the Commentary (before Prop. I.27): systematic review of the three defining symptoms of parallel straight lines in a plane.
+  Opening of Book IV of the Commentary (before Prop. :ref:`I.27 <euclid:i.27>`): systematic review of the three defining symptoms of parallel straight lines in a plane.
 
   * `euclid` ``proclus:in-euclid:355.20-356.16`` — Heath Vol. I, p. 42 (chapter_iv) [folio ``0056``]
 
@@ -1075,21 +1075,21 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-357-9:
 
 **Friedlein 357, 9** — :ref:`Props. I.27–I.28: Book IV Opening & Sufficient Conditions for Parallels <sec-prop-27-28>` · Euclid :just:`I.27`
-  Commentary on Prop. I.27: definition and directional analysis of alternate angles (enallax goniai) formed by a transversal.
+  Commentary on :ref:`Prop. I.27 <euclid:i.27>`: definition and directional analysis of alternate angles (enallax goniai) formed by a transversal.
 
   * `euclid` ``proclus:in-euclid:357.9`` — Heath Vol. I, p. 308 (Bk. I, propositions) [folio ``0322``]
 
 .. _conc-friedlein-361-21:
 
 **Friedlein 361, 21** — :ref:`Props. I.27–I.28: Book IV Opening & Sufficient Conditions for Parallels <sec-prop-27-28>` · Euclid :just:`I.27`
-  Commentary on Prop. I.28: comparison of Euclid's two criteria with Ptolemy's symmetric formulation of interior angles on both sides of the transversal.
+  Commentary on :ref:`Prop. I.28 <euclid:i.28>`: comparison of Euclid's two criteria with Ptolemy's symmetric formulation of interior angles on both sides of the transversal.
 
   * `euclid` ``proclus:in-euclid:361.21`` — Heath Vol. I, p. 28 (chapter_iii) [folio ``0042``]
 
 .. _conc-friedlein-365-373:
 
 **Friedlein 365–373** — :ref:`Prop. I.29: Ptolemy's Treatise & Proclus's Attempted Proof of Postulate 5 <sec-prop-29>` · Euclid :just:`I.29`
-  Grand excursion under Prop. I.29: Claudius Ptolemy's attempted proof of Postulate 5, Proclus's refutation of its hidden assumption, and Proclus's own bounded-divergence proof.
+  Grand excursion under :ref:`Prop. I.29 <euclid:i.29>`: Claudius Ptolemy's attempted proof of :ref:`Postulate 5 <euclid:i.post.5>`, Proclus's refutation of its hidden assumption, and Proclus's own bounded-divergence proof.
 
   * `hoenen` ``prose`` — *De Noetica Geometriae* Caput I, §5, p. 15 (*teste Proclo: ancient attempted proofs of Postulate V by Ptolemy and Proclus (Friedlein 365–373)*)
 
@@ -1103,7 +1103,7 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-365-14-367-27:
 
 **Friedlein 365, 14–367, 27** — :ref:`Prop. I.29: Ptolemy's Treatise & Proclus's Attempted Proof of Postulate 5 <sec-prop-29>` · Euclid :just:`I.29`
-  Full reproduction of Ptolemy's attempted symmetry proof of Prop. I.29 and deduction of Euclid's Fifth Postulate.
+  Full reproduction of Ptolemy's attempted symmetry proof of :ref:`Prop. I.29 <euclid:i.29>` and deduction of Euclid's Fifth Postulate.
 
   * `euclid` ``proclus:in-euclid:365.14-367.27`` — Heath Vol. I, p. 205 (Bk. I, first_principles) [folio ``0219``]
 
@@ -1117,82 +1117,82 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-371-10:
 
 **Friedlein 371, 10** — :ref:`Prop. I.29: Ptolemy's Treatise & Proclus's Attempted Proof of Postulate 5 <sec-prop-29>` · Euclid :just:`I.29`
-  Proclus's own attempted proof of Postulate 5, explicitly invoking Aristotle's De Caelo I.5 lemma that diverging rays separate beyond any given finite distance.
+  Proclus's own attempted proof of :ref:`Postulate 5 <euclid:i.post.5>`, explicitly invoking Aristotle's De Caelo I.5 lemma that diverging rays separate beyond any given finite distance.
 
   * `euclid` ``proclus:in-euclid:371.10`` — Heath Vol. I, p. 45 (chapter_iv) [folio ``0059``]
 
 .. _conc-friedlein-379-2-5:
 
 **Friedlein 379, 2–5** — :ref:`Prop. I.32: Triangle Angle-Sum, Pythagorean Proof & Polygon Formula <sec-prop-32>` · Euclid :just:`I.32`
-  Commentary on Prop. I.32: Eudemus's testimony on the ancient Pythagorean discovery of the universal angle-sum theorem for all triangles.
+  Commentary on :ref:`Prop. I.32 <euclid:i.32>`: Eudemus's testimony on the ancient Pythagorean discovery of the universal angle-sum theorem for all triangles.
 
   * `euclid` ``proclus:in-euclid:379.2-5`` — Heath Vol. I, p. 317 (Bk. I, propositions) [folio ``0331``]
 
 .. _conc-friedlein-379-2-15:
 
 **Friedlein 379, 2–15** — :ref:`Prop. I.32: Triangle Angle-Sum, Pythagorean Proof & Polygon Formula <sec-prop-32>` · Euclid :just:`I.32`
-  Preservation of the elegant Pythagorean proof of Prop. I.32 drawing a single parallel to the base through the triangle's apex.
+  Preservation of the elegant Pythagorean proof of :ref:`Prop. I.32 <euclid:i.32>` drawing a single parallel to the base through the triangle's apex.
 
   * `euclid` ``proclus:in-euclid:379.2-15`` — Heath Vol. I, p. 320 (Bk. I, propositions) [folio ``0334``]
 
 .. _conc-friedlein-393:
 
 **Friedlein 393** — :ref:`Props. I.33–I.34: Parallelogrammic Areas & Diameter Bisection <sec-prop-33-34>` · Euclid :just:`I.34`
-  Commentary on Prop. I.34: why Euclid introduces the term 'parallelogrammic areas' (parallelogramma choria) and how Prop. I.34 constructs the concept.
+  Commentary on :ref:`Prop. I.34 <euclid:i.34>`: why Euclid introduces the term 'parallelogrammic areas' (parallelogramma choria) and how :ref:`Prop. I.34 <euclid:i.34>` constructs the concept.
 
   * `euclid` ``proclus:in-euclid:393`` — Heath Vol. I, p. 325 (Bk. I, propositions) [folio ``0339``]
 
 .. _conc-friedlein-394-396:
 
 **Friedlein 394–396** — :ref:`Prop. I.35: Equal Parallelograms & Birth of Locus Theorems <sec-prop-35>` · Euclid :just:`I.35`
-  Commentary on Prop. I.35: birth of Locus Theorems (topika theoremata) in the Elements and distinction between equality of area and congruence of figure.
+  Commentary on :ref:`Prop. I.35 <euclid:i.35>`: birth of Locus Theorems (topika theoremata) in the Elements and distinction between equality of area and congruence of figure.
 
   * `euclid` ``proclus:in-euclid:394-6`` — Heath Vol. I, p. 329 (Bk. I, propositions) [folio ``0343``]
 
 .. _conc-friedlein-396-398:
 
 **Friedlein 396–398** — :ref:`Prop. I.35: Equal Parallelograms & Birth of Locus Theorems <sec-prop-35>` · Euclid :just:`I.35`
-  Analysis of the paradoxical wonder of Prop. I.35 (shearing parallelograms of arbitrarily large perimeter having equal area, anticipating isoperimetric theory).
+  Analysis of the paradoxical wonder of :ref:`Prop. I.35 <euclid:i.35>` (shearing parallelograms of arbitrarily large perimeter having equal area, anticipating isoperimetric theory).
 
   * `euclid` ``proclus:in-euclid:396-8`` — Heath Vol. I, p. 26 (chapter_iii) [folio ``0040``]
 
 .. _conc-friedlein-399-400:
 
 **Friedlein 399–400** — :ref:`Prop. I.35: Equal Parallelograms & Birth of Locus Theorems <sec-prop-35>` · Euclid :just:`I.35`
-  Completion of the remaining two positional cases of Prop. I.35 omitted in Euclid's concise text.
+  Completion of the remaining two positional cases of :ref:`Prop. I.35 <euclid:i.35>` omitted in Euclid's concise text.
 
   * `euclid` ``proclus:in-euclid:399-400`` — Heath Vol. I, p. 328 (Bk. I, propositions) [folio ``0342``]
 
 .. _conc-friedlein-403-5:
 
 **Friedlein 403, 5** — :ref:`Props. I.36–I.41: Equal Parallelograms & Triangles Between Parallels <sec-prop-36-41>` · Euclid :just:`I.41`
-  Textual transition between Props. I.36 and I.37 on equal parallelograms and triangles between the same parallels.
+  Textual transition between Props. :ref:`I.36 <euclid:i.36>` and :ref:`I.37 <euclid:i.37>` on equal parallelograms and triangles between the same parallels.
 
   * `euclid` ``proclus:in-euclid:403.5`` — Heath Vol. I, p. 332 (Bk. I, propositions) [folio ``0346``]
 
 .. _conc-friedlein-407-4-17:
 
 **Friedlein 407, 4–17** — :ref:`Props. I.36–I.41: Equal Parallelograms & Triangles Between Parallels <sec-prop-36-41>` · Euclid :just:`I.41`
-  Commentary on Prop. I.39: partial conversion when two hypotheses yield a conclusion, and exclusion of triangles on opposite sides of the base.
+  Commentary on :ref:`Prop. I.39 <euclid:i.39>`: partial conversion when two hypotheses yield a conclusion, and exclusion of triangles on opposite sides of the base.
 
   * `euclid` ``proclus:in-euclid:407.4-17`` — Heath Vol. I, p. 337 (Bk. I, propositions) [folio ``0351``]
 
 .. _conc-friedlein-414-15-415-16:
 
 **Friedlein 414, 15–415, 16** — :ref:`Props. I.36–I.41: Equal Parallelograms & Triangles Between Parallels <sec-prop-36-41>` · Euclid :just:`I.41`
-  Commentary on Prop. I.41: Proclus's geometric exercise extending triangle-parallelogram area relations to trapezia.
+  Commentary on :ref:`Prop. I.41 <euclid:i.41>`: Proclus's geometric exercise extending triangle-parallelogram area relations to trapezia.
 
   * `euclid` ``proclus:in-euclid:414.15-415.16`` — Heath Vol. I, p. 338 (Bk. I, propositions) [folio ``0352``]
 
 .. _conc-friedlein-419:
 
 **Friedlein 419** — :ref:`Props. I.44–I.45: Pythagorean Application of Areas (Parabole, Hyperbole, Elleipsis) <sec-prop-44-45>` · Euclid :just:`I.44`
-  Commentary on Prop. I.44: Eudemus's testimony that Application of Areas (parabole), Exceeding (hyperbole), and Falling-Short (elleipsis) are ancient discoveries of the Pythagorean muse.
+  Commentary on :ref:`Prop. I.44 <euclid:i.44>`: Eudemus's testimony that Application of Areas (parabole), Exceeding (hyperbole), and Falling-Short (elleipsis) are ancient discoveries of the Pythagorean muse.
 
 .. _conc-friedlein-423-18:
 
 **Friedlein 423, 18** — :ref:`Prop. I.46: Constructing the Square & Posidonius's Definition <sec-prop-46>` · Euclid :just:`I.46`
-  Commentary on Prop. I.46: philological distinction between 'constructing' (systesasthai) a triangle from parts and 'describing on' (anagrapsai apo) a square from a single side.
+  Commentary on :ref:`Prop. I.46 <euclid:i.46>`: philological distinction between 'constructing' (systesasthai) a triangle from parts and 'describing on' (anagrapsai apo) a square from a single side.
 
   * `euclid` ``proclus:in-euclid:423.18`` — Heath Vol. I, p. 348 (Bk. I, propositions) [folio ``0362``]
 
@@ -1206,14 +1206,14 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-426-6:
 
 **Friedlein 426, 6** — :ref:`Prop. I.47: The Theorem of Pythagoras, Euclid's Generalization & Triples <sec-prop-47>` · Euclid :just:`I.47`
-  Commentary on Prop. I.47: critical assessment of the story that Pythagoras sacrificed an ox, and Proclus's glowing tribute to Euclid's Book I proof and Book VI generalization.
+  Commentary on :ref:`Prop. I.47 <euclid:i.47>`: critical assessment of the story that Pythagoras sacrificed an ox, and Proclus's glowing tribute to Euclid's Book I proof and Book VI generalization.
 
   * `euclid` ``proclus:in-euclid:426.6`` — Heath Vol. I, p. 350 (Bk. I, propositions) [folio ``0364``]
 
 .. _conc-friedlein-426-6-9:
 
 **Friedlein 426, 6–9** — :ref:`Prop. I.47: The Theorem of Pythagoras, Euclid's Generalization & Triples <sec-prop-47>` · Euclid :just:`I.47`
-  Proclus's cautious phrasing ('if we listen to those who wish to recount ancient history...') regarding the legend of Pythagoras's sacrifice on discovering I.47.
+  Proclus's cautious phrasing ('if we listen to those who wish to recount ancient history...') regarding the legend of Pythagoras's sacrifice on discovering :ref:`I.47 <euclid:i.47>`.
 
   * `euclid` ``proclus:in-euclid:426.6-9`` — Heath Vol. I, p. 319 (Bk. I, propositions) [folio ``0333``]
 
@@ -1227,7 +1227,7 @@ Codex: :doc:`Propositions I.1–I.48 Overview <propositions/index>`
 .. _conc-friedlein-432-9:
 
 **Friedlein 432, 9** — :ref:`Prop. I.48: Converse of Pythagoras, Peroration & Manuscript Scholium <sec-prop-48>` · Euclid :just:`I.48`
-  Closing peroration of the Commentary on Book I (Prop. I.48), honoring Syrianus's oral teaching and inviting successors to expound the remaining Books of Euclid.
+  Closing peroration of the Commentary on Book I (:ref:`Prop. I.48 <euclid:i.48>`), honoring Syrianus's oral teaching and inviting successors to expound the remaining Books of Euclid.
 
   * `euclid` ``proclus:in-euclid:432.9`` — Heath Vol. I, p. 32 (chapter_iv) [folio ``0046``]
 

@@ -6,6 +6,7 @@
 :folios: Friedlein 322, Friedlein 323, Friedlein 324, Friedlein 325, Friedlein 326
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Defends the scientific demonstration of the triangle inequality against Epicurean mockery that even an ass knows it, preserving Heron's and Porphyry's alternative proofs.
 
 .. _sec-prop-20-21:
 .. _sec-prop-20:

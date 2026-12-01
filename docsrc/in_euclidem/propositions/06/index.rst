@@ -6,6 +6,7 @@
 :folios: Friedlein 251, Friedlein 252, Friedlein 253, Friedlein 254, Friedlein 255, Friedlein 256, Friedlein 257, Friedlein 258
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Uses the converse isosceles theorem to develop Menaechmus's and Amphinomus's exact logic of complete versus partial geometric conversion and indirect proof by reductio ad absurdum.
 
 .. _sec-prop-06:
 

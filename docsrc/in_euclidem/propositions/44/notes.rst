@@ -20,7 +20,7 @@ Proclus's commentary on :just:`Prop. I.44 <I.44>` (*Friedlein* pp. 419–421) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 419–421)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 419 <conc-friedlein-419>` (:ref:`text <sec-prop-44>`) — Commentary on Prop. I.44: Eudemus's testimony that Application of Areas (parabole), Exceeding (hyperbole), and Falling-Short (elleipsis) are ancient discoveries of the Pythagorean muse.
+* :ref:`Friedlein 419 <conc-friedlein-419>` (:ref:`text <sec-prop-44>`) — Commentary on :ref:`Prop. I.44 <euclid:i.44>`: Eudemus's testimony that Application of Areas (parabole), Exceeding (hyperbole), and Falling-Short (elleipsis) are ancient discoveries of the Pythagorean muse.
 
 Sources & Edition Provenance
 ----------------------------

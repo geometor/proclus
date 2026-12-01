@@ -6,6 +6,7 @@
 :folios: Friedlein 131, Friedlein 132, Friedlein 133, Friedlein 134, Friedlein 135
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Interprets the right angle as the determinate measure of Limit and equality, contrasting its singular rectitude with the indefinite excess and defect of obtuse and acute angles.
 
 .. _sec-def-10-12:
 

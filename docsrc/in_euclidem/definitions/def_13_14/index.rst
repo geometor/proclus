@@ -6,6 +6,7 @@
 :folios: Friedlein 136, Friedlein 137, Friedlein 138, Friedlein 139, Friedlein 140, Friedlein 141, Friedlein 142, Friedlein 143, Friedlein 144, Friedlein 145, Friedlein 146
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Explains boundary (horos) and enclosed figure (schema), refutes Protagoras's empiricist objection to circle-line tangency, and contrasts Euclid's definition with Posidonius's enclosing limit.
 
 .. _sec-def-13-14:
 

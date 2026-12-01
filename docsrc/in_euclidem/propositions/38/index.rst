@@ -6,6 +6,7 @@
 :folios: Friedlein 405, Friedlein 406, Friedlein 407
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Extends area equality to triangles on equal bases in the same parallels and analyzes the corollary that a median bisects any triangle into equal areas.
 
 .. _sec-prop-38:
 

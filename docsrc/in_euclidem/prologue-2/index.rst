@@ -4,6 +4,8 @@
 :folio: Friedlein 48
 :folios: Friedlein 48, Friedlein 49, Friedlein 50, Friedlein 51, Friedlein 52, Friedlein 53, Friedlein 54, Friedlein 55, Friedlein 56, Friedlein 57, Friedlein 58, Friedlein 59, Friedlein 60, Friedlein 61, Friedlein 62, Friedlein 63, Friedlein 64, Friedlein 65, Friedlein 66, Friedlein 67, Friedlein 68, Friedlein 69, Friedlein 70, Friedlein 71, Friedlein 72, Friedlein 73, Friedlein 74, Friedlein 75, Friedlein 76, Friedlein 77, Friedlein 78, Friedlein 79, Friedlein 80, Friedlein 81, Friedlein 82, Friedlein 83, Friedlein 84
 :book: Prologue II
+:excerpt: Expounds mathematical imagination (phantasia) and intelligible matter, preserves the Eudemian Summary of Greek geometry from Thales to Euclid, and defines the meaning of an element (stoicheion).
+:card_image: in_euclidem/propositions/32/0331.g1.svg
 
 .. _unit-prologue-2-en:
 
