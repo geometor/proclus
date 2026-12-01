@@ -6,6 +6,7 @@
 :folios: Friedlein 193, Friedlein 194, Friedlein 195, Friedlein 196, Friedlein 197, Friedlein 198
 :book: Postulates & Axioms
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Refutes Apollonius's circular attempt to demonstrate Common Notion 1, rejects interpolated geometrical axioms such as two lines not enclosing a space, and compares Heron's and Pappus's lists.
 
 .. _sec-axioms:
 

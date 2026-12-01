@@ -6,6 +6,7 @@
 :folios: Friedlein 104, Friedlein 105, Friedlein 106, Friedlein 107, Friedlein 108, Friedlein 109, Friedlein 110, Friedlein 111, Friedlein 112, Friedlein 113
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Harmonizes Euclid's straight line with Plato's optical definition and Archimedes's shortest-distance principle, preserving Geminus's taxonomy of simple, conic, and Persean spiric curves.
 
 .. _sec-def-04:
 

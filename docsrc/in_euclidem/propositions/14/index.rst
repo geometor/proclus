@@ -6,6 +6,7 @@
 :folios: Friedlein 294, Friedlein 295, Friedlein 296, Friedlein 297, Friedlein 298
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demonstrates the converse criterion for two adjacent rays to form one straight line, recording Porphyry's emphasis on the indispensable condition that the rays lie on opposite sides.
 
 .. _sec-prop-14:
 

@@ -15,7 +15,7 @@ Prop. I.34: Opposite Sides and Angles of Parallelograms & Bisection — Analytic
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.34 (*Friedlein* pp. 389–393), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.34 <I.34>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.34 <euclid:i.34>` (*Friedlein* pp. 389–393), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.34 <I.34>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

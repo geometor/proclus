@@ -6,6 +6,7 @@
 :folios: Friedlein 305, Friedlein 306, Friedlein 307, Friedlein 308, Friedlein 309, Friedlein 310
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves in neutral geometry that an exterior angle of a triangle exceeds either remote interior angle, explaining how omitting Euclid's auxiliary construction invites sophistical objections.
 
 .. _sec-prop-16-17:
 .. _sec-prop-16:

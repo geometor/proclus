@@ -15,7 +15,7 @@ Prop. I.9: Bisection of a Rectilineal Angle & Trisection Analysis — Analytical
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.9 (*Friedlein* pp. 270–277), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.9 <I.9>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.9 <euclid:i.9>` (*Friedlein* pp. 270–277), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.9 <I.9>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

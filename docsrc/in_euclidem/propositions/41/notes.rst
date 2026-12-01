@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.41 <I.41>` (*Friedlein* pp. 412–415) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 412–415)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 414, 15–415, 16 <conc-friedlein-414-15-415-16>` (:ref:`text <sec-prop-41>`) — Commentary on Prop. I.41: Proclus's geometric exercise extending triangle-parallelogram area relations to trapezia.
+* :ref:`Friedlein 414, 15–415, 16 <conc-friedlein-414-15-415-16>` (:ref:`text <sec-prop-41>`) — Commentary on :ref:`Prop. I.41 <euclid:i.41>`: Proclus's geometric exercise extending triangle-parallelogram area relations to trapezia.
   - ``euclid`` (``proclus:in-euclid:414.15-415.16``): Heath Vol. I, p. 338 (Bk. I, propositions) [folio ``0352``]
 
 Sources & Edition Provenance

@@ -6,6 +6,7 @@
 :folios: Friedlein 220, Friedlein 221, Friedlein 222, Friedlein 223, Friedlein 224, Friedlein 225, Friedlein 226, Friedlein 227, Friedlein 228
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demonstrates how to place a straight line equal to a given segment at an arbitrary point with a collapsing compass, enumerating the positional cases omitted in Euclid's concise proof.
 
 .. _sec-prop-02-03:
 .. _sec-prop-02:

@@ -6,6 +6,7 @@
 :folios: Friedlein 403, Friedlein 404, Friedlein 405
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that triangles on the same base and in the same parallels are equal in area by completing each triangle into its enclosing parallelogram.
 
 .. _sec-prop-37:
 

@@ -15,7 +15,7 @@ Prop. I.19: Greater Angle Subtended by Greater Side — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.19 (*Friedlein* pp. 317–321), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.19 <I.19>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.19 <euclid:i.19>` (*Friedlein* pp. 317–321), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.19 <I.19>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

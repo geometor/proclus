@@ -6,7 +6,7 @@ Textual Transmission & Critical Editions
 Manuscript Tradition
 --------------------
 
-The principal Greek codices of Proclus's *Commentary on Book I* descend from Byzantine scholarly archetypes, led by **Codex Monacensis Graecus 427** (*M*, 11th/12th century, Munich, Bayerische Staatsbibliothek), alongside Vatican, Laurentian, Bologna, Marcian, and Bodleian witnesses. All extant Greek manuscripts share small mechanical lacunae—most famously at the junction of Propositions I.36 and I.37 (*Friedlein* 403, 5).
+The principal Greek codices of Proclus's *Commentary on Book I* descend from Byzantine scholarly archetypes, led by **Codex Monacensis Graecus 427** (*M*, 11th/12th century, Munich, Bayerische Staatsbibliothek), alongside Vatican, Laurentian, Bologna, Marcian, and Bodleian witnesses. All extant Greek manuscripts share small mechanical lacunae—most famously at the junction of Propositions :ref:`I.36 <euclid:i.36>` and :ref:`I.37 <euclid:i.37>` (*Friedlein* 403, 5).
 
 Key Printed Editions & Translations
 -----------------------------------

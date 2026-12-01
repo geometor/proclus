@@ -15,7 +15,7 @@ Prop. I.11: Erecting a Perpendicular at a Point on a Line — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.11 (*Friedlein* pp. 280–284), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.11 <I.11>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.11 <euclid:i.11>` (*Friedlein* pp. 280–284), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.11 <I.11>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

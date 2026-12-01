@@ -15,7 +15,7 @@ Prop. I.30: Transitivity of Parallel Straight Lines — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.30 (*Friedlein* pp. 373–375), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.30 <I.30>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.30 <euclid:i.30>` (*Friedlein* pp. 373–375), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.30 <I.30>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

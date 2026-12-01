@@ -18,13 +18,13 @@ Proclus's commentary on :just:`Prop. I.9 <I.9>` (*Friedlein* pp. 270–277) form
 Friedlein Loci Cited in GEOMETOR (4 Loci in pp. 270–277)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 270, 5–24 <conc-friedlein-270-5-24>` (:ref:`text <sec-prop-09>`) — Commentary on Prop. I.9: refutation of objections to Euclid's angle-bisection construction (ensuring the inner equilateral vertex lies cleanly within the angle).
+* :ref:`Friedlein 270, 5–24 <conc-friedlein-270-5-24>` (:ref:`text <sec-prop-09>`) — Commentary on :ref:`Prop. I.9 <euclid:i.9>`: refutation of objections to Euclid's angle-bisection construction (ensuring the inner equilateral vertex lies cleanly within the angle).
   - ``euclid`` (``proclus:in-euclid:270.5-24``): Heath Vol. I, p. 45 (chapter_iv) [folio ``0059``]
 * :ref:`Friedlein 272, 3–7 <conc-friedlein-272-3-7>` (:ref:`text <sec-prop-09>`) — Why trisecting a general rectilinear angle transcends straightedge and compass, requiring Nicomedes' conchoids, Hippias's quadratrices, or Archimedes' spirals.
   - ``euclid`` (``proclus:in-euclid:272.3-7``): Heath Vol. I, p. 161 (Bk. I, first_principles) [folio ``0175``]
 * :ref:`Friedlein 272, 10 <conc-friedlein-272-10>` (:ref:`text <sec-prop-09>`) — Historical record of angle-trisection curves (Nicomedes, Hippias, Archimedes) in Hellenistic geometry.
   - ``euclid`` (``proclus:in-euclid:272.10``): Heath Vol. I, p. 26 (chapter_iii) [folio ``0040``]
-* :ref:`Friedlein 277, 25–279, 4 <conc-friedlein-277-25-279-4>` (:ref:`text <sec-prop-09>`) — Commentary on Prop. I.10: refutation of Xenocrates' doctrine of indivisible lines (atomoi grammai) from the universal bisectability of segments.
+* :ref:`Friedlein 277, 25–279, 4 <conc-friedlein-277-25-279-4>` (:ref:`text <sec-prop-09>`) — Commentary on :ref:`Prop. I.10 <euclid:i.10>`: refutation of Xenocrates' doctrine of indivisible lines (atomoi grammai) from the universal bisectability of segments.
   - ``euclid`` (``proclus:in-euclid:277.25-279.4``): Heath Vol. I, p. 268 (Bk. I, propositions) [folio ``0282``]
 
 Sources & Edition Provenance

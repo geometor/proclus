@@ -6,6 +6,7 @@
 :folios: Friedlein 233, Friedlein 234, Friedlein 235, Friedlein 236, Friedlein 237, Friedlein 238, Friedlein 239, Friedlein 240, Friedlein 241, Friedlein 242, Friedlein 243
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Analyzes the first theorem of the Elements (SAS triangle congruence by superposition) and preserves the debate between Carpus of Antioch and Geminus on whether problems precede theorems.
 
 .. _sec-prop-04:
 

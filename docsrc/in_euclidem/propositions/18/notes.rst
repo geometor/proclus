@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.18 <I.18>` (*Friedlein* pp. 313–317) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 313–317)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 315, 11–316, 13 <conc-friedlein-315-11-316-13>` (:ref:`text <sec-prop-18>`) — Commentary on Prop. I.18: alternative construction cutting off the equal segment from the other extremity (attributed to Porphyry/Heron).
+* :ref:`Friedlein 315, 11–316, 13 <conc-friedlein-315-11-316-13>` (:ref:`text <sec-prop-18>`) — Commentary on :ref:`Prop. I.18 <euclid:i.18>`: alternative construction cutting off the equal segment from the other extremity (attributed to Porphyry/Heron).
   - ``euclid`` (``proclus:in-euclid:315.11-316.13``): Heath Vol. I, p. 283 (Bk. I, propositions) [folio ``0297``]
 
 Sources & Edition Provenance

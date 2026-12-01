@@ -6,6 +6,7 @@
 :folios: Friedlein 175, Friedlein 176, Friedlein 177
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Contrasts Euclid's coplanar non-intersecting definition of parallel lines with Posidonius's equidistance criterion, preserving Geminus's crucial warning on converging asymptotic curves.
 
 .. _sec-def-23:
 

@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.46 <I.46>` (*Friedlein* pp. 423–425) fo
 Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 423–425)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 423, 18 <conc-friedlein-423-18>` (:ref:`text <sec-prop-46>`) — Commentary on Prop. I.46: philological distinction between 'constructing' (systesasthai) a triangle from parts and 'describing on' (anagrapsai apo) a square from a single side.
+* :ref:`Friedlein 423, 18 <conc-friedlein-423-18>` (:ref:`text <sec-prop-46>`) — Commentary on :ref:`Prop. I.46 <euclid:i.46>`: philological distinction between 'constructing' (systesasthai) a triangle from parts and 'describing on' (anagrapsai apo) a square from a single side.
   - ``euclid`` (``proclus:in-euclid:423.18``): Heath Vol. I, p. 348 (Bk. I, propositions) [folio ``0362``]
 * :ref:`Friedlein 424–425 <conc-friedlein-424-425>` (:ref:`text <sec-prop-46>`) — Proofs that squares described on equal straight lines are equal, and conversely that equal squares have equal sides.
   - ``euclid`` (``proclus:in-euclid:424-5``): Heath Vol. I, p. 348 (Bk. I, propositions) [folio ``0362``]

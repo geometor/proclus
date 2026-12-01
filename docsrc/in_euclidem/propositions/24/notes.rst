@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.24 <I.24>` (*Friedlein* pp. 336–343) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 336–343)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 339, 11 <conc-friedlein-339-11>` (:ref:`text <sec-prop-24>`) — Commentary on Prop. I.24 (Hinge Theorem): proving the missing cases where the transferred side falls on or within the base (Heron/Porphyry).
+* :ref:`Friedlein 339, 11 <conc-friedlein-339-11>` (:ref:`text <sec-prop-24>`) — Commentary on :ref:`Prop. I.24 <euclid:i.24>` (Hinge Theorem): proving the missing cases where the transferred side falls on or within the base (Heron/Porphyry).
   - ``euclid`` (``proclus:in-euclid:339.11``): Heath Vol. I, p. 298 (Bk. I, propositions) [folio ``0312``]
 
 Sources & Edition Provenance

@@ -20,9 +20,9 @@ Proclus's commentary on :just:`Prop. I.32 <I.32>` (*Friedlein* pp. 376–384) fo
 Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 376–384)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 379, 2–5 <conc-friedlein-379-2-5>` (:ref:`text <sec-prop-32>`) — Commentary on Prop. I.32: Eudemus's testimony on the ancient Pythagorean discovery of the universal angle-sum theorem for all triangles.
+* :ref:`Friedlein 379, 2–5 <conc-friedlein-379-2-5>` (:ref:`text <sec-prop-32>`) — Commentary on :ref:`Prop. I.32 <euclid:i.32>`: Eudemus's testimony on the ancient Pythagorean discovery of the universal angle-sum theorem for all triangles.
   - ``euclid`` (``proclus:in-euclid:379.2-5``): Heath Vol. I, p. 317 (Bk. I, propositions) [folio ``0331``]
-* :ref:`Friedlein 379, 2–15 <conc-friedlein-379-2-15>` (:ref:`text <sec-prop-32>`) — Preservation of the elegant Pythagorean proof of Prop. I.32 drawing a single parallel to the base through the triangle's apex.
+* :ref:`Friedlein 379, 2–15 <conc-friedlein-379-2-15>` (:ref:`text <sec-prop-32>`) — Preservation of the elegant Pythagorean proof of :ref:`Prop. I.32 <euclid:i.32>` drawing a single parallel to the base through the triangle's apex.
   - ``euclid`` (``proclus:in-euclid:379.2-15``): Heath Vol. I, p. 320 (Bk. I, propositions) [folio ``0334``]
 
 Sources & Edition Provenance

@@ -15,7 +15,7 @@ Prop. I.26: Congruence by ASA and AAS & Thales' Ship Distance Theorem — Analyt
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.26 (*Friedlein* pp. 347–353), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.26 <I.26>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.26 <euclid:i.26>` (*Friedlein* pp. 347–353), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.26 <I.26>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

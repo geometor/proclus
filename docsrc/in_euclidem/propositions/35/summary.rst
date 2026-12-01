@@ -15,7 +15,7 @@ Prop. I.35: Parallelograms on the Same Base & Birth of Locus Theorems — Analyt
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.35 (*Friedlein* pp. 394–400), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.35 <I.35>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.35 <euclid:i.35>` (*Friedlein* pp. 394–400), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.35 <I.35>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

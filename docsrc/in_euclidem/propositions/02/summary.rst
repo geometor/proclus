@@ -15,7 +15,7 @@ Prop. I.2: Transferring a Segment to a Given Point — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.2 (*Friedlein* pp. 220–229), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.2 <I.2>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.2 <euclid:i.2>` (*Friedlein* pp. 220–229), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.2 <I.2>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

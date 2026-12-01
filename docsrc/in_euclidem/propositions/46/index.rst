@@ -6,6 +6,7 @@
 :folios: Friedlein 423, Friedlein 424, Friedlein 425
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Describes a square on a given straight line, noting the philological distinction between constructing a figure from parts and describing a square upon a segment.
 
 .. _sec-prop-46:
 

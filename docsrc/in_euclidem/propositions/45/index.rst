@@ -6,6 +6,7 @@
 :folios: Friedlein 421, Friedlein 423
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Constructs a parallelogram in a given angle equal to any rectilinear polygon by triangulation and iterative application of areas, solving general plane quadrature.
 
 .. _sec-prop-45:
 

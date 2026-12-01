@@ -15,7 +15,7 @@ Prop. I.32: Angle-Sum of a Triangle & Pythagorean Proof — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.32 (*Friedlein* pp. 376–384), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.32 <I.32>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.32 <euclid:i.32>` (*Friedlein* pp. 376–384), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.32 <I.32>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

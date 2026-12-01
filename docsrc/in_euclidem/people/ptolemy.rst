@@ -11,7 +11,7 @@ Ptolemy
 =======
 
 **Claudius Ptolemy** (*Κλαύδιος Πτολεμαῖος*) — c. 100–170 AD
-  Composed a treatise attempting to prove Euclid's Fifth Postulate; Proclus preserves Ptolemy's lemmas and attempted proof of I.29 while diagnosing its circularity
+  Composed a treatise attempting to prove Euclid's Fifth Postulate; Proclus preserves Ptolemy's lemmas and attempted proof of :ref:`I.29 <euclid:i.29>` while diagnosing its circularity
   *Friedlein loci*: 191, 362–368.
 
 * **GEOMETOR Website**: `Ptolemy <https://geometor.github.io/ptolemy/>`_

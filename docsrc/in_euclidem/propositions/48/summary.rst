@@ -15,7 +15,7 @@ Prop. I.48: Converse of Pythagoras & Closing Peroration of Book I — Analytical
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.48 (*Friedlein* pp. 430–436), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.48 <I.48>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.48 <euclid:i.48>` (*Friedlein* pp. 430–436), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.48 <I.48>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

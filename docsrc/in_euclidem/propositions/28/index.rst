@@ -6,6 +6,7 @@
 :folios: Friedlein 360, Friedlein 362, Friedlein 363, Friedlein 364
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes exterior-interior and same-side supplementary angle criteria for parallel lines, comparing Euclid's two criteria with Claudius Ptolemy's symmetric formulation.
 
 .. _sec-prop-28:
 

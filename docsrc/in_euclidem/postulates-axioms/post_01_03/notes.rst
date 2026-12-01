@@ -20,7 +20,7 @@ GEOMETOR Philosophical & Mathematical Commentary
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 185–187)
 --------------------------------------------------------
 
-* :ref:`Friedlein 185 <conc-friedlein-185>` (:ref:`text <sec-post-1-3>`) — Commentary on Postulate 1 quoting Geminus in Greek: because the line is the flux of a point and the straight line a uniform undeviating flux, joining two points is postulated.
+* :ref:`Friedlein 185 <conc-friedlein-185>` (:ref:`text <sec-post-1-3>`) — Commentary on :ref:`Postulate 1 <euclid:i.post.1>` quoting Geminus in Greek: because the line is the flux of a point and the straight line a uniform undeviating flux, joining two points is postulated.
   - ``hoenen`` (``proclus:in-euclid:p185``): *De Noetica Geometriae* Caput IV, §4, p. 121
 
 Sources & Edition Provenance

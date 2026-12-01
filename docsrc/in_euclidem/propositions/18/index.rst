@@ -6,6 +6,7 @@
 :folios: Friedlein 313, Friedlein 314, Friedlein 315, Friedlein 316, Friedlein 317, Friedlein 318
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that the greater side of any triangle subtends the greater angle, presenting Porphyry's alternative construction that cuts off the equal segment from the opposite extremity.
 
 .. _sec-prop-18-19:
 .. _sec-prop-18:

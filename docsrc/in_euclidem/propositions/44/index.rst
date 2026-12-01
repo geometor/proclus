@@ -6,6 +6,7 @@
 :folios: Friedlein 419, Friedlein 420, Friedlein 421, Friedlein 422
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Applies a parallelogram equal to a given triangle onto a given segment, preserving Eudemus's celebrated testimony attributing parabole, hyperbole, and elleipsis to the Pythagoreans.
 
 .. _sec-prop-44-45:
 .. _sec-prop-44:

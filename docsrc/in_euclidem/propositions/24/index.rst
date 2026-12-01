@@ -6,6 +6,7 @@
 :folios: Friedlein 336, Friedlein 337, Friedlein 338, Friedlein 339, Friedlein 340, Friedlein 341, Friedlein 342, Friedlein 343, Friedlein 344
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Expounds the Hinge Theorem (greater included angle subtends greater base), supplying the two positional cases omitted by Euclid where the transferred side falls on or inside the base.
 
 .. _sec-prop-24-25:
 .. _sec-prop-24:

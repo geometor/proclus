@@ -15,7 +15,7 @@ Prop. I.39: Equal Triangles on the Same Base Are in the Same Parallels — Analy
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.39 (*Friedlein* pp. 407–410), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.39 <I.39>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.39 <euclid:i.39>` (*Friedlein* pp. 407–410), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.39 <I.39>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

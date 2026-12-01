@@ -15,7 +15,7 @@ Prop. I.17: Sum of Any Two Angles Less than Two Right Angles — Analytical Summ
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.17 (*Friedlein* pp. 310–312), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.17 <I.17>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.17 <euclid:i.17>` (*Friedlein* pp. 310–312), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.17 <I.17>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

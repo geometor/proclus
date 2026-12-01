@@ -6,6 +6,7 @@
 :folios: Friedlein 208, Friedlein 209, Friedlein 210, Friedlein 211, Friedlein 212, Friedlein 213, Friedlein 214, Friedlein 215, Friedlein 216, Friedlein 217, Friedlein 218, Friedlein 219
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Expounds Euclid's construction of the equilateral triangle as the live model of the six parts of a proposition, preserving Zeno of Sidon's shared-segment objection and Posidonius's reply.
 
 .. _sec-prop-01:
 

@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.8 <I.8>` (*Friedlein* pp. 266–269) form
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 266–269)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 269 <conc-friedlein-269>` (:ref:`text <sec-prop-08>`) — Commentary on Prop. I.8: Philo of Byzantium's elegant direct three-case proof of SSS congruence without needing Lemma I.7, and terminology of circumference.
+* :ref:`Friedlein 269 <conc-friedlein-269>` (:ref:`text <sec-prop-08>`) — Commentary on :ref:`Prop. I.8 <euclid:i.8>`: Philo of Byzantium's elegant direct three-case proof of SSS congruence without needing Lemma :ref:`I.7 <euclid:i.7>`, and terminology of circumference.
   - ``euclid`` (``proclus:in-euclid:269``): Heath Vol. II, p. 111 (Bk. IV, propositions) [folio ``0117``]
 
 Sources & Edition Provenance

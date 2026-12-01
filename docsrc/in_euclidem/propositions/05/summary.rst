@@ -15,7 +15,7 @@ Prop. I.5: Isosceles Base Angles & Pappus's Symmetry Proof — Analytical Summar
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.5 (*Friedlein* pp. 244–251), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.5 <I.5>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.5 <euclid:i.5>` (*Friedlein* pp. 244–251), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.5 <I.5>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

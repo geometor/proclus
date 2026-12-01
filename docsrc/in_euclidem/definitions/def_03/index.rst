@@ -6,6 +6,7 @@
 :folios: Friedlein 101, Friedlein 102, Friedlein 103
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Analyzes how points terminate a line and preserves Geminus's classification of curves, proving that only the straight line, circle, and cylindrical helix are homoeomeric.
 
 .. _sec-def-03:
 

@@ -15,7 +15,7 @@ Prop. I.3: Cutting Off the Greater Segment Equal to the Less — Analytical Summ
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.3 (*Friedlein* pp. 230–232), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.3 <I.3>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.3 <euclid:i.3>` (*Friedlein* pp. 230–232), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.3 <I.3>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

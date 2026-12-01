@@ -6,6 +6,7 @@
 :folios: Friedlein 375, Friedlein 376
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Constructs a straight line through a given external point parallel to a given line using alternate angles, examining the problem's economy and role in parallelogram constructions.
 
 .. _sec-prop-31:
 

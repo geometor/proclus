@@ -6,6 +6,7 @@
 :folios: Friedlein 410, Friedlein 411, Friedlein 412
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that equal triangles on equal bases along the same straight line and on the same side lie in the same parallels, completing the symmetry of I.37–I.40.
 
 .. _sec-prop-40:
 

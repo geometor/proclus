@@ -15,7 +15,7 @@ Prop. I.14: Converse of Adjacent Angles (Straight Line Condition) — Analytical
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.14 (*Friedlein* pp. 294–298), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.14 <I.14>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.14 <euclid:i.14>` (*Friedlein* pp. 294–298), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.14 <I.14>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

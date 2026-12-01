@@ -6,6 +6,7 @@
 :folios: Friedlein 326, Friedlein 327, Friedlein 328, Friedlein 329
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that interior lines from a triangle's base extremities are together shorter yet contain a greater angle, resolving the paradox and testing counterexamples when endpoints shift inward.
 
 .. _sec-prop-21:
 

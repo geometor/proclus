@@ -6,6 +6,7 @@
 :folios: Friedlein 159, Friedlein 160, Friedlein 161, Friedlein 162, Friedlein 163, Friedlein 164, Friedlein 165, Friedlein 166, Friedlein 167, Friedlein 168
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Examines rectilinear figures bounded by straight lines and demonstrates combinatorially why classifying triangles by both sides and angles yields exactly seven distinct species.
 
 .. _sec-def-19-21:
 

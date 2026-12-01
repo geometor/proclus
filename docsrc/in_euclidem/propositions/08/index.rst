@@ -6,6 +6,7 @@
 :folios: Friedlein 266, Friedlein 267, Friedlein 268, Friedlein 269
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demonstrates SSS triangle congruence by superposition and preserves Philo of Byzantium's direct three-case proof that establishes I.8 without relying on Lemma I.7.
 
 .. _sec-prop-08:
 
