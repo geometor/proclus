@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.45 <I.45>` (*Friedlein* pp. 421–423) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 421–423)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 423, 18 <conc-friedlein-423-18>` (:ref:`text <sec-prop-45>`) — Commentary on Prop. I.46: philological distinction between 'constructing' (systesasthai) a triangle from parts and 'describing on' (anagrapsai apo) a square from a single side.
+* :ref:`Friedlein 423, 18 <conc-friedlein-423-18>` (:ref:`text <sec-prop-45>`) — Commentary on :ref:`Prop. I.46 <euclid:i.46>`: philological distinction between 'constructing' (systesasthai) a triangle from parts and 'describing on' (anagrapsai apo) a square from a single side.
   - ``euclid`` (``proclus:in-euclid:423.18``): Heath Vol. I, p. 348 (Bk. I, propositions) [folio ``0362``]
 
 Sources & Edition Provenance

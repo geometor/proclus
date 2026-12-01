@@ -4,6 +4,8 @@
 :folio: Friedlein 1
 :folios: Friedlein 1, Friedlein 3, Friedlein 4, Friedlein 5, Friedlein 6, Friedlein 7, Friedlein 8, Friedlein 9, Friedlein 10, Friedlein 11, Friedlein 12, Friedlein 13, Friedlein 14, Friedlein 15, Friedlein 16, Friedlein 17, Friedlein 18, Friedlein 19, Friedlein 20, Friedlein 21, Friedlein 22, Friedlein 23, Friedlein 24, Friedlein 25, Friedlein 26, Friedlein 27, Friedlein 28, Friedlein 29, Friedlein 30, Friedlein 31, Friedlein 32, Friedlein 33, Friedlein 34, Friedlein 35, Friedlein 36, Friedlein 37, Friedlein 38, Friedlein 39, Friedlein 40, Friedlein 41, Friedlein 42, Friedlein 43, Friedlein 44, Friedlein 45, Friedlein 46, Friedlein 47
 :book: Prologue I
+:excerpt: Establishes the intermediate ontological status of mathematical being between indivisible Intellect and sensible bodies, defending universal common mathematics and Platonic recollection against empirical abstraction.
+:card_image: in_euclidem/propositions/01/0255.g1.svg
 
 .. _unit-prologue-1-en:
 

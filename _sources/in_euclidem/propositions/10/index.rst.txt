@@ -6,6 +6,7 @@
 :folios: Friedlein 277, Friedlein 278, Friedlein 279, Friedlein 280
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Bisects a finite straight line, refutes Xenocrates's doctrine of indivisible lines from universal bisectability, and records Apollonius's symmetric two-circle construction.
 
 .. _sec-prop-10:
 

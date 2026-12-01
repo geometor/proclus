@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.39 <I.39>` (*Friedlein* pp. 407–410) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 407–410)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 407, 4–17 <conc-friedlein-407-4-17>` (:ref:`text <sec-prop-39>`) — Commentary on Prop. I.39: partial conversion when two hypotheses yield a conclusion, and exclusion of triangles on opposite sides of the base.
+* :ref:`Friedlein 407, 4–17 <conc-friedlein-407-4-17>` (:ref:`text <sec-prop-39>`) — Commentary on :ref:`Prop. I.39 <euclid:i.39>`: partial conversion when two hypotheses yield a conclusion, and exclusion of triangles on opposite sides of the base.
   - ``euclid`` (``proclus:in-euclid:407.4-17``): Heath Vol. I, p. 337 (Bk. I, propositions) [folio ``0351``]
 
 Sources & Edition Provenance

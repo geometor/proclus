@@ -20,10 +20,10 @@ In one of the most consequential passages in mathematical history, Proclus decla
 Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 191–193)
 --------------------------------------------------------
 
-* :ref:`Friedlein 191, 21 <conc-friedlein-191-21>` (:ref:`text <sec-post-5>`) — Historical testimony that from the outset geometers attacked Postulate 5 as lacking self-evidence and sought either to prove it or redefine parallels.
+* :ref:`Friedlein 191, 21 <conc-friedlein-191-21>` (:ref:`text <sec-post-5>`) — Historical testimony that from the outset geometers attacked :ref:`Postulate 5 <euclid:i.post.5>` as lacking self-evidence and sought either to prove it or redefine parallels.
   - ``euclid`` (``proclus:in-euclid:191.21``): Heath Vol. I, p. 202 [folio ``0216``]
   - ``hoenen`` (``prose``): *De Noetica Geometriae* Caput I, §5, p. 15
-* :ref:`Friedlein 191, 23 <conc-friedlein-191-23>` (:ref:`text <sec-post-5>`) — Reference to Claudius Ptolemy's dedicated book attempting to demonstrate Postulate 5 from earlier Euclidean principles.
+* :ref:`Friedlein 191, 23 <conc-friedlein-191-23>` (:ref:`text <sec-post-5>`) — Reference to Claudius Ptolemy's dedicated book attempting to demonstrate :ref:`Postulate 5 <euclid:i.post.5>` from earlier Euclidean principles.
   - ``euclid`` (``proclus:in-euclid:191.23``): Heath Vol. I, p. 43 [folio ``0057``]
 
 Sources & Edition Provenance

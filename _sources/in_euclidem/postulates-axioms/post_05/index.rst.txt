@@ -6,6 +6,7 @@
 :folios: Friedlein 191, Friedlein 192, Friedlein 193
 :book: Postulates & Axioms
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Challenges the inclusion of the Parallel Postulate among unproved petitions, citing asymptotic curves and Ptolemy's attempted demonstration while reserving Proclus's own analysis for Proposition I.29.
 
 .. _sec-post-5:
 

@@ -20,7 +20,7 @@ Proclus's commentary on :just:`Prop. I.1 <I.1>` (*Friedlein* pp. 208–219) form
 Friedlein Loci Cited in GEOMETOR (12 Loci in pp. 208–219)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 208, 21 <conc-friedlein-208-21>` (:ref:`text <sec-prop-01>`) — Commentary on Prop. I.1: why Euclid opens Book I with the problem of constructing the equilateral triangle.
+* :ref:`Friedlein 208, 21 <conc-friedlein-208-21>` (:ref:`text <sec-prop-01>`) — Commentary on :ref:`Prop. I.1 <euclid:i.1>`: why Euclid opens Book I with the problem of constructing the equilateral triangle.
   - ``euclid`` (``proclus:in-euclid:208.21``): Heath Vol. I, p. 130 (chapter_ix) [folio ``0144``]
 * :ref:`Friedlein 210, 18 <conc-friedlein-210-18>` (:ref:`text <sec-prop-01>`) — Symbolic and cosmic primacy of the equilateral triangle (Plato's Timaeus) alongside its deductive role in Book I.
   - ``euclid`` (``proclus:in-euclid:210.18``): Heath Vol. I, p. 31 (chapter_iv) [folio ``0045``]
@@ -38,9 +38,9 @@ Friedlein Loci Cited in GEOMETOR (12 Loci in pp. 208–219)
   - ``euclid`` (``proclus:in-euclid:212.18-23``): Heath Vol. I, p. 135 (chapter_ix) [folio ``0149``]
 * :ref:`Friedlein 212, 24–213, 11 <conc-friedlein-212-24-213-11>` (:ref:`text <sec-prop-01>`) — Geometric Reduction (apagoge), exemplified by Hippocrates of Chios's reduction of duplicating the cube to finding two mean proportionals.
   - ``euclid`` (``proclus:in-euclid:212.24-213.11``): Heath Vol. I, p. 135 (chapter_ix) [folio ``0149``]
-* :ref:`Friedlein 214, 18 <conc-friedlein-214-18>` (:ref:`text <sec-prop-01>`) — Zeno of Sidon's Epicurean critique of Prop. I.1 (what if two straight lines share a common segment?) and Posidonius's refutation book against Zeno.
+* :ref:`Friedlein 214, 18 <conc-friedlein-214-18>` (:ref:`text <sec-prop-01>`) — Zeno of Sidon's Epicurean critique of :ref:`Prop. I.1 <euclid:i.1>` (what if two straight lines share a common segment?) and Posidonius's refutation book against Zeno.
   - ``euclid`` (``proclus:in-euclid:214.18``): Heath Vol. I, p. 196 (Bk. I, first_principles) [folio ``0210``]
-* :ref:`Friedlein 215, 24 <conc-friedlein-215-24>` (:ref:`text <sec-prop-01>`) — Posidonius's reply to Zeno of Sidon: Postulate 2 implicitly guarantees that a finite straight line can be produced in one unique straight continuation.
+* :ref:`Friedlein 215, 24 <conc-friedlein-215-24>` (:ref:`text <sec-prop-01>`) — Posidonius's reply to Zeno of Sidon: :ref:`Postulate 2 <euclid:i.post.2>` implicitly guarantees that a finite straight line can be produced in one unique straight continuation.
   - ``euclid`` (``proclus:in-euclid:215.24``): Heath Vol. I, p. 197 (Bk. I, first_principles) [folio ``0211``]
 * :ref:`Friedlein 217, 10 <conc-friedlein-217-10>` (:ref:`text <sec-prop-01>`) — Critique of attempting to prove uniqueness of straight segments from circle bisection without circularity.
   - ``euclid`` (``proclus:in-euclid:217.10``): Heath Vol. I, p. 198 (Bk. I, first_principles) [folio ``0212``]

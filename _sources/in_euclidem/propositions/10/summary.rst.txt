@@ -15,7 +15,7 @@ Prop. I.10: Bisection of a Finite Segment & Indivisible Lines — Analytical Sum
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.10 (*Friedlein* pp. 277–280), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.10 <I.10>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.10 <euclid:i.10>` (*Friedlein* pp. 277–280), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.10 <I.10>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

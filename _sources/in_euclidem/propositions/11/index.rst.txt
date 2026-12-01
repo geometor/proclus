@@ -6,6 +6,7 @@
 :folios: Friedlein 280, Friedlein 281, Friedlein 282, Friedlein 283
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Erects a perpendicular from a given point on a straight line, comparing Euclid's construction with Apollonius's alternative method and verifying the endpoint case.
 
 .. _sec-prop-11-12:
 .. _sec-prop-11:

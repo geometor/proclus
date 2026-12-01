@@ -6,6 +6,7 @@
 :folios: Friedlein 376, Friedlein 377, Friedlein 378, Friedlein 379, Friedlein 380, Friedlein 381, Friedlein 382, Friedlein 383, Friedlein 384
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that a triangle's interior angles equal two right angles, preserving the ancient Pythagorean proof via Eudemus, analyzing Aristotle's universal demonstration, and generalizing to convex n-gons.
 
 .. _sec-prop-32:
 

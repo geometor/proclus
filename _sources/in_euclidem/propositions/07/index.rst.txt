@@ -6,6 +6,7 @@
 :folios: Friedlein 258, Friedlein 259, Friedlein 260, Friedlein 261, Friedlein 262, Friedlein 263, Friedlein 264, Friedlein 265
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Expounds Euclid's triangle-rigidity lemma on the same base and side, supplying the omitted configuration cases and explaining why I.7 prepares the SSS congruence proof.
 
 .. _sec-prop-07-08:
 .. _sec-prop-07:

@@ -15,7 +15,7 @@ Prop. I.16: Exterior Angle Greater than Either Interior Opposite — Analytical 
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.16 (*Friedlein* pp. 305–310), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.16 <I.16>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.16 <euclid:i.16>` (*Friedlein* pp. 305–310), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.16 <I.16>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

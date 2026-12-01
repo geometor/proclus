@@ -24,7 +24,7 @@ Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 136–146)
   - ``hoenen`` (``proclus:in-euclid:12.14-22``): *De Noetica Geometriae* Caput III, p. 67
 * :ref:`Friedlein 140, 4 <conc-friedlein-140-4>` (:ref:`text <sec-def-13-14>`) — Exactitude of intelligible tangency at a single point versus the coarse imperfection of sensible rulers and drawn circles.
   - ``hoenen`` (``proclus:in-euclid:12.14``): *De Noetica Geometriae* Caput III, p. 67
-* :ref:`Friedlein 143, 8 <conc-friedlein-143-8>` (:ref:`text <sec-def-13-14>`) — Comparison of Euclid's definition of Figure (Def. 14) with Posidonius's definition ('enclosing limit'), explaining why Euclid includes the contained interior.
+* :ref:`Friedlein 143, 8 <conc-friedlein-143-8>` (:ref:`text <sec-def-13-14>`) — Comparison of Euclid's definition of Figure (:ref:`Def. 14 <euclid:i.def.14>`) with Posidonius's definition ('enclosing limit'), explaining why Euclid includes the contained interior.
   - ``euclid`` (``proclus:in-euclid:143.8``): Heath Vol. I, p. 183 [folio ``0197``]
 
 Sources & Edition Provenance

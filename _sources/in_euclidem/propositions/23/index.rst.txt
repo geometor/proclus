@@ -6,6 +6,7 @@
 :folios: Friedlein 333, Friedlein 334, Friedlein 335
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Copies a rectilinear angle onto a given ray, recording Eudemus's attribution of the problem to Oenopides of Chios alongside Apollonius's streamlined compass-arc construction.
 
 .. _sec-prop-23:
 

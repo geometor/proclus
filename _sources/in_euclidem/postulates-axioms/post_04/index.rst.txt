@@ -6,6 +6,7 @@
 :folios: Friedlein 188, Friedlein 189, Friedlein 190, Friedlein 191
 :book: Postulates & Axioms
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Analyzes why all right angles are equal as a postulate rather than a theorem, reviewing Geminus's attempted proof and Pappus's remark that the converse fails for curvilinear lunular angles.
 
 .. _sec-post-4:
 

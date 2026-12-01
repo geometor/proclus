@@ -6,6 +6,7 @@
 :folios: Friedlein 417, Friedlein 418
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that the complements (parapleromata) about the diameter of any parallelogram are equal in area, supplying the core identity for geometric application of areas.
 
 .. _sec-prop-43:
 

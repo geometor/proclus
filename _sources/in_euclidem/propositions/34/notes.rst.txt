@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.34 <I.34>` (*Friedlein* pp. 389–393) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 389–393)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 393 <conc-friedlein-393>` (:ref:`text <sec-prop-34>`) — Commentary on Prop. I.34: why Euclid introduces the term 'parallelogrammic areas' (parallelogramma choria) and how Prop. I.34 constructs the concept.
+* :ref:`Friedlein 393 <conc-friedlein-393>` (:ref:`text <sec-prop-34>`) — Commentary on :ref:`Prop. I.34 <euclid:i.34>`: why Euclid introduces the term 'parallelogrammic areas' (parallelogramma choria) and how :ref:`Prop. I.34 <euclid:i.34>` constructs the concept.
   - ``euclid`` (``proclus:in-euclid:393``): Heath Vol. I, p. 325 (Bk. I, propositions) [folio ``0339``]
 
 Sources & Edition Provenance

@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.30 <I.30>` (*Friedlein* pp. 373–375) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 373–375)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 365–373 <conc-friedlein-365-373>` (:ref:`text <sec-prop-30>`) — Grand excursion under Prop. I.29: Claudius Ptolemy's attempted proof of Postulate 5, Proclus's refutation of its hidden assumption, and Proclus's own bounded-divergence proof.
+* :ref:`Friedlein 365–373 <conc-friedlein-365-373>` (:ref:`text <sec-prop-30>`) — Grand excursion under :ref:`Prop. I.29 <euclid:i.29>`: Claudius Ptolemy's attempted proof of :ref:`Postulate 5 <euclid:i.post.5>`, Proclus's refutation of its hidden assumption, and Proclus's own bounded-divergence proof.
   - ``hoenen``: Hoenen Caput I, §5, p. 15 [folio ``0015``]
 
 Sources & Edition Provenance

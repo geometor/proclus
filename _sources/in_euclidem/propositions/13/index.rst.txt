@@ -6,6 +6,7 @@
 :folios: Friedlein 290, Friedlein 291, Friedlein 292, Friedlein 293, Friedlein 294
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves that adjacent angles formed by a straight line standing on another equal two right angles, distinguishing this theorem from the definition of right angles.
 
 .. _sec-prop-13-15:
 .. _sec-prop-13:

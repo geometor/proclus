@@ -15,7 +15,7 @@ Prop. I.4: First Congruence Theorem (SAS) & Superposition — Analytical Summary
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.4 (*Friedlein* pp. 233–243), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.4 <I.4>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.4 <euclid:i.4>` (*Friedlein* pp. 233–243), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.4 <I.4>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

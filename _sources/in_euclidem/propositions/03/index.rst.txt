@@ -6,6 +6,7 @@
 :folios: Friedlein 229, Friedlein 230, Friedlein 231, Friedlein 232
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Shows how to cut off from the greater of two unequal straight lines a segment equal to the less, examining the distinct cases of shared and disjoint endpoints.
 
 .. _sec-prop-03:
 

@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.12 <I.12>` (*Friedlein* pp. 284–289) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 284–289)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 286, 12–289, 6 <conc-friedlein-286-12-289-6>` (:ref:`text <sec-prop-12>`) — Continuity analysis of circle-line intersection in Prop. I.12 and the three-case classification of objections.
+* :ref:`Friedlein 286, 12–289, 6 <conc-friedlein-286-12-289-6>` (:ref:`text <sec-prop-12>`) — Continuity analysis of circle-line intersection in :ref:`Prop. I.12 <euclid:i.12>` and the three-case classification of objections.
   - ``euclid`` (``proclus:in-euclid:286.12-289.6``): Heath Vol. I, p. 272 (Bk. I, propositions) [folio ``0286``]
 
 Sources & Edition Provenance

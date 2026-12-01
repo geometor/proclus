@@ -6,6 +6,7 @@
 :folios: Friedlein 121, Friedlein 122, Friedlein 123, Friedlein 124, Friedlein 125, Friedlein 126, Friedlein 127, Friedlein 128, Friedlein 129, Friedlein 130, Friedlein 131
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Preserves the ancient debate of Eudemus, Carpus, Plutarch, and Syrianus over the ontological category of the plane angle and analyzes the paradoxical horn angle between circle and tangent.
 
 .. _sec-def-08-09:
 

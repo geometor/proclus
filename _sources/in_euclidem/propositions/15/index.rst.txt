@@ -6,6 +6,7 @@
 :folios: Friedlein 298, Friedlein 299, Friedlein 300, Friedlein 301, Friedlein 302, Friedlein 303, Friedlein 304, Friedlein 305
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves the equality of vertical angles—credited via Eudemus to Thales—and appends Proclus's famous excursus distinguishing corollary-porisms from Euclid's lost treatise on Porisms.
 
 .. _sec-prop-15:
 

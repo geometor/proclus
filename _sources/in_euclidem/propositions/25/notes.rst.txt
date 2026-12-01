@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.25 <I.25>` (*Friedlein* pp. 344–347) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 344–347)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 345–347 <conc-friedlein-345-347>` (:ref:`text <sec-prop-25>`) — Commentary on Prop. I.25: direct (non-reductio) alternative demonstrations of the converse Hinge Theorem by Menelaus of Alexandria and Heron.
+* :ref:`Friedlein 345–347 <conc-friedlein-345-347>` (:ref:`text <sec-prop-25>`) — Commentary on :ref:`Prop. I.25 <euclid:i.25>`: direct (non-reductio) alternative demonstrations of the converse Hinge Theorem by Menelaus of Alexandria and Heron.
   - ``euclid`` (``proclus:in-euclid:345-7``): Heath Vol. I, p. 300 (Bk. I, propositions) [folio ``0314``]
 
 Sources & Edition Provenance

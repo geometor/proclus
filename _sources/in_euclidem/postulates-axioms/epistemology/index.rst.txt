@@ -6,6 +6,7 @@
 :folios: Friedlein 178, Friedlein 179, Friedlein 180, Friedlein 181, Friedlein 182, Friedlein 183, Friedlein 184
 :book: Postulates & Axioms
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Reviews Speusippus, Amphinomus, Geminus, and Aristotle's Posterior Analytics to distinguish unproved hypotheses, constructive postulates, and self-evident common axioms.
 
 .. _sec-post-epistemology:
 

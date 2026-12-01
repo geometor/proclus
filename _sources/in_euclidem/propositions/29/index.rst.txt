@@ -6,6 +6,7 @@
 :folios: Friedlein 364, Friedlein 365, Friedlein 366, Friedlein 367, Friedlein 368, Friedlein 369, Friedlein 370, Friedlein 371, Friedlein 372, Friedlein 373
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Marks Euclid's first invocation of Postulate 5 and inserts Proclus's landmark critical excursion reviewing Ptolemy's failed proof and presenting Proclus's own bounded-distance argument.
 
 .. _sec-prop-29:
 

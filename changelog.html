@@ -107,21 +107,27 @@
         </dd>
         </dl>
         <section class="level-2" id="id1">
-        <h2>0.1.4 (2026-11-30)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.1.5 (2026-12-01)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>changed</strong>: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text <code class="docutils literal notranslate"><span class="pre">:excerpt:</span></code> descriptions and representative <code class="docutils literal notranslate"><span class="pre">:card_image:</span></code> graphics, and wire Euclid references to canonical <code class="docutils literal notranslate"><span class="pre">geometor/euclid</span></code> InterSphinx records via <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">v0.11.0</span></code>.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.1.4 (2026-11-30)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Footer-Folio Provenance &amp; Split-Word Healing</strong>: Migrated all 554 inline <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> directives across 136 English and Greek Book Codex track files under <code class="docutils literal notranslate"><span class="pre">docsrc/in_euclidem/</span></code> into ascending, track-synchronized <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter driving the Book Codex bottom navigation bar, healing all 29 files with hyphenated Greek words split across Friedlein page breaks.</p></li>
         <li><p><strong>Primary-Track Purity</strong>: Stripped 136 repeated <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">note::</span></code> edition-track boilerplate headers (68 English, 68 Greek) and 18 inline <code class="docutils literal notranslate"><span class="pre">**Editorial</span> <span class="pre">Key**</span></code> commentary blocks from primary <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> / <code class="docutils literal notranslate"><span class="pre">greek.rst</span></code> / <code class="docutils literal notranslate"><span class="pre">el.rst</span></code> leaves, relocating Taylor/Friedlein edition provenance (including CTS <code class="docutils literal notranslate"><span class="pre">urn:cts:greekLit:tlg4036.tlg011.opp-grc1</span></code>) and editorial keys cleanly into sibling <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> files.</p></li>
         <li><p><strong>Book Structure &amp; Container Summaries</strong>: Resolved the duplicate <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> / <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">toctree::</span></code> conflict in <code class="docutils literal notranslate"><span class="pre">docsrc/in_euclidem/index.rst</span></code>, converted 6 stray Markdown <code class="docutils literal notranslate"><span class="pre">###</span></code> headings in <code class="docutils literal notranslate"><span class="pre">docsrc/in_euclidem/propositions/index.rst</span></code> to valid RST subheadings, authored scholarly container <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> pages for <code class="docutils literal notranslate"><span class="pre">in_euclidem</span></code>, <code class="docutils literal notranslate"><span class="pre">definitions</span></code>, <code class="docutils literal notranslate"><span class="pre">postulates-axioms</span></code>, and <code class="docutils literal notranslate"><span class="pre">propositions</span></code>, and aligned <code class="docutils literal notranslate"><span class="pre">compile_codex.verify_codex_tracks()</span></code> and unit tests with the English-first <code class="docutils literal notranslate"><span class="pre">index.rst</span></code>/<code class="docutils literal notranslate"><span class="pre">:folios:</span></code> standard.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id2">
-        <h2>0.1.3 (2026-11-14)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id3">
+        <h2>0.1.3 (2026-11-14)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized top-level <code class="docutils literal notranslate"><span class="pre">About</span></code> page (<code class="docutils literal notranslate"><span class="pre">docsrc/about/index.rst</span></code> promoted to top header <code class="docutils literal notranslate"><span class="pre">:order:</span> <span class="pre">10</span></code>) with the three-pillar GEOMETOR semantic-extraction mission and archival provenance; retired <code class="docutils literal notranslate"><span class="pre">docsrc/mission/</span></code> stubs cleanly into Home and <code class="docutils literal notranslate"><span class="pre">About</span></code>.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id3">
-        <h2>0.1.2 (2026-11-14)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id4">
+        <h2>0.1.2 (2026-11-14)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized Book Title Page with publication metadata, reading instructions, and structured navigation.</p></li>
         <li><p>Added top-level Header Navigation (<code class="docutils literal notranslate"><span class="pre">Book</span></code>, <code class="docutils literal notranslate"><span class="pre">People</span></code>, <code class="docutils literal notranslate"><span class="pre">Bibliography</span></code>, <code class="docutils literal notranslate"><span class="pre">Usage</span></code>) and dedicated Reader’s Guide (<code class="docutils literal notranslate"><span class="pre">docsrc/usage/</span></code>).</p></li>
@@ -129,14 +135,14 @@
         <li><p>Standardized structural section headings and terminology in English across codex indices.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id4">
-        <h2>0.1.1 (2026-11-13)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id5">
+        <h2>0.1.1 (2026-11-13)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Resolve 100% of marginal <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> source links (494 directives + 28 badges) to Friedlein (1873) Teubner Greek primary witness line anchors via <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">folio-links</span></code>.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id5">
-        <h2>0.1.0 (2026-11-11)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id6">
+        <h2>0.1.0 (2026-11-11)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
         <p><strong>added</strong></p>
         <ul class="simple">
         <li><p><strong>Primary Public-Domain Source Archive (``resources/in_euclidem/sources/``)</strong>:
@@ -260,7 +266,7 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=fd825880"></script>
+  <script src="_static/documentation_options.js?v=59fadc99"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>

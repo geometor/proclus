@@ -6,6 +6,7 @@
 :folios: Friedlein 388, Friedlein 389, Friedlein 390, Friedlein 391, Friedlein 392, Friedlein 393
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Introduces parallelogrammic areas, proving that opposite sides and angles are equal and the diameter bisects the area, while examining why non-parallelogram quadrilaterals fail.
 
 .. _sec-prop-34:
 

@@ -15,7 +15,7 @@ Prop. I.42: Constructing a Parallelogram Equal to a Triangle — Analytical Summ
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.42 (*Friedlein* pp. 415–417), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.42 <I.42>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.42 <euclid:i.42>` (*Friedlein* pp. 415–417), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.42 <I.42>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

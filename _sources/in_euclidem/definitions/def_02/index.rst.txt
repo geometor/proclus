@@ -6,6 +6,7 @@
 :folios: Friedlein 96, Friedlein 97, Friedlein 98, Friedlein 99, Friedlein 100
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Examines Euclid's definition of a line as breadthless length alongside its genetic generation as the flux of a point and the Pythagorean dimensional hierarchy from monad to solid.
 
 .. _sec-def-02:
 

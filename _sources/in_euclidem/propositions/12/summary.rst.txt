@@ -15,7 +15,7 @@ Prop. I.12: Dropping a Perpendicular from an External Point (Oenopides) — Anal
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.12 (*Friedlein* pp. 284–289), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.12 <I.12>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.12 <euclid:i.12>` (*Friedlein* pp. 284–289), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.12 <I.12>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

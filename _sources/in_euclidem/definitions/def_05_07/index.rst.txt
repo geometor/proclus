@@ -6,6 +6,7 @@
 :folios: Friedlein 113, Friedlein 114, Friedlein 115, Friedlein 116, Friedlein 117, Friedlein 118, Friedlein 119, Friedlein 120, Friedlein 121
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Traces two-dimensional surface, its linear boundaries, and the evenness of the plane surface, comparing Platonic, Archimedean, and Euclidean criteria of planar flatness.
 
 .. _sec-def-05-07:
 

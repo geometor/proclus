@@ -15,7 +15,7 @@ Prop. I.22: Construction of a Triangle from Three Segments — Analytical Summar
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.22 (*Friedlein* pp. 330–333), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.22 <I.22>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.22 <euclid:i.22>` (*Friedlein* pp. 330–333), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.22 <I.22>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical problem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

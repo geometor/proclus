@@ -6,6 +6,7 @@
 :folios: Friedlein 185, Friedlein 186, Friedlein 187
 :book: Postulates & Axioms
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Expounds Euclid's three constructive straightedge-and-compass postulates, quoting Geminus on the straight line as uniform undeviating flux and justifying circle description from center and radius.
 
 .. _sec-post-1-3:
 

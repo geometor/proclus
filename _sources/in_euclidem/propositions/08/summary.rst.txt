@@ -15,7 +15,7 @@ Prop. I.8: Second Congruence Theorem (SSS) & Philo's Proof — Analytical Summar
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.8 (*Friedlein* pp. 266–269), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.8 <I.8>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.8 <euclid:i.8>` (*Friedlein* pp. 266–269), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.8 <I.8>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

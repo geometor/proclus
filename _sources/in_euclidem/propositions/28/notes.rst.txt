@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.28 <I.28>` (*Friedlein* pp. 360–364) fo
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 360–364)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 361, 21 <conc-friedlein-361-21>` (:ref:`text <sec-prop-28>`) — Commentary on Prop. I.28: comparison of Euclid's two criteria with Ptolemy's symmetric formulation of interior angles on both sides of the transversal.
+* :ref:`Friedlein 361, 21 <conc-friedlein-361-21>` (:ref:`text <sec-prop-28>`) — Commentary on :ref:`Prop. I.28 <euclid:i.28>`: comparison of Euclid's two criteria with Ptolemy's symmetric formulation of interior angles on both sides of the transversal.
   - ``euclid`` (``proclus:in-euclid:361.21``): Heath Vol. I, p. 28 (chapter_iii) [folio ``0042``]
 
 Sources & Edition Provenance

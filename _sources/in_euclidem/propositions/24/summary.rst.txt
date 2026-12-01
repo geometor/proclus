@@ -15,7 +15,7 @@ Prop. I.24: Hinge Theorem: Greater Included Angle Subtends Greater Base — Anal
 Architectural Role in Book I
 ----------------------------
 
-In Proposition I.24 (*Friedlein* pp. 336–343), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.24 <I.24>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
+In :ref:`Proposition I.24 <euclid:i.24>` (*Friedlein* pp. 336–343), :person:`Proclus <proclus>` treats Euclid's enunciation of :just:`Prop. I.24 <I.24>`, examining its formal structure within the axiomatic hierarchy of the *Elements*, its methodological status as a geometrical theorem, and its Neoplatonic-cosmological significance.
 
 Structural Classification
 -------------------------

@@ -6,6 +6,7 @@
 :folios: Friedlein 407, Friedlein 408, Friedlein 409
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Establishes the partial converse that equal triangles on the same base and same side lie in the same parallels, explaining why both same-base and same-side hypotheses are essential.
 
 .. _sec-prop-39:
 

@@ -18,7 +18,7 @@ Proclus's commentary on :just:`Prop. I.2 <I.2>` (*Friedlein* pp. 220–229) form
 Friedlein Loci Cited in GEOMETOR (1 Loci in pp. 220–229)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 221, 7–11 <conc-friedlein-221-7-11>` (:ref:`text <sec-prop-02>`) — Commentary on Prop. I.2: enumeration of geometric cases depending on whether the given point lies on the segment, at its extremity, or outside it.
+* :ref:`Friedlein 221, 7–11 <conc-friedlein-221-7-11>` (:ref:`text <sec-prop-02>`) — Commentary on :ref:`Prop. I.2 <euclid:i.2>`: enumeration of geometric cases depending on whether the given point lies on the segment, at its extremity, or outside it.
   - ``euclid`` (``proclus:in-euclid:221.7-11``): Heath Vol. I, p. 129 (chapter_ix) [folio ``0143``]
 
 Sources & Edition Provenance

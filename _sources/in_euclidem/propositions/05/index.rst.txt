@@ -6,6 +6,7 @@
 :folios: Friedlein 244, Friedlein 245, Friedlein 246, Friedlein 247, Friedlein 248, Friedlein 249, Friedlein 250, Friedlein 251
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Examines the equality of base angles in an isosceles triangle, crediting Thales with its discovery and preserving Pappus's celebrated zero-construction symmetry proof.
 
 .. _sec-prop-05:
 

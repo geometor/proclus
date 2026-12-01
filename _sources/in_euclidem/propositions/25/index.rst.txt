@@ -6,6 +6,7 @@
 :folios: Friedlein 344, Friedlein 345, Friedlein 346, Friedlein 347
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Proves the converse Hinge Theorem (greater base implies greater included angle) and preserves direct non-reductio demonstrations by Menelaus of Alexandria and Heron.
 
 .. _sec-prop-25:
 

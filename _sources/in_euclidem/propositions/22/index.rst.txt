@@ -6,6 +6,7 @@
 :folios: Friedlein 330, Friedlein 331, Friedlein 332, Friedlein 333
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Constructs a triangle from three given segments, illustrating the necessity of the triangle-inequality diorismos and proving against Zeno-style critics that the two circles must intersect.
 
 .. _sec-prop-22-23:
 .. _sec-prop-22:

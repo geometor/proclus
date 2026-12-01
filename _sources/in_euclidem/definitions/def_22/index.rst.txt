@@ -6,6 +6,7 @@
 :folios: Friedlein 169, Friedlein 170, Friedlein 171, Friedlein 172, Friedlein 173, Friedlein 174
 :book: Definitions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Organizes Posidonius's sevenfold taxonomy of quadrilaterals—square, oblong, rhombus, rhomboid, isosceles trapezium, scalene trapezium, and trapezoid—explaining their symmetries and proportions.
 
 .. _sec-def-22:
 

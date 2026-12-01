@@ -6,6 +6,7 @@
 :folios: Friedlein 430, Friedlein 431, Friedlein 432, Friedlein 433, Friedlein 434, Friedlein 435, Friedlein 436
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Demonstrates the converse of Pythagoras's theorem and closes the Commentary on Book I with a tribute to Syrianus and an invitation to comment on Euclid's remaining books.
 
 .. _sec-prop-48:
 

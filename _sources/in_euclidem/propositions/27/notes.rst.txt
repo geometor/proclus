@@ -18,11 +18,11 @@ Proclus's commentary on :just:`Prop. I.27 <I.27>` (*Friedlein* pp. 354–360) fo
 Friedlein Loci Cited in GEOMETOR (3 Loci in pp. 354–360)
 -------------------------------------------------------------------------
 
-* :ref:`Friedlein 355, 20–356, 16 <conc-friedlein-355-20-356-16>` (:ref:`text <sec-prop-27>`) — Opening of Book IV of the Commentary (before Prop. I.27): systematic review of the three defining symptoms of parallel straight lines in a plane.
+* :ref:`Friedlein 355, 20–356, 16 <conc-friedlein-355-20-356-16>` (:ref:`text <sec-prop-27>`) — Opening of Book IV of the Commentary (before Prop. :ref:`I.27 <euclid:i.27>`): systematic review of the three defining symptoms of parallel straight lines in a plane.
   - ``euclid`` (``proclus:in-euclid:355.20-356.16``): Heath Vol. I, p. 42 (chapter_iv) [folio ``0056``]
 * :ref:`Friedlein 356, 11 <conc-friedlein-356-11>` (:ref:`text <sec-prop-27>`) — Mention of Hippias's quadratrix (tetragonizousa) and higher curves in connection with geometric properties.
   - ``euclid`` (``proclus:in-euclid:356.11``): Heath Vol. I, p. 266 (Bk. I, propositions) [folio ``0280``]
-* :ref:`Friedlein 357, 9 <conc-friedlein-357-9>` (:ref:`text <sec-prop-27>`) — Commentary on Prop. I.27: definition and directional analysis of alternate angles (enallax goniai) formed by a transversal.
+* :ref:`Friedlein 357, 9 <conc-friedlein-357-9>` (:ref:`text <sec-prop-27>`) — Commentary on :ref:`Prop. I.27 <euclid:i.27>`: definition and directional analysis of alternate angles (enallax goniai) formed by a transversal.
   - ``euclid`` (``proclus:in-euclid:357.9``): Heath Vol. I, p. 308 (Bk. I, propositions) [folio ``0322``]
 
 Sources & Edition Provenance

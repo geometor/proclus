@@ -6,6 +6,7 @@
 :folios: Friedlein 199, Friedlein 200, Friedlein 201, Friedlein 202, Friedlein 203, Friedlein 204, Friedlein 205, Friedlein 206, Friedlein 207
 :book: Postulates & Axioms
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Resolves the debate between Platonists and Menaechmus over problems versus theorems and codifies the six canonical parts of every Euclidean proposition from enunciation to conclusion.
 
 .. _sec-six-parts:
 

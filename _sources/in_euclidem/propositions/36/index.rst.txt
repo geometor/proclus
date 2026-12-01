@@ -6,6 +6,7 @@
 :folios: Friedlein 400, Friedlein 401, Friedlein 402, Friedlein 403
 :book: Book I: Propositions
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Extends area equality to parallelograms on equal bases between the same parallels, noting the ancient manuscript lacuna bridging the close of I.36 and the opening of I.37.
 
 .. _sec-prop-36-41:
 .. _sec-prop-36:

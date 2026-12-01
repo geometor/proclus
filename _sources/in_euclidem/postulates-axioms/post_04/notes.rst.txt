@@ -18,9 +18,9 @@ GEOMETOR Philosophical & Mathematical Commentary
 Friedlein Loci Cited in GEOMETOR (2 Loci in pp. 188–191)
 --------------------------------------------------------
 
-* :ref:`Friedlein 189–190 <conc-friedlein-189-190>` (:ref:`text <sec-post-4>`) — Discussion of Postulate 4 and Pappus's remark that the converse ('an angle equal to a right angle is not necessarily right' if curvilinear, e.g. lunular angle) fails.
+* :ref:`Friedlein 189–190 <conc-friedlein-189-190>` (:ref:`text <sec-post-4>`) — Discussion of :ref:`Postulate 4 <euclid:i.post.4>` and Pappus's remark that the converse ('an angle equal to a right angle is not necessarily right' if curvilinear, e.g. lunular angle) fails.
   - ``euclid`` (``proclus:in-euclid:189.190``): Heath Vol. I, p. 25 [folio ``0039``]
-* :ref:`Friedlein 189, 11 <conc-friedlein-189-11>` (:ref:`text <sec-post-4>`) — Geminus's attempted proof of Postulate 4 (that all right angles are equal) from the uniformity of right-angled inclination.
+* :ref:`Friedlein 189, 11 <conc-friedlein-189-11>` (:ref:`text <sec-post-4>`) — Geminus's attempted proof of :ref:`Postulate 4 <euclid:i.post.4>` (that all right angles are equal) from the uniformity of right-angled inclination.
   - ``euclid`` (``proclus:in-euclid:189.11``): Heath Vol. I, p. 201 [folio ``0215``]
 
 Sources & Edition Provenance
