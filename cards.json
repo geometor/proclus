@@ -7805,7 +7805,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/proclus/sources/",
       "kicker": "GEOMETOR • proclus",
-      "description_source": "empty",
+      "description": "Commentary on the First Book of Euclid’s Elements is transcribed directly from Public Domain archival scans indexed in resources/in_euclidem/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
