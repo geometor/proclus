@@ -1792,6 +1792,7 @@
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
       "image": "https://geometor.github.io/proclus/in_euclidem/propositions/01/0255.g1.svg",
       "image_alt": "Commentary on the First Book of Euclid’s Elements",
+      "media_style": "vector",
       "facets": {
         "author": "Proclus Diadochus",
         "year": "470",
@@ -7805,7 +7806,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/proclus/sources/",
       "kicker": "GEOMETOR • proclus",
-      "description": "Commentary on the First Book of Euclid’s Elements is transcribed directly from Public Domain archival scans indexed in resources/in_euclidem/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description": "Commentary on the First Book of Euclid’s Elements is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/proclus/_static/medallion.svg",
       "image_alt": "Sources",

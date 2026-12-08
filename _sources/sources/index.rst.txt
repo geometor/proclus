@@ -9,17 +9,9 @@
 Sources
 =======
 
-.. rubric:: Primary Witnesses, Semantic Assembly & Graphics Provenance
+.. rubric:: Primary Archival Witnesses & Critical Editions
 
-*Commentary on the First Book of Euclid's Elements* is transcribed directly from Public Domain archival scans indexed in ``resources/in_euclidem/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/in_euclidem/`` compile into synchronized reading tracks (EN · EL · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Calibrated Vector Diagrams** — Geometric figures are rendered as interactive ``.euclid-graphic`` SVGs linked directly to the text through inline ``:g:``/``:eq:`` semantic bindings.
-
-.. include:: _stats.rst.inc
+*Commentary on the First Book of Euclid's Elements* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------

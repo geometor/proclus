@@ -16,6 +16,7 @@
 :kicker: Friedlein 1873 & Taylor 1792 · Prologues · Principles · Propositions I.1–I.48
 :description: Surveys the nature of mathematical imagination and geometric proof in two sweeping Prologues, analyzes Euclid's definitions, postulates.
 :card_image: in_euclidem/propositions/01/0255.g1.svg
+:media_style: vector
 
 .. _in-euclidem-codex:
 .. _in-euclidem-index:
